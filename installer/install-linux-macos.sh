@@ -25,7 +25,7 @@
 #   --no-git            download a zip even when git is installed
 #   -h, --help          this text
 
-REPO_URL="${ESH_REPO:-https://github.com/Tsune-Reient/ESH}"
+REPO_URL="${ESH_REPO:-https://github.com/Tsune-Reient/mpv-extended-subtitle-helper}"
 REF="${ESH_REF:-}"
 [ "$REF" != release ] || REF=""    # ("release": the latest release, as with no --ref)
 TRACK=""                            # what .esh-version follows: "release", or the --ref

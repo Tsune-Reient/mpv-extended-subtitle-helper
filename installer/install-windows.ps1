@@ -53,7 +53,7 @@ param(
     [switch]$NoGit
 )
 
-$DefaultRepo = 'https://github.com/Tsune-Reient/ESH'
+$DefaultRepo = 'https://github.com/Tsune-Reient/mpv-extended-subtitle-helper'
 
 # Native programs (git) write to stderr; keep PowerShell 5.1 from turning that into errors.
 $ErrorActionPreference = 'Continue'

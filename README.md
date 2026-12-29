@@ -1,14 +1,14 @@
 <div align="center">
 
-# ESH — Subtitle Translation for mpv
+# Extended Subtitle Helper (ESH) for mpv
 
-**Extended Subtitle Helper** is an [mpv](https://mpv.io) plugin that helps you learn languages while watching movies, TV shows and anime.
+**ESH** is a subtitle translation plugin for [mpv](https://mpv.io) on **Windows, Linux and macOS**. Use it to learn languages while watching movies, TV shows and anime.
 
-Hover over words to see instant translations, display bilingual subtitles, look up definitions, and create Anki flashcards with audio and screenshots. ESH supports online translation services, AI-powered translation and local language models.
+Hover over a word to see its translation, or turn on dual subtitles to read the original and translation together. Search the subtitle browser for a line, replay it and create an Anki flashcard with audio and a screenshot. ESH supports online translation services, AI-powered translation and local language models.
 
 **English** · [Беларуская](docs/readme/README.be.md) · [Български](docs/readme/README.bg.md) · [Čeština](docs/readme/README.cs.md) · [Dansk](docs/readme/README.da.md) · [Deutsch](docs/readme/README.de.md) · [Ελληνικά](docs/readme/README.el.md) · [Español](docs/readme/README.es.md) · [Eesti](docs/readme/README.et.md) · [Suomi](docs/readme/README.fi.md) · [Français](docs/readme/README.fr.md) · [हिन्दी](docs/readme/README.hi.md) · [Magyar](docs/readme/README.hu.md) · [Bahasa Indonesia](docs/readme/README.id.md) · [Italiano](docs/readme/README.it.md) · [日本語](docs/readme/README.ja.md) · [Қазақша](docs/readme/README.kk.md) · [한국어](docs/readme/README.ko.md) · [Lietuvių](docs/readme/README.lt.md) · [Latviešu](docs/readme/README.lv.md) · [Nederlands](docs/readme/README.nl.md) · [Polski](docs/readme/README.pl.md) · [Português (Brasil)](docs/readme/README.pt.md) · [Português (Portugal)](docs/readme/README.pt-pt.md) · [Română](docs/readme/README.ro.md) · [Русский](docs/readme/README.ru.md) · [Svenska](docs/readme/README.sv.md) · [ไทย](docs/readme/README.th.md) · [Türkçe](docs/readme/README.tr.md) · [Українська](docs/readme/README.uk.md) · [Tiếng Việt](docs/readme/README.vi.md) · [简体中文](docs/readme/README.zh.md) · [繁體中文](docs/readme/README.zh-tw.md)
 
-[![version](https://img.shields.io/github/v/release/Tsune-Reient/ESH?label=version&color=blue)](https://github.com/Tsune-Reient/ESH/releases/latest)
+[![version](https://img.shields.io/github/v/release/Tsune-Reient/mpv-extended-subtitle-helper?label=version&color=blue)](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest)
 ![mpv](https://img.shields.io/badge/mpv-0.41%2B-8a2be2)
 ![platforms](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20macOS-lightgrey)
 ![license](https://img.shields.io/badge/license-GPL--3.0-green)
