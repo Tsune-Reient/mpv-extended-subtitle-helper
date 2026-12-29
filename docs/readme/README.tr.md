@@ -71,7 +71,7 @@ curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 irm https://tsune-reient.github.io/esh.ps1 | iex
 ```
 
-Yükleyici mpv yapılandırma klasörünüzü bulur (Windows’ta taşınabilir mpv’yi de; birden fazlaysa sorar), en yeni ESH’yi indirip kurar. **Güncellemek için yeniden çalıştırın**; ayarlarınız korunur (yenileri yalnızca sorduktan sonra eklenir). Sisteminizin dilini kullanır (menüdeki tüm dilleri destekler), isteğe bağlı hangi programların eksik olduğunu ve bunları nasıl kuracağınızı gösterir. Oynatıcıdan da güncelleyebilirsiniz: **Alt+m, Güncelleme**. `--check` (Windows: `-Check`) yalnızca güncelleme arar. Ayrıntılar: [Kurulum](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-tr).
+Yükleyici mpv yapılandırma klasörünüzü bulur (Windows’ta taşınabilir mpv’yi de; birden fazlaysa sorar), en yeni ESH’yi indirip kurar. **Güncellemek için yeniden çalıştırın**; yükleyici mevcut ayar değerlerinizi koruyarak esh.conf dosyasını günceller. Kendi yorumlarınız ve eski ayarlar kaldırıldığı için dosyayı yeniden oluşturmadan önce yedek almayı önerir. Sisteminizin dilini kullanır (menüdeki tüm dilleri destekler), isteğe bağlı hangi programların eksik olduğunu ve bunları nasıl kuracağınızı gösterir. Oynatıcıdan da güncelleyebilirsiniz: **Alt+m, Güncelleme**. `--check` (Windows: `-Check`) yalnızca güncelleme arar. Ayrıntılar: [Kurulum](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-tr).
 
 <details>
 <summary><b>Elle kurulum</b></summary>

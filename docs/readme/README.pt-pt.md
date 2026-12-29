@@ -72,7 +72,7 @@ curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 irm https://tsune-reient.github.io/esh.ps1 | iex
 ```
 
-O instalador encontra a pasta de configuração do mpv (no Windows também um mpv portátil; se houver vários, pergunta), transfere o ESH mais recente e instala-o. **Volte a executá-lo para atualizar**; as definições mantêm-se (as novas só são acrescentadas depois de perguntar). Apresenta as mensagens no idioma do seu sistema (todos os idiomas do menu) e indica os programas opcionais em falta e como os instalar. Pode atualizar a partir do leitor: **Alt+m, Atualização**. Com `--check` (Windows: `-Check`) apenas procura atualizações. Mais em [Instalação](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-pt-pt).
+O instalador encontra a pasta de configuração do mpv (no Windows também um mpv portátil; se houver vários, pergunta), transfere o ESH mais recente e instala-o. **Volte a executá-lo para atualizar**; o instalador atualiza o esh.conf, mantendo os valores das suas definições. Oferece uma cópia de segurança antes de reconstruir o ficheiro, uma vez que os comentários personalizados e as definições obsoletas são removidos. Apresenta as mensagens no idioma do seu sistema (todos os idiomas do menu) e indica os programas opcionais em falta e como os instalar. Pode atualizar a partir do leitor: **Alt+m, Atualização**. Com `--check` (Windows: `-Check`) apenas procura atualizações. Mais em [Instalação](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-pt-pt).
 
 <details>
 <summary><b>Instalar à mão</b></summary>

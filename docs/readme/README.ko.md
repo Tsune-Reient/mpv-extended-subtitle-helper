@@ -72,7 +72,7 @@ curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 irm https://tsune-reient.github.io/esh.ps1 | iex
 ```
 
-설치 프로그램은 mpv 설정 폴더(Windows에서는 포터블 mpv도 포함)를 찾아 최신 ESH를 다운로드하고 설치합니다. 설정 폴더가 여러 개면 선택할 수 있습니다. **업데이트할 때는 언제든 설치 프로그램을 다시 실행하세요.** 기존 설정은 유지되며, 새 설정은 확인 후에만 추가됩니다. 시스템의 언어로 안내하고(메뉴에서 지원되는 모든 언어), 설치되지 않은 선택 프로그램과 그 설치 방법을 알려 줍니다. 플레이어에서도 업데이트할 수 있습니다: **Alt+m, 업데이트**. `--check`(Windows: `-Check`)를 붙이면 업데이트 확인만 합니다. 자세한 내용은 [설치](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-ko).
+설치 프로그램은 mpv 설정 폴더(Windows에서는 포터블 mpv도 포함)를 찾아 최신 ESH를 다운로드하고 설치합니다. 설정 폴더가 여러 개면 선택할 수 있습니다. **업데이트할 때는 언제든 설치 프로그램을 다시 실행하세요.** 설치 프로그램은 기존 설정값을 유지하면서 esh.conf의 구성을 최신 상태로 갱신합니다. 사용자가 추가한 주석과 더 이상 사용하지 않는 설정은 제거되므로 파일을 재구성하기 전에 백업할지 묻습니다. 시스템의 언어로 안내하고(메뉴에서 지원되는 모든 언어), 설치되지 않은 선택 프로그램과 그 설치 방법을 알려 줍니다. 플레이어에서도 업데이트할 수 있습니다: **Alt+m, 업데이트**. `--check`(Windows: `-Check`)를 붙이면 업데이트 확인만 합니다. 자세한 내용은 [설치](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-ko).
 
 <details>
 <summary><b>직접 설치</b></summary>

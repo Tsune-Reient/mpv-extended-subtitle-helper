@@ -69,7 +69,7 @@ curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 irm https://tsune-reient.github.io/esh.ps1 | iex
 ```
 
-Instalētājs atrod mpv konfigurācijas mapi (Windows arī pārnēsājamo mpv; ja to ir vairāki, pajautā), lejupielādē jaunāko ESH un instalē to. **Lai atjauninātu, palaidiet to vēlreiz**; iestatījumi saglabājas (jaunus pievieno tikai pēc jautājuma). Instalētājs izmanto jūsu sistēmas valodu (tiek atbalstītas visas izvēlnes valodas) un norāda, kuru neobligāto programmu trūkst un kā tās instalēt. Atjaunināt var arī no atskaņotāja: **Alt+m, Atjaunināšana**. Ar `--check` (Windows: `-Check`) tikai meklē atjauninājumus. Vairāk: [Instalēšana](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-lv).
+Instalētājs atrod mpv konfigurācijas mapi (Windows arī pārnēsājamo mpv; ja to ir vairāki, pajautā), lejupielādē jaunāko ESH un instalē to. **Lai atjauninātu, palaidiet to vēlreiz**; instalētājs atjaunina esh.conf, saglabājot jūsu esošās iestatījumu vērtības. Pirms faila izveides no jauna tas piedāvā saglabāt rezerves kopiju, jo jūsu rakstītie komentāri un novecojušie iestatījumi tiek noņemti. Instalētājs izmanto jūsu sistēmas valodu (tiek atbalstītas visas izvēlnes valodas) un norāda, kuru neobligāto programmu trūkst un kā tās instalēt. Atjaunināt var arī no atskaņotāja: **Alt+m, Atjaunināšana**. Ar `--check` (Windows: `-Check`) tikai meklē atjauninājumus. Vairāk: [Instalēšana](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-lv).
 
 <details>
 <summary><b>Manuāla instalēšana</b></summary>
