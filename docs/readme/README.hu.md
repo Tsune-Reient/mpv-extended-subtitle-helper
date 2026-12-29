@@ -1,12 +1,12 @@
 <div align="center">
 
-# ESH
+# Extended Subtitle Helper (ESH) az mpv-hez
 
-**Bővített feliratsegéd az [mpv](https://mpv.io) lejátszóhoz**
+Az **ESH** feliratfordító bővítmény az [mpv](https://mpv.io) lejátszóhoz **Windows, Linux és macOS** rendszereken. Használd nyelvtanulásra filmek, sorozatok és animék nézése közben.
+
+Tartsd az egérmutatót egy szón, hogy lásd a fordítását, vagy kapcsold be a kétnyelvű feliratot az eredeti és a fordítás együttes olvasásához. Keress egy feliratsort a feliratböngészőben, játszd le újra, és készíts hozzá Anki-kártyát hanggal és képernyőképpel. Az ESH támogatja az online fordítószolgáltatásokat, az MI-alapú fordítást és a helyi nyelvi modelleket.
 
 [English](../../README.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · **Magyar** · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
-
-Fordíts feliratot nézés közben: mutass egy szóra, fordíttass minden sort, vagy nyiss meg egyet a kedvenc oldaladon.
 
 <sub>MI fordította; az angol README az irányadó.</sub>
 
@@ -29,17 +29,17 @@ Fordíts feliratot nézés közben: mutass egy szóra, fordíttass minden sort, 
 |---|---|
 | 🖱️ **Fordítás rámutatáskor** | Tartsd a mutatót egy szón, és egy felugró ablak mutatja a fordítását. Olvasás közben a videó megállhat. |
 | 📖 **Részletes mód** | Választható, gazdagabb ablak: kiejtés, szótári szócikkek, meghatározások, példák. A szó felolvastatható. |
-| 💾 **Szavak mentése** | Egy kattintás a szót, fordításait és a feliratsort TSV listához adja, és ha kéred, hangos, képernyőképes kártyát az Ankihoz. |
+| 💾 **Szavak mentése** | Egy kattintás a szót, fordításait és a feliratsort TSV listához adja, és ha kéred, hanggal és képernyőképpel ellátott Anki-kártyát is készít. |
 | 🔤 **Click-a-Word** | Kattints egy szóra, hogy fordítóban vagy szótárban nyisd meg (Google, DeepL, Linguee, Wiktionary, Oxford, Cambridge és mások). |
 | ✂️ **Szókijelölés** | Ctrl-t nyomva húzd végig több szón a kifejezés azonnali fordításához; elengedve böngészőben nyílik meg. |
 | 🌐 **Keresés a böngészőben** | Egy billentyű fordítóoldalra küldi az aktuális feliratot, és olvasás közben megállítja a videót. |
 | 🔁 **Automatikus fordítás** | Minden feliratot lejátszás közben lefordít, és az eredeti mellett mutat. |
-| 🤖 **MI-fordítás** | ChatGPT, Claude, Gemini, DeepSeek és mások, vagy egy modell a saját gépeden (Ollama, LM Studio). |
+| 🤖 **MI-fordítás** | Használd a ChatGPT-t, a Claude-ot, a Geminit, a DeepSeeket vagy más szolgáltatót, illetve a saját gépeden futó modellt (Ollama, LM Studio). |
 | 🎞️ **Feliratcsúsztatás** | A felirat felemelkedik, amikor megjelenik a lejátszósáv, és leereszkedik, amikor eltűnik. Működik az uosc, az mpv saját OSC-je, a ModernZ és mások mellett. |
 | 🗂️ **Feliratböngésző** | Külön ablak a sáv összes sorával: követi a lejátszást, keres, dupla kattintásra odaugrik, és egy második nyelvet is mutat mellette. |
-| 🎨 **Beállítások menü** | Minden a lejátszóban állítható: több menütéma, 30-nál több színséma és 34 felületnyelv. |
+| 🎨 **Beállítások menü** | Minden a lejátszóban állítható: több menütéma, 30-nál több színtéma és 34 felületnyelv. |
 
-A rámutatásos és az automatikus fordítás fiók nélkül működik: az alapértelmezett szolgáltatás (MyMemory) ingyenes, kulcs nem kell.
+A rámutatásos és az automatikus fordítás közvetlenül a lejátszóban, fiók nélkül működik: az alapértelmezett szolgáltatás (MyMemory) ingyenes, kulcs nem kell.
 
 ## 📸 Képernyőképek
 
@@ -59,7 +59,7 @@ Telepítsd az **mpv 0.41 vagy újabb** változatát, majd használd a telepítő
 | Windows | `install-windows.zip` | dupla kattintás a `.bat` fájlra |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-Linuxon és macOS-en egyetlen terminálparanccsal is letöltheti és futtathatja a telepítőt:
+Linuxon és macOS-en egyetlen terminálparanccsal is letöltheted és futtathatod a telepítőt:
 
 ```bash
 curl -fsSL https://tsune-reient.github.io/esh.sh | bash
@@ -71,7 +71,7 @@ curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 irm https://tsune-reient.github.io/esh.ps1 | iex
 ```
 
-A telepítő megkeresi az mpv beállítómappáját (Windowson a hordozható mpv-t is; ha több van, megkérdezi), letölti a legújabb ESH-t és telepíti. **Frissítéshez futtasd újra**; a beállításaid megmaradnak (az újak csak kérdés után kerülnek be). Azt is megmondja, mely választható programok hiányoznak és hogyan telepíthetők. A lejátszóból is frissíthetsz: **Alt+m, Frissítés**. A `--check` (Windows: `-Check`) kapcsolóval csak frissítést keres. Bővebben: [Telepítés](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-hu).
+A telepítő megkeresi az mpv beállítómappáját (Windowson a hordozható mpv-t is; ha több van, megkérdezi), letölti a legújabb ESH-t és telepíti. **Frissítéshez futtasd újra**; a beállításaid megmaradnak (az újak csak kérdés után kerülnek be). A rendszered nyelvén jelenik meg (a menü összes nyelvét támogatja), és jelzi, mely választható programok hiányoznak és hogyan telepíthetők. A lejátszóból is frissíthetsz: **Alt+m, Frissítés**. A `--check` (Windows: `-Check`) kapcsolóval csak frissítést keres. Bővebben: [Telepítés](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-hu).
 
 <details>
 <summary><b>Kézi telepítés</b></summary>
@@ -118,7 +118,7 @@ A rendszerenkénti részletek: [Telepítés](https://github.com/Tsune-Reient/mpv
 |---|---|
 | Felirat megnyitása weboldalon | `c` |
 | Automatikus fordítás be / ki | `Alt+t` |
-| Rámutatásos fordítás be / ki | `Alt+h` |
+| Fordítás rámutatáskor be / ki | `Alt+h` |
 | Részletes mód be / ki | `Alt+d` |
 | Beállítások menü | `Alt+m` |
 | Feliratböngésző | `Alt+b` |
@@ -133,11 +133,11 @@ Minden billentyű módosítható vagy kikapcsolható a menü **Billentyűparancs
 
 ## 🔒 Adatvédelem
 
-A feliratszöveg és a kijelölt szavak a választott fordítószolgáltatáshoz kerülnek (helyi MI-modellel a gépeden maradnak). Az API-kulcsok sima szövegként vannak az `esh.conf` fájlban, ezért ne oszd meg. Részletek: [Adatvédelem és biztonság](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-hu).
+A feliratszöveg és az egérmutató alatti szavak a választott fordítószolgáltatáshoz kerülnek (helyi MI-modellel a gépeden maradnak). Az API-kulcsok sima szövegként vannak az `esh.conf` fájlban, ezért ne oszd meg. Részletek: [Adatvédelem és biztonság](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-hu).
 
 ## 📚 Dokumentáció
 
-Minden más (beállítások, fordítószolgáltatások, MI beállítása, hibaelhárítás) a [dokumentációban](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-hu) van.
+Az [ESH wikijében](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-hu) megtalálod a [beállítások leírását](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Settings-reference-hu), a [fordítószolgáltatásokat és az MI beállítását](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Translation-services-hu), valamint a [hibaelhárítási útmutatót](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Troubleshooting-hu).
 
 ## 🤖 MI-nyilatkozat
 

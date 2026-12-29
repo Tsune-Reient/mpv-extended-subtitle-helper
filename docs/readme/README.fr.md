@@ -1,12 +1,12 @@
 <div align="center">
 
-# ESH
+# Extended Subtitle Helper (ESH) pour mpv
 
-**Assistant de sous-titres étendu pour [mpv](https://mpv.io)**
+**ESH** est une extension de traduction de sous-titres pour [mpv](https://mpv.io) sous **Windows, Linux et macOS**. Apprenez des langues en regardant des films, des séries et des animes.
+
+Survolez un mot pour voir sa traduction ou activez les sous-titres bilingues pour lire simultanément l’original et sa traduction. Retrouvez une réplique dans le navigateur de sous-titres, réécoutez-la et créez une carte Anki avec du son et une capture d’écran. ESH prend en charge les services de traduction en ligne, la traduction par IA et les modèles de langue locaux.
 
 [English](../../README.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · **Français** · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
-
-Traduisez les sous-titres en regardant : pointez un mot, traduisez chaque réplique ou ouvrez-en une sur votre site préféré.
 
 <sub>Traduit par IA ; le README anglais fait référence.</sub>
 
@@ -28,18 +28,18 @@ Traduisez les sous-titres en regardant : pointez un mot, traduisez chaque répli
 | | |
 |---|---|
 | 🖱️ **Traduction au survol** | Laissez le pointeur sur un mot et une infobulle affiche sa traduction. La vidéo peut se mettre en pause pendant la lecture. |
-| 📖 **Mode détaillé** | Une fenêtre optionnelle plus riche : phonétique, entrées de dictionnaire, définitions, exemples. Faites lire le mot. |
-| 💾 **Enregistrement des mots** | Un clic ajoute un mot, ses traductions et sa ligne de sous-titre à une liste TSV et, si vous voulez, une carte avec son et capture dans Anki. |
+| 📖 **Mode détaillé** | Une fenêtre facultative plus complète : phonétique, entrées de dictionnaire, définitions, exemples. Écoutez le mot à voix haute. |
+| 💾 **Enregistrement des mots** | Un clic ajoute un mot, ses traductions et sa ligne de sous-titre à une liste TSV et, si vous voulez, une carte avec du son et une capture d’écran dans Anki. |
 | 🔤 **Click-a-Word** | Cliquez sur un mot pour l’ouvrir dans un traducteur ou un dictionnaire (Google, DeepL, Linguee, Wiktionary, Oxford, Cambridge, etc.). |
 | ✂️ **Sélection de mots** | Maintenez Ctrl et glissez sur plusieurs mots pour traduire une expression en direct ; relâchez pour l’ouvrir dans un navigateur. |
 | 🌐 **Rechercher dans le navigateur** | Une touche envoie le sous-titre courant à un site de traduction et met la vidéo en pause pendant que vous lisez. |
 | 🔁 **Traduction automatique** | Chaque sous-titre est traduit pendant la lecture et affiché à côté de l’original. |
 | 🤖 **Traduction par IA** | ChatGPT, Claude, Gemini, DeepSeek et d’autres, ou un modèle sur votre ordinateur (Ollama, LM Studio). |
 | 🎞️ **Glissement des sous-titres** | Les sous-titres montent quand la barre de lecture apparaît et redescendent quand elle disparaît. Compatible avec uosc, l’OSC de mpv, ModernZ, etc. |
-| 🗂️ **Navigateur de sous-titres** | Une fenêtre à part listant toutes les lignes d’une piste : suit la lecture, recherche, saute au double-clic et affiche une seconde langue à côté. |
+| 🗂️ **Navigateur de sous-titres** | Une fenêtre indépendante listant toutes les lignes d’une piste : elle suit la lecture, permet la recherche et l’accès à une réplique par double-clic, et affiche une seconde langue côte à côte. |
 | 🎨 **Menu des réglages** | Tout se configure dans le lecteur : plusieurs thèmes de menu, plus de 30 thèmes de couleurs et 34 langues d’interface. |
 
-Le survol et la traduction automatique fonctionnent sans compte : le service par défaut (MyMemory) est gratuit et sans clé.
+La traduction au survol et la traduction automatique fonctionnent dans le lecteur et ne nécessitent aucun compte : le service par défaut (MyMemory) est gratuit et sans clé.
 
 ## 📸 Captures d’écran
 
@@ -71,7 +71,7 @@ curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 irm https://tsune-reient.github.io/esh.ps1 | iex
 ```
 
-L’installateur trouve votre dossier de configuration mpv (sous Windows aussi un mpv portable ; s’il y en a plusieurs, il demande), télécharge le dernier ESH et l’installe. **Relancez-le pour mettre à jour** ; vos réglages sont conservés (les nouveaux ne sont ajoutés qu’après demande). Il signale aussi les programmes facultatifs manquants et comment les installer. Mise à jour possible depuis le lecteur : **Alt+m, Mise à jour**. Avec `--check` (Windows : `-Check`), il ne fait que chercher les mises à jour. Voir [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-fr).
+L’installateur trouve votre dossier de configuration mpv (sous Windows aussi un mpv portable ; s’il y en a plusieurs, il demande), télécharge le dernier ESH et l’installe. **Relancez-le pour mettre à jour** ; vos réglages sont conservés (les nouveaux ne sont ajoutés qu’après demande). Il utilise la langue de votre système (toutes les langues du menu) et vous indique quels programmes facultatifs manquent et comment les installer. Mise à jour possible depuis le lecteur : **Alt+m, Mise à jour**. Avec `--check` (Windows : `-Check`), il ne fait que chercher les mises à jour. Voir [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-fr).
 
 <details>
 <summary><b>Installation manuelle</b></summary>
@@ -99,7 +99,7 @@ ESH appelle `curl` pour joindre les services de traduction (inclus dans Windows 
 | Pour | Il faut |
 |---|---|
 | La fenêtre du navigateur de sous-titres | Python 3 et `pywebview` (`pip install pywebview` ; Arch : `python-pywebview` ; Debian/Ubuntu : `python3-webview`) |
-| Polices intégrées à la vidéo, réunion des phrases coupées, pistes non Matroska dans le navigateur de sous-titres | `ffmpeg` et `ffprobe` |
+| Polices intégrées à la vidéo, regroupement des phrases scindées, pistes non Matroska dans le navigateur de sous-titres | `ffmpeg` et `ffprobe` |
 | Lire un mot à voix haute | `mpv` ou `ffplay` dans le `PATH` |
 
 Tous les détails par système sont dans [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-fr).
@@ -117,9 +117,9 @@ Tous les détails par système sont dans [Installation](https://github.com/Tsune
 | Action | Touche |
 |---|---|
 | Ouvrir le sous-titre sur un site | `c` |
-| Traduction automatique oui / non | `Alt+t` |
-| Traduction au survol oui / non | `Alt+h` |
-| Mode détaillé oui / non | `Alt+d` |
+| Traduction automatique activée/désactivée | `Alt+t` |
+| Traduction au survol activée/désactivée | `Alt+h` |
+| Mode détaillé activé/désactivé | `Alt+d` |
 | Menu des réglages | `Alt+m` |
 | Navigateur de sous-titres | `Alt+b` |
 | Copier le sous-titre | `Ctrl+Alt+c` |
@@ -137,11 +137,11 @@ Le texte des sous-titres et les mots pointés sont envoyés au service choisi (o
 
 ## 📚 Documentation
 
-Tout le reste (réglages, services de traduction, configuration de l’IA, dépannage) est dans la [documentation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-fr).
+Consultez le [Wiki d’ESH](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-fr) pour la [référence des réglages](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Settings-reference-fr), les [services de traduction et la configuration de l’IA](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Translation-services-fr) et le [dépannage](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Troubleshooting-fr).
 
 ## 🤖 Transparence sur l’IA
 
-Ce projet a été **entièrement écrit par IA** et **testé par des humains**. Commencé en 2024 avec un modèle ChatGPT gratuit, il a été réécrit en 2026 avec ChatGPT (Sol 5.6) et développé depuis avec Claude (Sonnet 5.5, Opus 5.5 et Fable 5.2). Quelques aspérités sont possibles ; ouvrez une issue si vous en trouvez.
+Ce projet a été **entièrement écrit par IA** et **testé par des humains**. Commencé en 2024 avec un modèle ChatGPT gratuit, il a été réécrit en 2026 avec ChatGPT (Sol 5.6) et développé depuis avec Claude (Sonnet 5.5, Opus 5.5 et Fable 5.2). Il peut rester quelques imperfections ; merci de signaler tout problème.
 
 ## 🙏 Remerciements
 

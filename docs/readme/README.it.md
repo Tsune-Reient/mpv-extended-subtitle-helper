@@ -1,12 +1,12 @@
 <div align="center">
 
-# ESH
+# Extended Subtitle Helper (ESH) per mpv
 
-**Assistente avanzato per i sottotitoli per [mpv](https://mpv.io)**
+**ESH** è un plugin per tradurre i sottotitoli in [mpv](https://mpv.io) su **Windows, Linux e macOS**. Usalo per imparare le lingue mentre guardi film, serie TV e anime.
+
+Soffermati con il puntatore su una parola per vederne la traduzione, oppure attiva i sottotitoli bilingui per leggere insieme l'originale e la traduzione. Cerca una battuta nel browser dei sottotitoli, riproducila di nuovo e crea una scheda Anki con audio e screenshot. ESH supporta servizi di traduzione online, traduzione con IA e modelli linguistici locali.
 
 [English](../../README.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · **Italiano** · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
-
-Traduci i sottotitoli mentre guardi: indica una parola, traduci ogni battuta o aprine una sul tuo sito preferito.
 
 <sub>Tradotto da un’IA; fa fede il README in inglese.</sub>
 
@@ -34,12 +34,12 @@ Traduci i sottotitoli mentre guardi: indica una parola, traduci ogni battuta o a
 | ✂️ **Selezione di parole** | Tieni premuto Ctrl e trascina su più parole per tradurre una frase al volo; rilascia per aprirla nel browser. |
 | 🌐 **Cerca nel browser** | Un tasto invia il sottotitolo corrente a un sito di traduzione e mette in pausa il video mentre leggi. |
 | 🔁 **Traduzione automatica** | Ogni sottotitolo viene tradotto durante la riproduzione e mostrato accanto all’originale. |
-| 🤖 **Traduzione con IA** | ChatGPT, Claude, Gemini, DeepSeek e altri, o un modello sul tuo computer (Ollama, LM Studio). |
+| 🤖 **Traduzione con IA** | Usa ChatGPT, Claude, Gemini, DeepSeek e altri, o un modello sul tuo computer (Ollama, LM Studio). |
 | 🎞️ **Scorrimento dei sottotitoli** | I sottotitoli salgono quando appare la barra di riproduzione e scendono quando scompare. Funziona con uosc, l’OSC di mpv, ModernZ e altri. |
-| 🗂️ **Browser dei sottotitoli** | Una finestra separata con tutte le righe di una traccia: segue la riproduzione, cerca, salta con un doppio clic e mostra accanto una seconda lingua. |
-| 🎨 **Menu impostazioni** | Tutto si configura nel lettore: diversi temi del menu, oltre 30 temi di colore e 34 lingue dell’interfaccia. |
+| 🗂️ **Browser dei sottotitoli** | Una finestra separata con tutte le righe di una traccia: segue la riproduzione, cerca, raggiunge la battuta con un doppio clic e mostra accanto una seconda lingua. |
+| 🎨 **Menu delle impostazioni** | Tutto si configura nel lettore: diversi temi del menu, oltre 30 temi di colore e 34 lingue dell’interfaccia. |
 
-La traduzione al passaggio e quella automatica funzionano senza account: il servizio predefinito (MyMemory) è gratuito e senza chiave.
+La traduzione al passaggio del puntatore e quella automatica funzionano direttamente nel lettore senza account: il servizio predefinito (MyMemory) è gratuito e senza chiave.
 
 ## 📸 Schermate
 
@@ -47,7 +47,7 @@ La traduzione al passaggio e quella automatica funzionano senza account: il serv
 |---|---|
 | ![Modalità dettagliata](../../assets/screenshots/detailed-mode.png)<br>**Modalità dettagliata** | ![Selezione di parole](../../assets/screenshots/word-selection.png)<br>**Selezione di parole** |
 | ![Traduzione automatica](../../assets/screenshots/auto-translation.png)<br>**Traduzione automatica** | ![Scorrimento dei sottotitoli](../../assets/screenshots/subtitle-slide.png)<br>**Scorrimento dei sottotitoli** |
-| ![Browser dei sottotitoli](../../assets/screenshots/subtitle-browser.png)<br>**Browser dei sottotitoli** | ![Menu impostazioni](../../assets/screenshots/settings-menu.png)<br>**Menu impostazioni** |
+| ![Browser dei sottotitoli](../../assets/screenshots/subtitle-browser.png)<br>**Browser dei sottotitoli** | ![Menu delle impostazioni](../../assets/screenshots/settings-menu.png)<br>**Menu delle impostazioni** |
 | ![Ogni opzione nel lettore](../../assets/screenshots/settings-menu-hover.png)<br>**Ogni opzione nel lettore** | ![Finestra di benvenuto](../../assets/screenshots/welcome-window.png)<br>**Finestra di benvenuto** |
 
 ## 🚀 Installazione
@@ -71,7 +71,7 @@ curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 irm https://tsune-reient.github.io/esh.ps1 | iex
 ```
 
-L’installer trova la cartella di configurazione di mpv (su Windows anche un mpv portatile; se sono più di una, chiede), scarica l’ultimo ESH e lo installa. **Eseguilo di nuovo per aggiornare**; le impostazioni restano (le nuove si aggiungono solo dopo conferma). Indica anche i programmi facoltativi mancanti e come installarli. Puoi aggiornare anche dal lettore: **Alt+m, Aggiornamento**. Con `--check` (Windows: `-Check`) cerca solo aggiornamenti. Altro in [Installazione](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-it).
+L’installer trova la cartella di configurazione di mpv (su Windows anche un mpv portatile; se sono più di una, chiede), scarica l’ultimo ESH e lo installa. **Eseguilo di nuovo per aggiornare**; le impostazioni restano (le nuove si aggiungono solo dopo conferma). È disponibile nella lingua del sistema (tutte quelle del menu) e indica i programmi facoltativi mancanti e come installarli. Puoi aggiornare anche dal lettore: **Alt+m, Aggiornamento**. Con `--check` (Windows: `-Check`) cerca solo aggiornamenti. Altro in [Installazione](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-it).
 
 <details>
 <summary><b>Installazione manuale</b></summary>
@@ -99,7 +99,7 @@ ESH usa `curl` per raggiungere i servizi di traduzione (incluso in Windows 10/11
 | Per | Serve |
 |---|---|
 | Finestra del browser dei sottotitoli | Python 3 e `pywebview` (`pip install pywebview`; Arch: `python-pywebview`; Debian/Ubuntu: `python3-webview`) |
-| Font incorporati nel video, unione di frasi spezzate, tracce non Matroska nel browser dei sottotitoli | `ffmpeg` e `ffprobe` |
+| Caratteri incorporati nel video, unione di frasi spezzate, tracce non Matroska nel browser dei sottotitoli | `ffmpeg` e `ffprobe` |
 | Leggere una parola ad alta voce | `mpv` o `ffplay` nel `PATH` |
 
 Tutti i dettagli per ogni sistema sono in [Installazione](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-it).
@@ -110,7 +110,7 @@ Tutti i dettagli per ogni sistema sono in [Installazione](https://github.com/Tsu
 
 1. Avvia mpv. Una piccola **finestra di benvenuto** chiede la **lingua di origine** (quella dei sottotitoli, o `auto`) e la **lingua di destinazione**; poi premi **Fine**.
 2. Riproduci un video con sottotitoli e ferma il puntatore su una parola.
-3. Premi `Alt+m` in qualsiasi momento per aprire il menu impostazioni.
+3. Premi `Alt+m` in qualsiasi momento per aprire il menu delle impostazioni.
 
 ### Tasti predefiniti
 
@@ -118,9 +118,9 @@ Tutti i dettagli per ogni sistema sono in [Installazione](https://github.com/Tsu
 |---|---|
 | Apri il sottotitolo in un sito | `c` |
 | Traduzione automatica sì / no | `Alt+t` |
-| Traduzione al passaggio sì / no | `Alt+h` |
+| Traduzione al passaggio del puntatore sì / no | `Alt+h` |
 | Modalità dettagliata sì / no | `Alt+d` |
-| Menu impostazioni | `Alt+m` |
+| Menu delle impostazioni | `Alt+m` |
 | Browser dei sottotitoli | `Alt+b` |
 | Copia il sottotitolo | `Ctrl+Alt+c` |
 | Copia traduzione | `Ctrl+Shift+c` |
@@ -133,15 +133,15 @@ Ogni tasto si può cambiare o disattivare dal menu, in **Scorciatoie**.
 
 ## 🔒 Privacy
 
-Il testo dei sottotitoli e le parole indicate vengono inviati al servizio scelto (o restano sul computer con un modello locale). Le chiavi API sono salvate in chiaro in `esh.conf`: non condividere quel file. Dettagli: [Privacy e sicurezza](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-it).
+Il testo dei sottotitoli e le parole indicate vengono inviati al servizio scelto (o restano sul computer con un modello di IA locale). Le chiavi API sono salvate in chiaro in `esh.conf`: non condividere quel file. Dettagli: [Privacy e sicurezza](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-it).
 
 ## 📚 Documentazione
 
-Tutto il resto (impostazioni, servizi di traduzione, IA, risoluzione dei problemi) è nella [documentazione](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-it).
+Consulta la [wiki di ESH](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-it) per il [riferimento delle impostazioni](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Settings-reference-it), i [servizi di traduzione e la configurazione dell'IA](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Translation-services-it) e la [risoluzione dei problemi](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Troubleshooting-it).
 
 ## 🤖 Dichiarazione sull’IA
 
-Questo progetto è stato **scritto interamente da IA** e **testato da persone**. Nato nel 2024 con un modello ChatGPT gratuito, riscritto nel 2026 con ChatGPT (Sol 5.6) e sviluppato da allora con Claude (Sonnet 5.5, Opus 5.5 e Fable 5.2). Qualche spigolo è possibile; apri una issue se ne trovi.
+Questo progetto è stato **scritto interamente da IA** e **testato da persone**. Nato nel 2024 con un modello ChatGPT gratuito, riscritto nel 2026 con ChatGPT (Sol 5.6) e sviluppato da allora con Claude (Sonnet 5.5, Opus 5.5 e Fable 5.2). Potresti riscontrare qualche imperfezione: se trovi un problema, apri una segnalazione.
 
 ## 🙏 Ringraziamenti
 

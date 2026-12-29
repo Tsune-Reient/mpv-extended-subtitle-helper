@@ -1,14 +1,12 @@
 <div align="center">
 
-# ESH
+# mpv 向け Extended Subtitle Helper (ESH)
 
-**[mpv](https://mpv.io) 向けの拡張字幕ヘルパー**
+**ESH** は **Windows、Linux、macOS** 用の [mpv](https://mpv.io) で利用できる字幕翻訳プラグインです。映画やドラマ、アニメなどを見ながら語学学習ができます。
+
+単語にマウスポインターを合わせると翻訳が表示されます。二言語字幕を有効にして、原文と訳文を同時に読むこともできます。字幕ブラウザでセリフを検索してもう一度再生し、音声やスクリーンショット付きの Anki 学習カードを作成できます。ESH はオンラインの翻訳サービス、AI 翻訳、ローカルの言語モデルに対応しています。
 
 [English](../../README.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · **日本語** · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
-
-見ながら字幕を翻訳：単語を指す、すべての行を翻訳する、お気に入りのサイトで行を開く。
-
-<sub>AI による翻訳です。英語版 README が原文です。</sub>
 
 [![version](https://img.shields.io/github/v/release/Tsune-Reient/mpv-extended-subtitle-helper?label=version&color=blue)](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest)
 ![mpv](https://img.shields.io/badge/mpv-0.41%2B-8a2be2)
@@ -27,19 +25,19 @@
 
 | | |
 |---|---|
-| 🖱️ **ホバー翻訳** | 単語にポインターを置くと、ポップアップに訳が表示されます。読む間は動画を一時停止できます。 |
-| 📖 **詳細モード** | 任意で使える詳しいポップアップ：発音記号、辞書の項目、定義、例文。単語の読み上げもできます。 |
-| 💾 **単語の保存** | ワンクリックで単語・訳・字幕の行を TSV の一覧に追加し、必要なら音声とスクリーンショット付きのカードを Anki に追加します。 |
+| 🖱️ **ホバー翻訳** | 単語にマウスポインターを合わせると、ポップアップに訳文が表示されます。読んでいる間、動画を一時停止できます。 |
+| 📖 **詳細モード** | 発音記号、辞書の項目、語義、例文を表示する詳細なポップアップに切り替えられます。単語の読み上げにも対応しています。 |
+| 💾 **単語の保存** | ワンクリックで単語、訳語、字幕の行を TSV ファイルに保存できます。必要に応じて、音声とスクリーンショット付きのカードを Anki に追加することもできます。 |
 | 🔤 **Click-a-Word** | 単語をクリックすると翻訳サイトや辞書で開きます（Google、DeepL、Linguee、Wiktionary、Oxford、Cambridge など）。 |
-| ✂️ **単語選択** | Ctrl を押しながら複数の単語をドラッグすると、その場で訳し、離すとブラウザで開きます。 |
-| 🌐 **ブラウザで検索** | キー一つで現在の字幕を翻訳サイトに送り、読む間は動画を一時停止します。 |
+| ✂️ **単語選択** | Ctrl を押しながら複数の単語をドラッグすると、語句の翻訳がリアルタイムで表示されます。マウスボタンを離すとブラウザで開きます。 |
+| 🌐 **ブラウザで検索** | キーを1つ押すだけで現在の字幕を翻訳サイトに送信し、読んでいる間は動画を一時停止します。 |
 | 🔁 **自動翻訳** | 再生に合わせてすべての字幕を翻訳し、原文の横に表示します。 |
-| 🤖 **AI 翻訳** | ChatGPT、Claude、Gemini、DeepSeek など、または自分のパソコン上のモデル（Ollama、LM Studio）。 |
+| 🤖 **AI 翻訳** | ChatGPT、Claude、Gemini、DeepSeek などのモデルや、ローカル環境のモデル（Ollama、LM Studio）を使えます。 |
 | 🎞️ **字幕スライド** | 再生バーが出ると字幕が上がり、隠れると下がります。uosc、mpv 標準の OSC、ModernZ などで動作します。 |
-| 🗂️ **字幕ブラウザ** | トラックの全行を一覧する別ウィンドウ：再生に追従し、検索でき、ダブルクリックで移動し、第二言語を並べて表示します。 |
-| 🎨 **設定メニュー** | すべてプレーヤー内で設定できます：複数のメニューテーマ、30 以上の配色、34 の表示言語。 |
+| 🗂️ **字幕ブラウザ** | 字幕トラックのすべての行を独立したウィンドウに表示します。再生位置に追従し、検索やダブルクリックでのシーク、別の言語の字幕を並べて表示できます。 |
+| 🎨 **設定メニュー** | プレーヤー内ですべて設定できます。複数のメニューテーマ、30 種類以上のカラーテーマ、34 種類の表示言語に対応しています。 |
 
-ホバー翻訳と自動翻訳はアカウントなしでプレーヤー内で動きます。既定のサービス（MyMemory）は無料でキー不要です。
+ホバー翻訳と自動翻訳はアカウントなしでプレーヤー内で動きます。既定のサービスである MyMemory は無料で、API キーも不要です。
 
 ## 📸 スクリーンショット
 
@@ -48,7 +46,7 @@
 | ![詳細モード](../../assets/screenshots/detailed-mode.png)<br>**詳細モード** | ![単語選択](../../assets/screenshots/word-selection.png)<br>**単語選択** |
 | ![自動翻訳](../../assets/screenshots/auto-translation.png)<br>**自動翻訳** | ![字幕スライド](../../assets/screenshots/subtitle-slide.png)<br>**字幕スライド** |
 | ![字幕ブラウザ](../../assets/screenshots/subtitle-browser.png)<br>**字幕ブラウザ** | ![設定メニュー](../../assets/screenshots/settings-menu.png)<br>**設定メニュー** |
-| ![すべての設定がプレーヤー内に](../../assets/screenshots/settings-menu-hover.png)<br>**すべての設定がプレーヤー内に** | ![ようこそウィンドウ](../../assets/screenshots/welcome-window.png)<br>**ようこそウィンドウ** |
+| ![すべての設定がプレーヤー内に](../../assets/screenshots/settings-menu-hover.png)<br>**すべての設定がプレーヤー内に** | ![ようこそ画面](../../assets/screenshots/welcome-window.png)<br>**ようこそ画面** |
 
 ## 🚀 インストール
 
@@ -71,7 +69,7 @@ curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 irm https://tsune-reient.github.io/esh.ps1 | iex
 ```
 
-インストーラーは mpv の設定フォルダーを探し（Windows ではポータブル版も。複数あれば確認します）、最新の ESH をダウンロードして導入します。**更新するにはもう一度実行してください**。設定は保持されます（新しい項目は確認してから追加します）。不足している任意のプログラムとその入れ方も表示します。プレーヤーからも更新できます：**Alt+m、更新**。`--check`（Windows は `-Check`）を付けると更新の確認だけを行います。詳しくは [インストール](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-ja)。
+インストーラーは mpv の設定フォルダーを検索し（Windows ではポータブル版も検索し、複数見つかれば選択を求めます）、最新の ESH をダウンロードしてインストールします。**更新するにはもう一度実行してください**。既存の設定は保持されます（新しい設定項目は確認してから追加します）。インストーラーはシステムの言語で表示され（メニューに対応するすべての言語をサポート）、不足している任意の追加プログラムとそのインストール方法を案内します。プレーヤーからも更新できます：**Alt+m、更新**。`--check`（Windows は `-Check`）を付けると更新の確認だけを行います。詳しくは [インストール](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-ja)。
 
 <details>
 <summary><b>手動インストール</b></summary>
@@ -92,7 +90,7 @@ irm https://tsune-reient.github.io/esh.ps1 | iex
 ESH は翻訳サービスへの接続に `curl` を使います（Windows 10/11 と macOS には同梱。Linux ではパッケージマネージャーで導入してください）。
 
 <details>
-<summary><b>任意の追加ソフト</b></summary>
+<summary><b>任意の追加プログラム</b></summary>
 
 <br>
 
@@ -108,7 +106,7 @@ ESH は翻訳サービスへの接続に `curl` を使います（Windows 10/11 
 
 ## ⚡ クイックスタート
 
-1. mpv を起動します。小さな**ようこそウィンドウ**で**元の言語**（字幕の言語、または `auto`）と**訳す言語**を選び、**完了** を押します。
+1. mpv を起動します。小さな**ようこそ画面**で**翻訳元の言語**（字幕の言語、または `auto`）と **翻訳先の言語**を選び、**完了** を押します。
 2. 字幕付きの動画を再生し、単語にポインターを置きます。
 3. `Alt+m` でいつでも設定メニューを開けます。
 
@@ -133,19 +131,19 @@ ESH は翻訳サービスへの接続に `curl` を使います（Windows 10/11 
 
 ## 🔒 プライバシー
 
-字幕の文章と指した単語は、選んだ翻訳サービスに送信されます（ローカル AI モデルならパソコン内に留まります）。API キーは `esh.conf` に平文で保存されるため、このファイルは共有しないでください。詳細：[プライバシーとセキュリティ](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-ja)。
+字幕のテキストとポインターを合わせた単語は、選択した翻訳サービスに送信されます（ローカル AI モデルならパソコン内に留まります）。API キーは `esh.conf` に平文で保存されるため、このファイルは共有しないでください。詳細：[プライバシーとセキュリティ](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-ja)。
 
 ## 📚 ドキュメント
 
-その他すべて（全設定、翻訳サービス、AI の設定、トラブル対処）は[ドキュメント](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-ja)にあります。
+[ESH Wiki](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-ja) では、[設定リファレンス](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Settings-reference-ja)、[翻訳サービスと AI の設定](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Translation-services-ja)、[トラブルシューティング](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Troubleshooting-ja) をご覧いただけます。
 
 ## 🤖 AI の利用について
 
-このプロジェクトは**すべて AI が書き**、**人間がテスト**しています。2024 年に無料の ChatGPT モデルで始まり、2026 年に ChatGPT（Sol 5.6）で書き直され、以後は Claude（Sonnet 5.5、Opus 5.5、Fable 5.2）で開発しています。粗い部分があるかもしれません。見つけたら issue を立ててください。
+このプロジェクトのコードは **すべて AI が記述** し、**人間がテスト** しています。2024 年に無料の ChatGPT モデルで開発を始め、2026 年に ChatGPT（Sol 5.6）で全面的に書き直し、それ以降は Claude（Sonnet 5.5、Opus 5.5、Fable 5.2）を使って開発を続けています。不完全な点が残っている可能性があります。問題を見つけたら、Issue を作成してください。
 
 ## 🙏 謝辞
 
-- [**interSubs**](https://github.com/oltodosel/interSubs) (oltodosel): 詳細モードの着想元（複数辞書のスクロール式ポップアップ、発音、オフライン辞書、単語の保存）。
+- [**interSubs**](https://github.com/oltodosel/interSubs) (oltodosel): 詳細モードの着想元（複数の辞書を利用できるスクロール式のポップアップ、発音、オフライン辞書、単語の保存）。
 - [**Anki**](https://apps.ankiweb.net/), [**AnkiConnect**](https://github.com/FooSoft/anki-connect): 暗記カードと、ESH が保存した単語を送るアドオン。
 - [**PotPlayer**](https://potplayer.daum.net/): 字幕スライドと字幕ブラウザの着想元。
 - [**uosc**](https://github.com/tomasklaen/uosc) (tomasklaen): メニューの外観とスライドの手本。
