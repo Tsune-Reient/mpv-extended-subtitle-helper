@@ -59,6 +59,12 @@ Pasang **mpv 0.41 atau lebih baru**, lalu gunakan pemasang dari halaman [Release
 | Windows | `install-windows.zip` | klik ganda `.bat` |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
+Di Linux dan macOS, Anda juga dapat mengunduh dan menjalankan penginstal dengan satu perintah di terminal:
+
+```bash
+curl -fsSL https://tsune-reient.github.io/mpv-extended-subtitle-helper/install.sh | bash
+```
+
 Pemasang mencari folder konfigurasi mpv (di Windows juga mpv portabel; bertanya bila ada beberapa), mengunduh ESH terbaru, dan memasangnya. **Jalankan lagi untuk memperbarui**; pengaturan Anda dipertahankan (yang baru ditambahkan hanya setelah bertanya). Ia juga memberi tahu program opsional yang belum ada dan cara memasangnya. Bisa juga memperbarui dari pemutar: **Alt+m, Pembaruan**. Dengan `--check` (Windows: `-Check`) hanya memeriksa pembaruan. Selengkapnya di [Instalasi](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-id).
 
 <details>

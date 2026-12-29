@@ -59,6 +59,12 @@ Nainstalujte **mpv 0.41 nebo novější** a pak použijte instalátor ze stránk
 | Windows | `install-windows.zip` | poklepejte na `.bat` |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
+V systémech Linux a macOS můžete instalační skript také stáhnout a spustit jediným příkazem v terminálu:
+
+```bash
+curl -fsSL https://tsune-reient.github.io/mpv-extended-subtitle-helper/install.sh | bash
+```
+
 Instalátor najde konfigurační složku mpv (ve Windows i přenosné mpv; je-li jich víc, zeptá se), stáhne nejnovější ESH a nainstaluje ho. **Aktualizaci provedete dalším spuštěním**; nastavení zůstanou (nová se přidají až po dotazu). Také oznámí, které volitelné programy chybí a jak je nainstalovat. Aktualizovat lze i z přehrávače: **Alt+m, Aktualizace**. S `--check` (Windows: `-Check`) instalátor jen zkontroluje aktualizace. Více v [Instalace](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-cs).
 
 <details>

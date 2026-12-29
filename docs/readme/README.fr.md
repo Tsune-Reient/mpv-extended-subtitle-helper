@@ -59,6 +59,12 @@ Installez **mpv 0.41 ou plus récent**, puis utilisez l’installateur de la pag
 | Windows | `install-windows.zip` | double-clic sur le `.bat` |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
+Sous Linux et macOS, vous pouvez également télécharger et exécuter le programme d’installation en une seule commande dans le terminal :
+
+```bash
+curl -fsSL https://tsune-reient.github.io/mpv-extended-subtitle-helper/install.sh | bash
+```
+
 L’installateur trouve votre dossier de configuration mpv (sous Windows aussi un mpv portable ; s’il y en a plusieurs, il demande), télécharge le dernier ESH et l’installe. **Relancez-le pour mettre à jour** ; vos réglages sont conservés (les nouveaux ne sont ajoutés qu’après demande). Il signale aussi les programmes facultatifs manquants et comment les installer. Mise à jour possible depuis le lecteur : **Alt+m, Mise à jour**. Avec `--check` (Windows : `-Check`), il ne fait que chercher les mises à jour. Voir [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-fr).
 
 <details>

@@ -59,6 +59,12 @@
 | Windows | `install-windows.zip` | `.bat` पर डबल-क्लिक करें |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
+Linux और macOS पर आप टर्मिनल में एक ही कमांड से इंस्टॉलर डाउनलोड और चला सकते हैं:
+
+```bash
+curl -fsSL https://tsune-reient.github.io/mpv-extended-subtitle-helper/install.sh | bash
+```
+
 इंस्टॉलर आपका mpv कॉन्फ़िग फ़ोल्डर ढूँढता है (Windows पर पोर्टेबल mpv भी; कई हों तो पूछता है), नवीनतम ESH डाउनलोड करके इंस्टॉल करता है। **अपडेट के लिए इसे फिर चलाएँ**; आपकी सेटिंग्स बनी रहती हैं (नई सेटिंग्स पूछकर ही जुड़ती हैं)। यह गायब वैकल्पिक प्रोग्राम और उन्हें इंस्टॉल करने का तरीका भी बताता है। प्लेयर से भी अपडेट कर सकते हैं: **Alt+m, अपडेट**। `--check` (Windows: `-Check`) से केवल अपडेट की जाँच होती है। अधिक जानकारी [इंस्टॉलेशन](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-hi) में।
 
 <details>
