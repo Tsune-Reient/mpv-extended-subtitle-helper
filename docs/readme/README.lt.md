@@ -59,6 +59,12 @@ Vertimas užvedus ir automatinis vertimas veikia be paskyros: numatytoji paslaug
 | Windows | `install-windows.zip` | dukart spustelėkite `.bat` |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
+Linux ir macOS sistemose diegimo programą taip pat galima atsisiųsti ir paleisti viena terminalo komanda:
+
+```bash
+curl -fsSL https://tsune-reient.github.io/mpv-extended-subtitle-helper/install.sh | bash
+```
+
 Diegimo programa randa mpv nustatymų aplanką (Windows sistemoje ir nešiojamąjį mpv; jei jų keli, paklausia), atsisiunčia naujausią ESH ir įdiegia. **Norėdami atnaujinti, paleiskite ją dar kartą**; nustatymai išlieka (nauji pridedami tik paklausus). Ji taip pat praneša, kurių pasirenkamų programų trūksta ir kaip jas įdiegti. Atnaujinti galima ir iš grotuvo: **Alt+m, Atnaujinimas**. Su `--check` (Windows: `-Check`) tik tikrinami atnaujinimai. Daugiau: [Diegimas](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-lt).
 
 <details>

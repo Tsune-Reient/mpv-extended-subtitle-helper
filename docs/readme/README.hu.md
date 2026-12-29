@@ -59,6 +59,12 @@ Telepítsd az **mpv 0.41 vagy újabb** változatát, majd használd a telepítő
 | Windows | `install-windows.zip` | dupla kattintás a `.bat` fájlra |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
+Linuxon és macOS-en egyetlen terminálparanccsal is letöltheti és futtathatja a telepítőt:
+
+```bash
+curl -fsSL https://tsune-reient.github.io/mpv-extended-subtitle-helper/install.sh | bash
+```
+
 A telepítő megkeresi az mpv beállítómappáját (Windowson a hordozható mpv-t is; ha több van, megkérdezi), letölti a legújabb ESH-t és telepíti. **Frissítéshez futtasd újra**; a beállításaid megmaradnak (az újak csak kérdés után kerülnek be). Azt is megmondja, mely választható programok hiányoznak és hogyan telepíthetők. A lejátszóból is frissíthetsz: **Alt+m, Frissítés**. A `--check` (Windows: `-Check`) kapcsolóval csak frissítést keres. Bővebben: [Telepítés](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-hu).
 
 <details>
