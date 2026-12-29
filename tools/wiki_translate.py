@@ -145,6 +145,46 @@ def tree_labels(fence, labels):
         name = raw.split(" (")[0].rstrip()
         yield labels.get(name, name)
 
+def translator_tree(fence):
+    # Recognize the one documented Translator diagram, never arbitrary code.
+    lines = fence.splitlines()
+    return (len(lines) == 12 and lines[0].strip() == "```"
+            and lines[1] == "Translator" and lines[2] == "├─ ‹ Back"
+            and lines[3].startswith("├─ MyMemory ")
+            and lines[4].startswith("│    · MyMemory email ")
+            and lines[5] == "└─ Advanced ›"
+            and all(TREE.match(line) for line in lines[6:-1]))
+
+
+def validate_translator_tree(src, translated, labels):
+    a,b = src.splitlines(), translated.splitlines()
+    if len(a) != len(b) or a[0] != b[0] or a[-1] != b[-1]:
+        raise ValueError("Translator diagram dimensions changed")
+    if b[1] != labels.get(a[1], a[1]):
+        raise ValueError("Translator diagram root label mismatch")
+    # Match the exact branch or child bullet prefix, then compare all
+    # dot-separated UI labels. Parentheses are explanatory prose.
+    prefix = re.compile(r"^([│ ]*(?:[├└]─|·) +)")
+    def parts(line):
+        m = prefix.match(line)
+        if not m:
+            raise ValueError("Translator diagram branch changed")
+        text = line[m.end():].strip()
+        annotation = re.search(r" +\(([^()]+)\)$", text)
+        if annotation:
+            text = text[:annotation.start()]
+        return m[1], re.split(r" +· +", text), bool(annotation)
+    def local(label):
+        suffix = " ›" if label.endswith(" ›") else ""
+        name = label.removesuffix(suffix) if suffix else label
+        return labels.get(name, name) + suffix
+    for old,new in zip(a[2:-1], b[2:-1]):
+        pre, names, old_note = parts(old)
+        new_pre, new_names, new_note = parts(new)
+        if pre != new_pre or old_note != new_note or [local(x) for x in names] != new_names:
+            raise ValueError("Translator diagram branch, label or annotation changed: " + old)
+
+
 def validate(src, translated, lang):
     if not translated.strip() or translated.strip() == src.strip():
         raise ValueError("Empty or unchanged translation")
@@ -161,6 +201,9 @@ def validate(src, translated, lang):
     if len(sf) != len(tf):
         raise ValueError("Code fence count changed")
     for a,b in zip(sf,tf):
+        if translator_tree(a):
+            validate_translator_tree(a,b,ui_labels(lang))
+            continue
         if not menu_tree(a):
             if a != b:
                 raise ValueError("Code fence changed")
@@ -232,7 +275,7 @@ def bundle(page, lang):
     return {"page":page, "language":lang, "source_sha":digest(src), "target_sha":digest(existing),
             "glossary_sha":digest(json.dumps(ui_labels(lang),sort_keys=True,ensure_ascii=False)),
             "status":state, "changed_sections":changes,
-            "instructions":"Translate the entire Markdown document in context. Keep all headings and table shapes, commands, inline literals, config keys, shortcuts, URLs and screenshots; translate link labels and use the exact supplied UI glossary. Internal Wiki page links are already localized. Translate the settings-menu diagram using exact UI labels, preserving tree indentation and branch order; translate explanatory parentheses. Copy other fenced blocks verbatim. Return only translated Markdown body, not the wrapper or JSON.",
+            "instructions":"Translate the entire Markdown document in context. Keep all headings and table shapes, commands, inline literals, config keys, shortcuts, URLs and screenshots; translate link labels and use the exact supplied UI glossary. Internal Wiki page links are already localized. Translate the settings-menu and Translator diagrams using exact UI labels, preserving tree indentation, branch order and dot-separated child labels; translate explanatory parentheses. Copy other fenced blocks verbatim. Return only translated Markdown body, not the wrapper or JSON.",
             "source":"".join(LINK.sub(lambda m: "](" + rewrite(m[1],lang) + ")", x)
                         if t == "prose" else x for t,x in blocks(src)),
             "glossary":ui_labels(lang), "existing_translation":strip_wrapper(existing) if existing else ""}
