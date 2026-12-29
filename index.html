@@ -77,9 +77,14 @@
     .card p{color:var(--muted);font-size:.95rem;margin-bottom:0}
     .gallery{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:30px}
     .gallery figcaption strong{color:var(--text);display:block;font-size:.98rem}
-    .install{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .install{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
     .install .card{display:flex;flex-direction:column;align-items:flex-start}
     .install .button{margin-top:18px}
+    .install .card{min-width:0}
+    .install-command{width:100%;min-width:0;max-width:100%;white-space:pre-wrap;overflow-wrap:anywhere;margin:12px 0 0;padding:12px;background:#262d45;border-radius:6px;line-height:1.55}
+    .install-command code{background:transparent;padding:0;white-space:inherit}
+    .copy-command{cursor:pointer;font:inherit;font-weight:650}
+    .manual-install{margin-top:18px!important}
     code,kbd{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.9em;color:#e3ddff;background:#262d45;border-radius:4px;padding:.13em .35em;overflow-wrap:anywhere}
     ol.steps{padding-left:1.3em;margin:28px 0 0}
     .steps li{padding-left:5px;margin:6px 0;color:var(--muted)}
@@ -153,7 +158,7 @@
       <p class="intro">First install <a href="https://mpv.io/installation/">mpv 0.41 or newer</a>, then download the installer for your operating system from the latest GitHub release.</p>
       <div class="install">
         <article class="card"><h3>Windows</h3><p>Extract <code>install-windows.zip</code> and run the included batch file.</p><a class="button secondary" href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest/download/install-windows.zip">Download Windows installer</a></article>
-        <article class="card"><h3>Linux &amp; macOS</h3><p>Download the shell script, open a terminal in its folder and run:</p><p style="margin-top:12px"><code>bash install-linux-macos.sh</code></p><a class="button secondary" href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest/download/install-linux-macos.sh">Download shell installer</a></article>
+        <article class="card"><h3>Linux &amp; macOS</h3><p>Run this command in your terminal to download and launch the latest interactive installer:</p><pre class="install-command"><code id="curl-install">curl -fsSL https://tsune-reient.github.io/mpv-extended-subtitle-helper/install.sh | bash</code></pre><button class="button secondary copy-command" type="button" id="copy-install">Copy command</button><p class="manual-install">Or download the shell installer and run <code>bash install-linux-macos.sh</code>.</p><a class="button secondary" href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest/download/install-linux-macos.sh">Download shell installer</a></article>
       </div>
       <ol class="steps">
         <li><strong>Install ESH</strong> using the installer above.</li>
@@ -184,5 +189,20 @@
   <p>Extended Subtitle Helper (ESH) · <a href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/blob/main/LICENSE">GPL-3.0</a></p>
   <p><a href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper">Source code</a> · <a href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/issues">Report an issue</a> · <a href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases">Releases</a></p>
 </div></footer>
+<script>
+    document.getElementById('copy-install').addEventListener('click', async function () {
+      const command = document.getElementById('curl-install');
+      try {
+        await navigator.clipboard.writeText(command.textContent);
+        this.textContent = 'Copied!';
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(command);
+        window.getSelection().removeAllRanges();
+        window.getSelection().addRange(range);
+        this.textContent = 'Selected — copy manually';
+      }
+    });
+</script>
 </body>
 </html>
