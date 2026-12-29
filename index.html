@@ -157,8 +157,8 @@
       <p class="eyebrow">Quick start</p><h2>Start watching in three steps.</h2>
       <p class="intro">First install <a href="https://mpv.io/installation/">mpv 0.41 or newer</a>, then download the installer for your operating system from the latest GitHub release.</p>
       <div class="install">
-        <article class="card"><h3>Windows</h3><p>Extract <code>install-windows.zip</code> and run the included batch file.</p><a class="button secondary" href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest/download/install-windows.zip">Download Windows installer</a></article>
-        <article class="card"><h3>Linux &amp; macOS</h3><p>Run this command in your terminal to download and launch the latest interactive installer:</p><pre class="install-command"><code id="curl-install">curl -fsSL https://tsune-reient.github.io/esh.sh | bash</code></pre><button class="button secondary copy-command" type="button" id="copy-install">Copy command</button><p class="manual-install">Or download the shell installer and run <code>bash install-linux-macos.sh</code>.</p><a class="button secondary" href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest/download/install-linux-macos.sh">Download shell installer</a></article>
+        <article class="card"><h3>Windows</h3><p>Run this command in PowerShell to download and launch the latest interactive installer:</p><pre class="install-command"><code id="powershell-install">irm https://tsune-reient.github.io/esh.ps1 | iex</code></pre><button class="button secondary copy-command" type="button" data-command="powershell-install" aria-label="Copy Windows command">Copy command</button><p class="manual-install">Or extract <code>install-windows.zip</code> and run the included batch file.</p><a class="button secondary" href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest/download/install-windows.zip">Download Windows installer</a></article>
+        <article class="card"><h3>Linux &amp; macOS</h3><p>Run this command in your terminal to download and launch the latest interactive installer:</p><pre class="install-command"><code id="curl-install">curl -fsSL https://tsune-reient.github.io/esh.sh | bash</code></pre><button class="button secondary copy-command" type="button" data-command="curl-install" aria-label="Copy Linux and macOS command">Copy command</button><p class="manual-install">Or download the shell installer and run <code>bash install-linux-macos.sh</code>.</p><a class="button secondary" href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest/download/install-linux-macos.sh">Download shell installer</a></article>
       </div>
       <ol class="steps">
         <li><strong>Install ESH</strong> using the installer above.</li>
@@ -190,8 +190,8 @@
   <p><a href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper">Source code</a> · <a href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/issues">Report an issue</a> · <a href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases">Releases</a></p>
 </div></footer>
 <script>
-    document.getElementById('copy-install').addEventListener('click', async function () {
-      const command = document.getElementById('curl-install');
+    document.querySelectorAll('.copy-command').forEach(button => button.addEventListener('click', async function () {
+      const command = document.getElementById(this.dataset.command);
       try {
         await navigator.clipboard.writeText(command.textContent);
         this.textContent = 'Copied!';
@@ -202,7 +202,7 @@
         window.getSelection().addRange(range);
         this.textContent = 'Selected — copy manually';
       }
-    });
+    }));
 </script>
 </body>
 </html>
