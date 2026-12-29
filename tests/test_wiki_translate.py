@@ -71,6 +71,45 @@ class WikiReviewTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             wt.validate(src, tr.replace("Общие", "Общая"), "ru")
 
+    def test_translator_diagram(self):
+        src = """# Translator
+
+```
+Translator
+├─ ‹ Back
+├─ MyMemory               (no key needed)
+│    · MyMemory email      (optional)
+└─ Advanced ›
+     ├─ Google             · Google Translate API key
+     ├─ Yandex             · Yandex API key
+     ├─ DeepL              · DeepL API key
+     ├─ LLM                · LLM provider · LLM model · LLM API key
+     └─ Custom API         · Custom API URL · Custom API key · Custom API answer
+```
+"""
+        tr = """# Переводчик
+
+```
+Переводчик
+├─ ‹ Назад
+├─ MyMemory               (ключ не нужен)
+│    · Email для MyMemory (необязательно)
+└─ Дополнительно ›
+     ├─ Google            · Ключ API Google Translate
+     ├─ Яндекс            · Ключ API Яндекса
+     ├─ DeepL             · Ключ API DeepL
+     ├─ LLM               · Поставщик LLM · Модель LLM · Ключ API LLM
+     └─ Свой API          · URL своего API · Ключ своего API · Формат ответа API
+```
+"""
+        wt.validate(src, tr, "ru")
+        for bad in (tr.replace("Яндекс ", "Yandex "),
+                    tr.replace("│    ·", "│   ·"),
+                    tr.replace(" · Модель LLM", ""),
+                    tr.replace(" (необязательно)", "")):
+            with self.assertRaises(ValueError):
+                wt.validate(src, bad, "ru")
+
     def test_status_legacy_manual_untouched(self):
         p = self.wiki / "Home-ru.md"
         p.write_text("<!-- esh-mt abc def -->\nOld")
