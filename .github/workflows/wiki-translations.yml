@@ -1,97 +1,23 @@
-name: Wiki translations
+name: Wiki translation review
 on:
   gollum:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/wiki-translations.yml', 'tools/wiki_translate.py', 'tools/wiki_labels.json', 'tools/wiki_navigation.py']
+    paths:
+      - '.github/workflows/wiki-translations.yml'
+      - 'tools/wiki_translate.py'
+      - 'scripts/esh/intl/**'
 permissions:
   contents: read
-concurrency:
-  group: wiki-translations
-  cancel-in-progress: false
-
 jobs:
-  plan:
-    runs-on: ubuntu-latest
-    outputs:
-      locales: ${{ steps.plan.outputs.locales }}
-      source: ${{ steps.plan.outputs.source }}
-    steps:
-      - uses: actions/checkout@v6
-        with:
-          persist-credentials: false
-      - id: plan
-        run: |
-          git clone --depth 1 "https://github.com/$GITHUB_REPOSITORY.wiki.git" wiki
-          echo "source=$(git -C wiki rev-parse HEAD)" >> "$GITHUB_OUTPUT"
-          echo "locales=$(python3 tools/wiki_translate.py plan)" >> "$GITHUB_OUTPUT"
-
-  translate:
-    needs: plan
-    if: needs.plan.outputs.locales != '[]'
-    runs-on: ubuntu-latest
-    timeout-minutes: 45
-    strategy:
-      fail-fast: false
-      matrix:
-        lang: ${{ fromJSON(needs.plan.outputs.locales) }}
-    steps:
-      - uses: actions/checkout@v6
-        with:
-          persist-credentials: false
-      - uses: actions/setup-python@v6
-        with:
-          python-version: '3.12'
-      - name: Fetch public wiki and verified M2M100 weights
-        run: |
-          git clone --depth 1 "https://github.com/$GITHUB_REPOSITORY.wiki.git" wiki
-          test "$(git -C wiki rev-parse HEAD)" = "${{ needs.plan.outputs.source }}"
-          mkdir model
-          cd model
-          pip install -q 'ctranslate2>=4.6,<5' sentencepiece opencc-python-reimplemented
-          for file in config.json shared_vocabulary.json sentencepiece.bpe.model model.bin; do
-            curl -fsSL --retry 3 "https://huggingface.co/mydubber-org/m2m100-418M-ct2-int8/resolve/71ff251591f41fa743595db5577a144460d77296/$file" -o "$file"
-          done
-          echo "590e9c7e229e84de8affe7b15487660a286d3d76e44a4ca10e33099b198d9a76  model.bin" | sha256sum -c
-      - name: Translate changed guides and check Markdown
-        run: python tools/wiki_translate.py "${{ matrix.lang }}"
-      - uses: actions/upload-artifact@v4
-        with:
-          name: wiki-${{ matrix.lang }}
-          path: generated/*.md
-          if-no-files-found: error
-          retention-days: 2
-
-  publish:
-    needs: [plan, translate]
-    if: always() && needs.plan.result == 'success' && (needs.translate.result == 'success' || (needs.translate.result == 'skipped' && github.event_name != 'gollum'))
-    permissions:
-      contents: write
+  report:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - uses: actions/download-artifact@v4
-        if: needs.translate.result == 'success'
-        with:
-          pattern: wiki-*
-          merge-multiple: true
-          path: generated
-      - name: Check revision and assemble translations
+      - name: Report stale and unreviewed pages
         run: |
           git clone --depth 1 "https://github.com/$GITHUB_REPOSITORY.wiki.git" wiki
-          test "$(git -C wiki rev-parse HEAD)" = "${{ needs.plan.outputs.source }}"
-          python3 tools/wiki_translate.py publish
-          python3 tools/wiki_navigation.py
-          cd wiki
-          git add -- '*.md'
-          git diff --cached --quiet && exit 0
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Sync ESH wiki translations with English guides'
-      - name: Publish without overwriting concurrent edits
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          git -C wiki -c credential.helper='!gh auth git-credential' push origin HEAD
-
+          python3 tools/wiki_translate.py status >> "$GITHUB_STEP_SUMMARY"
