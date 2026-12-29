@@ -62,7 +62,7 @@
 Linux ve macOS’ta yükleyiciyi terminalde tek bir komutla indirip çalıştırabilirsiniz:
 
 ```bash
-curl -fsSL https://tsune-reient.github.io/mpv-extended-subtitle-helper/install.sh | bash
+curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 ```
 
 Yükleyici mpv yapılandırma klasörünüzü bulur (Windows’ta taşınabilir mpv’yi de; birden fazlaysa sorar), en yeni ESH’yi indirip kurar. **Güncellemek için yeniden çalıştırın**; ayarlarınız korunur (yenileri yalnızca sorduktan sonra eklenir). Eksik isteğe bağlı programları ve nasıl kurulacaklarını da söyler. Oynatıcıdan da güncelleyebilirsiniz: **Alt+m, Güncelleme**. `--check` (Windows: `-Check`) yalnızca güncelleme arar. Ayrıntılar: [Kurulum](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-tr).

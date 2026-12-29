@@ -62,7 +62,7 @@ Installer **mpv 0.41 eller nyere**, og brug derefter installationsprogrammet fra
 På Linux og macOS kan du også hente og køre installationsprogrammet med én kommando i terminalen:
 
 ```bash
-curl -fsSL https://tsune-reient.github.io/mpv-extended-subtitle-helper/install.sh | bash
+curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 ```
 
 Installationsprogrammet finder din mpv-konfigurationsmappe (på Windows også en bærbar mpv; er der flere, spørger det), henter den nyeste ESH og installerer den. **Kør det igen for at opdatere**; dine indstillinger bevares (nye tilføjes kun efter at have spurgt). Det fortæller også, hvilke valgfrie programmer der mangler, og hvordan de installeres. Du kan også opdatere fra afspilleren: **Alt+m, Opdatering**. Med `--check` (Windows: `-Check`) søges kun efter opdateringer. Mere i [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-da).

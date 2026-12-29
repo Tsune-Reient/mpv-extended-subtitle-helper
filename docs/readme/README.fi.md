@@ -62,7 +62,7 @@ Asenna **mpv 0.41 tai uudempi** ja käytä sitten asennusohjelmaa sivulta [Relea
 Linuxissa ja macOS:ssä voit myös ladata ja suorittaa asennusohjelman yhdellä päätekomennolla:
 
 ```bash
-curl -fsSL https://tsune-reient.github.io/mpv-extended-subtitle-helper/install.sh | bash
+curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 ```
 
 Asennusohjelma löytää mpv:n asetuskansion (Windowsissa myös siirrettävän mpv:n; jos niitä on useita, se kysyy), lataa uusimman ESH:n ja asentaa sen. **Päivitä suorittamalla se uudelleen**; asetuksesi säilyvät (uudet lisätään vasta kysymisen jälkeen). Se myös kertoo puuttuvat valinnaiset ohjelmat ja niiden asennuksen. Päivittää voi myös soittimesta: **Alt+m, Päivitys**. Valitsimella `--check` (Windows: `-Check`) vain tarkistetaan päivitykset. Lisää: [Asennus](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-fi).

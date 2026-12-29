@@ -62,7 +62,7 @@ Paigalda **mpv 0.41 või uuem** ja kasuta siis paigaldajat lehelt [Releases](../
 Linuxis ja macOS-is saab paigaldaja alla laadida ja käivitada ka ühe terminalikäsuga:
 
 ```bash
-curl -fsSL https://tsune-reient.github.io/mpv-extended-subtitle-helper/install.sh | bash
+curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 ```
 
 Paigaldaja leiab mpv seadete kausta (Windowsis ka kaasaskantava mpv; mitme korral küsib), laadib alla uusima ESH ja paigaldab selle. **Uuendamiseks käivita see uuesti**; seaded jäävad alles (uued lisatakse alles pärast küsimist). Samuti ütleb see, millised valikulised programmid puuduvad ja kuidas neid paigaldada. Uuendada saab ka pleierist: **Alt+m, Uuendamine**. Võtmega `--check` (Windows: `-Check`) otsitakse ainult uuendusi. Lähemalt: [Paigaldamine](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-et).

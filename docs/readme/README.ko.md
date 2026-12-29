@@ -62,7 +62,7 @@
 Linux와 macOS에서는 터미널 명령 하나로 설치 프로그램을 다운로드하고 실행할 수도 있습니다:
 
 ```bash
-curl -fsSL https://tsune-reient.github.io/mpv-extended-subtitle-helper/install.sh | bash
+curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 ```
 
 설치 프로그램은 mpv 설정 폴더를 찾고(Windows에서는 휴대용 mpv도. 여러 개면 물어봅니다) 최신 ESH를 받아 설치합니다. **업데이트하려면 다시 실행하세요**. 설정은 유지됩니다(새 설정은 물어본 뒤에만 추가). 없는 선택 프로그램과 설치 방법도 알려 줍니다. 플레이어에서도 업데이트할 수 있습니다: **Alt+m, 업데이트**. `--check`(Windows: `-Check`)를 붙이면 업데이트 확인만 합니다. 자세한 내용은 [설치](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-ko).
