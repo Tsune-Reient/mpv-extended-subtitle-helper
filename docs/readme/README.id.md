@@ -1,12 +1,13 @@
 <div align="center">
 
-# ESH
+# Extended Subtitle Helper (ESH) untuk mpv
 
-**Pembantu subtitle lanjutan untuk [mpv](https://mpv.io)**
+**ESH** adalah plugin terjemahan subtitel untuk [mpv](https://mpv.io) di **Windows, Linux, dan macOS**. Gunakan ESH untuk belajar bahasa sambil menonton film, serial TV, dan anime.
+
+Letakkan kursor di atas kata untuk melihat terjemahannya, atau aktifkan subtitel dwibahasa agar teks asli dan terjemahannya dapat dibaca berdampingan. Cari baris tertentu di penjelajah subtitel, putar kembali bagian tersebut, lalu buat kartu hafalan Anki dengan audio dan tangkapan layar. ESH mendukung layanan terjemahan daring, terjemahan berbasis AI, dan model bahasa lokal.
 
 [English](../../README.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · **Bahasa Indonesia** · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
 
-Terjemahkan subtitle sambil menonton: arahkan ke sebuah kata, terjemahkan tiap baris, atau buka satu baris di situs favorit.
 
 <sub>Diterjemahkan oleh AI; README bahasa Inggris adalah acuannya.</sub>
 
@@ -17,7 +18,7 @@ Terjemahkan subtitle sambil menonton: arahkan ke sebuah kata, terjemahkan tiap b
 
 <br>
 
-<img src="../../assets/screenshots/hover.png" alt="Terjemahan saat diarahkan" width="720">
+<img src="../../assets/screenshots/hover.png" alt="Terjemahan saat kursor di atas kata" width="720">
 
 </div>
 
@@ -27,32 +28,32 @@ Terjemahkan subtitle sambil menonton: arahkan ke sebuah kata, terjemahkan tiap b
 
 | | |
 |---|---|
-| 🖱️ **Terjemahan saat diarahkan** | Diamkan penunjuk pada sebuah kata dan popup menampilkan terjemahannya. Video bisa dijeda selagi Anda membaca. |
-| 📖 **Mode detail** | Popup opsional yang lebih lengkap: fonetik, entri kamus, definisi, contoh. Dengarkan katanya. |
-| 💾 **Menyimpan kata** | Satu klik menambahkan kata, terjemahan, dan baris subtitlenya ke daftar TSV, dan bila mau, kartu beraudio dan bertangkapan layar ke Anki. |
+| 🖱️ **Terjemahan saat kursor di atas kata** | Diamkan kursor pada sebuah kata dan pop-up menampilkan terjemahannya. Video bisa dijeda selagi Anda membaca. |
+| 📖 **Mode detail** | Pop-up opsional yang lebih lengkap: transkripsi fonetik, entri kamus, definisi, dan contoh kalimat. Dengarkan juga pelafalan kata. |
+| 💾 **Menyimpan kata** | Satu klik menyimpan kata, terjemahan, dan baris subtitel ke daftar TSV. Jika diinginkan, kartu Anki dengan audio dan tangkapan layar juga dapat ditambahkan. |
 | 🔤 **Click-a-Word** | Klik sebuah kata untuk membukanya di penerjemah atau kamus (Google, DeepL, Linguee, Wiktionary, Oxford, Cambridge, dan lainnya). |
-| ✂️ **Pemilihan kata** | Tahan Ctrl dan seret melewati beberapa kata untuk menerjemahkan frasa secara langsung; lepas untuk membukanya di peramban. |
-| 🌐 **Cari di browser** | Satu tombol mengirim subtitle saat ini ke situs terjemahan dan menjeda video selagi Anda membaca. |
-| 🔁 **Terjemahan otomatis** | Setiap subtitle diterjemahkan saat diputar dan ditampilkan di samping aslinya. |
-| 🤖 **Terjemahan AI** | ChatGPT, Claude, Gemini, DeepSeek, dan lainnya, atau model di komputer Anda (Ollama, LM Studio). |
-| 🎞️ **Geseran subtitel** | Subtitle naik saat bilah pemutaran muncul dan turun saat tersembunyi. Bekerja dengan uosc, OSC bawaan mpv, ModernZ, dan lainnya. |
-| 🗂️ **Penjelajah subtitel** | Jendela terpisah berisi semua baris sebuah trek: mengikuti pemutaran, mencari, melompat dengan klik ganda, dan menampilkan bahasa kedua di samping. |
-| 🎨 **Menu pengaturan** | Semua diatur di dalam pemutar: beberapa tema menu, 30+ tema warna, dan 34 bahasa antarmuka. |
+| ✂️ **Pemilihan kata** | Tahan Ctrl dan seret melewati beberapa kata untuk menerjemahkan frasa secara langsung; lepas untuk membukanya di browser. |
+| 🌐 **Cari di browser** | Satu pintasan mengirim subtitel saat ini ke situs terjemahan dan menjeda video selagi Anda membaca. |
+| 🔁 **Terjemahan otomatis** | Setiap subtitel diterjemahkan saat diputar dan ditampilkan di samping aslinya. |
+| 🤖 **Terjemahan AI** | Gunakan ChatGPT, Claude, Gemini, DeepSeek, dan lainnya, atau model yang dijalankan di komputer Anda (Ollama, LM Studio). |
+| 🎞️ **Geser subtitel** | Subtitel naik saat bilah pemutaran muncul dan turun saat tersembunyi. Bekerja dengan uosc, OSC bawaan mpv, ModernZ, dan lainnya. |
+| 🗂️ **Penjelajah subtitel** | Jendela terpisah yang menampilkan semua baris dalam satu trek subtitel. Daftar mengikuti posisi pemutaran, dapat dicari, mendukung klik ganda untuk melompat ke waktu tertentu, dan dapat menampilkan subtitel dalam bahasa kedua di sampingnya. |
+| 🎨 **Menu pengaturan** | Semua diatur di dalam pemutar: beberapa tema menu, lebih dari 30 tema warna, dan 34 bahasa antarmuka. |
 
-Hover dan terjemahan otomatis berjalan di pemutar tanpa akun: layanan bawaan (MyMemory) gratis dan tanpa kunci.
+Terjemahan saat kursor di atas kata dan terjemahan otomatis berjalan di pemutar tanpa akun: layanan bawaan (MyMemory) gratis dan tanpa kunci.
 
 ## 📸 Tangkapan layar
 
 | | |
 |---|---|
 | ![Mode detail](../../assets/screenshots/detailed-mode.png)<br>**Mode detail** | ![Pemilihan kata](../../assets/screenshots/word-selection.png)<br>**Pemilihan kata** |
-| ![Terjemahan otomatis](../../assets/screenshots/auto-translation.png)<br>**Terjemahan otomatis** | ![Geseran subtitel](../../assets/screenshots/subtitle-slide.png)<br>**Geseran subtitel** |
+| ![Terjemahan otomatis](../../assets/screenshots/auto-translation.png)<br>**Terjemahan otomatis** | ![Geser subtitel](../../assets/screenshots/subtitle-slide.png)<br>**Geser subtitel** |
 | ![Penjelajah subtitel](../../assets/screenshots/subtitle-browser.png)<br>**Penjelajah subtitel** | ![Menu pengaturan](../../assets/screenshots/settings-menu.png)<br>**Menu pengaturan** |
 | ![Semua opsi di pemutar](../../assets/screenshots/settings-menu-hover.png)<br>**Semua opsi di pemutar** | ![Jendela sambutan](../../assets/screenshots/welcome-window.png)<br>**Jendela sambutan** |
 
 ## 🚀 Pemasangan
 
-Pasang **mpv 0.41 atau lebih baru**, lalu gunakan pemasang dari halaman [Releases](../../../../releases):
+Pasang **mpv 0.41 atau lebih baru**, lalu gunakan penginstal dari halaman [Releases](../../../../releases):
 
 | Sistem | Unduh | Jalankan |
 |---|---|---|
@@ -71,7 +72,7 @@ curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 irm https://tsune-reient.github.io/esh.ps1 | iex
 ```
 
-Pemasang mencari folder konfigurasi mpv (di Windows juga mpv portabel; bertanya bila ada beberapa), mengunduh ESH terbaru, dan memasangnya. **Jalankan lagi untuk memperbarui**; pengaturan Anda dipertahankan (yang baru ditambahkan hanya setelah bertanya). Ia juga memberi tahu program opsional yang belum ada dan cara memasangnya. Bisa juga memperbarui dari pemutar: **Alt+m, Pembaruan**. Dengan `--check` (Windows: `-Check`) hanya memeriksa pembaruan. Selengkapnya di [Instalasi](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-id).
+Penginstal mencari folder konfigurasi mpv (termasuk mpv portabel di Windows, dan menanyakan pilihan Anda jika ada beberapa folder), mengunduh ESH terbaru, lalu memasangnya. **Jalankan lagi kapan saja untuk memperbarui**; pengaturan Anda tetap dipertahankan (pengaturan baru hanya ditambahkan setelah meminta persetujuan). Penginstal menggunakan bahasa sistem Anda (semua bahasa menu didukung), memberi tahu program opsional yang belum tersedia dan cara memasangnya. Bisa juga memperbarui dari pemutar: **Alt+m, Pembaruan**. Dengan `--check` (Windows: `-Check`) hanya memeriksa pembaruan. Selengkapnya di [Instalasi](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-id).
 
 <details>
 <summary><b>Pasang manual</b></summary>
@@ -98,9 +99,9 @@ ESH memanggil `curl` untuk menjangkau layanan terjemahan (sudah ada di Windows 1
 
 | Untuk | Yang diperlukan |
 |---|---|
-| Jendela penjelajah subtitle | Python 3 dan `pywebview` (`pip install pywebview`; Arch: `python-pywebview`; Debian/Ubuntu: `python3-webview`) |
-| Fon tertanam di video, menyambung kalimat terpotong, trek non-Matroska di penjelajah subtitle | `ffmpeg` dan `ffprobe` |
-| Membacakan kata | `mpv` atau `ffplay` di `PATH` |
+| Jendela penjelajah subtitel | Python 3 dan `pywebview` (`pip install pywebview`; Arch: `python-pywebview`; Debian/Ubuntu: `python3-webview`) |
+| Font tertanam dalam video, penggabungan kalimat yang terpotong, trek subtitel dalam kontainer selain Matroska di penjelajah subtitel | `ffmpeg` dan `ffprobe` |
+| Mendengarkan pelafalan kata | `mpv` atau `ffplay` di `PATH` |
 
 Rincian tiap sistem ada di [Instalasi](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-id).
 
@@ -108,36 +109,36 @@ Rincian tiap sistem ada di [Instalasi](https://github.com/Tsune-Reient/mpv-exten
 
 ## ⚡ Mulai cepat
 
-1. Jalankan mpv. **Jendela sambutan** kecil menanyakan **bahasa sumber** (bahasa subtitle, atau `auto`) dan **bahasa tujuan**; lalu tekan **Selesai**.
-2. Putar video bersubtitle dan diamkan penunjuk pada sebuah kata.
+1. Jalankan mpv. **Jendela sambutan** kecil menanyakan **bahasa sumber** (bahasa subtitel, atau `auto`) dan **bahasa tujuan**; lalu tekan **Selesai**.
+2. Putar video dengan subtitel dan diamkan kursor pada sebuah kata.
 3. Tekan `Alt+m` kapan saja untuk membuka menu pengaturan.
 
 ### Tombol bawaan
 
 | Tindakan | Tombol |
 |---|---|
-| Buka subtitle di situs web | `c` |
-| Terjemahan otomatis nyala / mati | `Alt+t` |
-| Terjemahan hover nyala / mati | `Alt+h` |
-| Mode detail nyala / mati | `Alt+d` |
+| Buka subtitel di situs web | `c` |
+| Aktifkan/nonaktifkan terjemahan otomatis | `Alt+t` |
+| Aktifkan/nonaktifkan terjemahan saat kursor di atas kata | `Alt+h` |
+| Aktifkan/nonaktifkan mode detail | `Alt+d` |
 | Menu pengaturan | `Alt+m` |
 | Penjelajah subtitel | `Alt+b` |
-| Salin subtitle | `Ctrl+Alt+c` |
+| Salin subtitel | `Ctrl+Alt+c` |
 | Salin terjemahan | `Ctrl+Shift+c` |
 | Buka kata di situs web | klik kiri pada kata |
 | Terjemahkan dan buka frasa | `Ctrl` + seret melewati kata |
 | Simpan kata | klik tengah pada kata |
-| Mode detail: bacakan | klik kanan pada kata |
+| Mode detail: dengarkan pelafalan | klik kanan pada kata |
 
-Setiap tombol bisa diubah atau dimatikan di menu pada **Pintasan keyboard**.
+Setiap pintasan dapat diubah atau dinonaktifkan di menu pada **Pintasan keyboard**.
 
 ## 🔒 Privasi
 
-Teks subtitle dan kata yang ditunjuk dikirim ke layanan terjemahan pilihan Anda (atau tetap di komputer dengan model AI lokal). Kunci API disimpan di `esh.conf` sebagai teks biasa, jadi jangan bagikan berkas itu. Rincian: [Privasi dan keamanan](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-id).
+Teks subtitel dan kata yang ditunjuk dikirim ke layanan terjemahan pilihan Anda (atau tetap di komputer dengan model AI lokal). Kunci API disimpan di `esh.conf` sebagai teks biasa, jadi jangan bagikan berkas itu. Rincian: [Privasi dan keamanan](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-id).
 
 ## 📚 Dokumentasi
 
-Selebihnya (semua pengaturan, layanan terjemahan, penyiapan AI, pemecahan masalah) ada di [dokumentasi](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-id).
+Kunjungi [Wiki ESH](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-id) untuk [referensi pengaturan](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Settings-reference-id), [layanan terjemahan dan pengaturan AI](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Translation-services-id), serta [pemecahan masalah](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Troubleshooting-id).
 
 ## 🤖 Pengungkapan AI
 
@@ -145,10 +146,10 @@ Proyek ini **ditulis sepenuhnya oleh AI** dan **diuji oleh manusia**. Dimulai 20
 
 ## 🙏 Penghargaan
 
-- [**interSubs**](https://github.com/oltodosel/interSubs) (oltodosel): inspirasi mode detail (popup gulir multi-kamus, pelafalan, kamus luring, dan kata tersimpan).
+- [**interSubs**](https://github.com/oltodosel/interSubs) (oltodosel): inspirasi mode detail (pop-up dengan beberapa kamus yang dapat digulir, pelafalan, kamus luring, dan kata tersimpan).
 - [**Anki**](https://apps.ankiweb.net/), [**AnkiConnect**](https://github.com/FooSoft/anki-connect): kartu hafalan, serta add-on yang dipakai ESH untuk mengirim kata.
-- [**PotPlayer**](https://potplayer.daum.net/): inspirasi geser subtitle dan penjelajah subtitle.
-- [**uosc**](https://github.com/tomasklaen/uosc) (tomasklaen): tampilan dan geseran menu meniru ini.
+- [**PotPlayer**](https://potplayer.daum.net/): inspirasi geser subtitel dan penjelajah subtitel.
+- [**uosc**](https://github.com/tomasklaen/uosc) (tomasklaen): tampilan dan animasi pergeseran menu terinspirasi darinya.
 - [**rootBrz**](https://github.com/rootBrz), [**mdawec**](https://github.com/mdawec): ide, masukan, dan pengujian.
 
 ## 📄 Lisensi

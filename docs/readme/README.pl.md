@@ -1,14 +1,14 @@
 <div align="center">
 
-# ESH
+# Extended Subtitle Helper (ESH) dla mpv
 
-**Rozszerzony pomocnik napisów dla [mpv](https://mpv.io)**
+**ESH** to wtyczka do tłumaczenia napisów dla [mpv](https://mpv.io) w systemach **Windows, Linux i macOS**. Ucz się języków podczas oglądania filmów, seriali i anime.
+
+Najedź na słowo, aby zobaczyć jego tłumaczenie, lub włącz dwujęzyczne napisy, by czytać jednocześnie oryginał i tłumaczenie. Znajdź kwestię w przeglądarce napisów, odtwórz ją ponownie i utwórz fiszkę Anki z dźwiękiem i zrzutem ekranu. ESH obsługuje internetowe usługi tłumaczeniowe, tłumaczenie z pomocą AI i lokalne modele językowe.
 
 [English](../../README.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Nederlands](README.nl.md) · **Polski** · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
 
-Tłumacz napisy podczas oglądania: wskaż słowo, tłumacz każdą kwestię lub otwórz ją w ulubionym serwisie.
-
-<sub>Przetłumaczone przez AI; rozstrzyga angielskie README.</sub>
+<sub>Przetłumaczono za pomocą AI; rozstrzygająca jest angielska wersja README.</sub>
 
 [![version](https://img.shields.io/github/v/release/Tsune-Reient/mpv-extended-subtitle-helper?label=version&color=blue)](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest)
 ![mpv](https://img.shields.io/badge/mpv-0.41%2B-8a2be2)
@@ -27,25 +27,25 @@ Tłumacz napisy podczas oglądania: wskaż słowo, tłumacz każdą kwestię lub
 
 | | |
 |---|---|
-| 🖱️ **Tłumaczenie po najechaniu** | Zatrzymaj wskaźnik na słowie, a w dymku pojawi się tłumaczenie. Film może się zatrzymać na czas czytania. |
-| 📖 **Tryb szczegółowy** | Opcjonalne, bogatsze okienko: wymowa, hasła słownikowe, definicje, przykłady. Możesz odsłuchać słowo. |
+| 🖱️ **Tłumaczenie po najechaniu** | Zatrzymaj wskaźnik na słowie, a w okienku pojawi się tłumaczenie. Film może się zatrzymać na czas czytania. |
+| 📖 **Tryb szczegółowy** | Opcjonalne, rozbudowane okienko: zapis fonetyczny, hasła słownikowe, definicje, przykłady. Możesz odsłuchać słowo. |
 | 💾 **Zapisywanie słów** | Jedno kliknięcie dodaje słowo, jego tłumaczenia i wiersz napisów do listy TSV, a jeśli chcesz, także kartę z dźwiękiem i zrzutem ekranu do Anki. |
 | 🔤 **Click-a-Word** | Kliknij słowo, aby otworzyć je w tłumaczu lub słowniku (Google, DeepL, Linguee, Wiktionary, Oxford, Cambridge i inne). |
-| ✂️ **Wybór słów** | Przytrzymaj Ctrl i przeciągnij po kilku słowach, by tłumaczyć frazę na żywo; po puszczeniu otworzy się w przeglądarce. |
-| 🌐 **Szukaj w przeglądarce** | Jeden klawisz wysyła bieżący napis do serwisu tłumaczeniowego i pauzuje film na czas czytania. |
+| ✂️ **Zaznaczanie słów** | Przytrzymaj Ctrl i przeciągnij po kilku słowach, by tłumaczyć wyrażenie na bieżąco; po zwolnieniu przycisku otworzy się w przeglądarce. |
+| 🌐 **Wyszukiwanie w przeglądarce** | Jeden klawisz wysyła bieżący napis do serwisu tłumaczeniowego i wstrzymuje film na czas czytania. |
 | 🔁 **Tłumaczenie automatyczne** | Każdy napis jest tłumaczony w trakcie odtwarzania i pokazywany obok oryginału. |
 | 🤖 **Tłumaczenie AI** | ChatGPT, Claude, Gemini, DeepSeek i inne albo model na własnym komputerze (Ollama, LM Studio). |
 | 🎞️ **Przesuwanie napisów** | Napisy unoszą się, gdy pojawia się pasek odtwarzania, i opadają, gdy znika. Działa z uosc, własnym OSC mpv, ModernZ i innymi. |
-| 🗂️ **Przeglądarka napisów** | Osobne okno ze wszystkimi wierszami ścieżki: śledzi odtwarzanie, wyszukuje, przeskakuje po dwukliku i pokazuje obok drugi język. |
+| 🗂️ **Przeglądarka napisów** | Osobne okno ze wszystkimi wierszami ścieżki: śledzi odtwarzanie, umożliwia wyszukiwanie i przechodzenie do kwestii dwukrotnym kliknięciem oraz wyświetla obok drugi język. |
 | 🎨 **Menu ustawień** | Wszystko ustawisz w odtwarzaczu: kilka motywów menu, ponad 30 motywów kolorów i 34 języki interfejsu. |
 
-Tłumaczenie po najechaniu i automatyczne działają w odtwarzaczu bez konta: domyślna usługa (MyMemory) jest darmowa i bez klucza.
+Tłumaczenie po najechaniu i automatyczne działają w odtwarzaczu bez konta: domyślna usługa (MyMemory) jest bezpłatna i nie wymaga klucza.
 
 ## 📸 Zrzuty ekranu
 
 | | |
 |---|---|
-| ![Tryb szczegółowy](../../assets/screenshots/detailed-mode.png)<br>**Tryb szczegółowy** | ![Wybór słów](../../assets/screenshots/word-selection.png)<br>**Wybór słów** |
+| ![Tryb szczegółowy](../../assets/screenshots/detailed-mode.png)<br>**Tryb szczegółowy** | ![Zaznaczanie słów](../../assets/screenshots/word-selection.png)<br>**Zaznaczanie słów** |
 | ![Tłumaczenie automatyczne](../../assets/screenshots/auto-translation.png)<br>**Tłumaczenie automatyczne** | ![Przesuwanie napisów](../../assets/screenshots/subtitle-slide.png)<br>**Przesuwanie napisów** |
 | ![Przeglądarka napisów](../../assets/screenshots/subtitle-browser.png)<br>**Przeglądarka napisów** | ![Menu ustawień](../../assets/screenshots/settings-menu.png)<br>**Menu ustawień** |
 | ![Wszystkie opcje w odtwarzaczu](../../assets/screenshots/settings-menu-hover.png)<br>**Wszystkie opcje w odtwarzaczu** | ![Okno powitalne](../../assets/screenshots/welcome-window.png)<br>**Okno powitalne** |
@@ -71,7 +71,7 @@ curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 irm https://tsune-reient.github.io/esh.ps1 | iex
 ```
 
-Instalator znajduje folder konfiguracji mpv (w Windows także przenośne mpv; gdy jest ich kilka, pyta), pobiera najnowszy ESH i instaluje go. **Uruchom go ponownie, aby zaktualizować**; ustawienia zostają (nowe są dodawane dopiero po pytaniu). Podaje też, których programów opcjonalnych brakuje i jak je zainstalować. Aktualizować można też z odtwarzacza: **Alt+m, Aktualizacja**. Z `--check` (Windows: `-Check`) tylko sprawdza aktualizacje. Więcej w [Instalacja](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-pl).
+Instalator znajduje folder konfiguracji mpv (w Windows także przenośne mpv; gdy jest ich kilka, pyta), pobiera najnowszą wersję ESH i instaluje ją. **Uruchom go ponownie w dowolnym momencie, aby zaktualizować ESH**; ustawienia zostają (nowe są dodawane dopiero po pytaniu). Posługuje się językiem systemu (obsługuje wszystkie języki menu) oraz informuje, których opcjonalnych programów brakuje i jak je zainstalować. Aktualizować można też z odtwarzacza: **Alt+m, Aktualizacja**. Z `--check` (Windows: `-Check`) tylko sprawdza aktualizacje. Więcej w poradniku [Instalacja](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-pl).
 
 <details>
 <summary><b>Instalacja ręczna</b></summary>
@@ -89,7 +89,7 @@ Folder `scripts/esh/` i plik `script-opts/esh.conf` muszą zachować te nazwy.
 
 </details>
 
-ESH łączy się z usługami tłumaczeń przez `curl` (wbudowany w Windows 10/11 i macOS; w Linuksie zainstaluj go menedżerem pakietów).
+ESH łączy się z usługami tłumaczeniowymi przez `curl` (wbudowany w Windows 10/11 i macOS; w Linuksie zainstaluj go menedżerem pakietów).
 
 <details>
 <summary><b>Opcjonalne dodatki</b></summary>
@@ -99,10 +99,10 @@ ESH łączy się z usługami tłumaczeń przez `curl` (wbudowany w Windows 10/11
 | Do czego | Czego potrzeba |
 |---|---|
 | Okno przeglądarki napisów | Python 3 i `pywebview` (`pip install pywebview`; Arch: `python-pywebview`; Debian/Ubuntu: `python3-webview`) |
-| Czcionki osadzone w filmie, łączenie rozdzielonych zdań, ścieżki spoza Matroska w przeglądarce napisów | `ffmpeg` i `ffprobe` |
+| Czcionki osadzone w filmie, łączenie podzielonych zdań, ścieżki z kontenerów innych niż Matroska w przeglądarce napisów | `ffmpeg` i `ffprobe` |
 | Czytanie słowa na głos | `mpv` lub `ffplay` w `PATH` |
 
-Szczegóły dla każdego systemu są w [Instalacja](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-pl).
+Szczegóły dla każdego systemu znajdziesz w poradniku [Instalacja](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-pl).
 
 </details>
 
@@ -117,31 +117,31 @@ Szczegóły dla każdego systemu są w [Instalacja](https://github.com/Tsune-Rei
 | Działanie | Klawisz |
 |---|---|
 | Otwórz napis w serwisie | `c` |
-| Automatyczne tłumaczenie wł. / wył. | `Alt+t` |
+| Tłumaczenie automatyczne wł. / wył. | `Alt+t` |
 | Tłumaczenie po najechaniu wł. / wył. | `Alt+h` |
 | Tryb szczegółowy wł. / wył. | `Alt+d` |
 | Menu ustawień | `Alt+m` |
 | Przeglądarka napisów | `Alt+b` |
-| Kopiuj napis | `Ctrl+Alt+c` |
+| Kopiuj napisy | `Ctrl+Alt+c` |
 | Kopiuj tłumaczenie | `Ctrl+Shift+c` |
-| Otwórz słowo w serwisie | lewy klik na słowie |
+| Otwórz słowo w serwisie | kliknij słowo lewym przyciskiem myszy |
 | Przetłumacz i otwórz frazę | `Ctrl` + przeciągnięcie po słowach |
-| Zapisz słowo | środkowy klik na słowie |
-| Tryb szczegółowy: przeczytaj | prawy klik na słowie |
+| Zapisz słowo | kliknij słowo środkowym przyciskiem myszy |
+| Tryb szczegółowy: odczytaj na głos | kliknij słowo prawym przyciskiem myszy |
 
 Każdy klawisz można zmienić lub wyłączyć w menu, w sekcji **Skróty klawiszowe**.
 
 ## 🔒 Prywatność
 
-Tekst napisów i wskazane słowa trafiają do wybranej usługi tłumaczeń (albo z lokalnym modelem zostają na komputerze). Klucze API są w `esh.conf` zapisane jawnym tekstem, więc nie udostępniaj tego pliku. Szczegóły: [Prywatność i bezpieczeństwo](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-pl).
+Tekst napisów i wskazane słowa trafiają do wybranej usługi tłumaczeniowej (albo z lokalnym modelem AI zostają na komputerze). Klucze API są w `esh.conf` zapisane jawnym tekstem, więc nie udostępniaj tego pliku. Szczegóły: [Prywatność i bezpieczeństwo](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-pl).
 
 ## 📚 Dokumentacja
 
-Cała reszta (ustawienia, usługi tłumaczeń, konfiguracja AI, rozwiązywanie problemów) jest w [dokumentacji](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-pl).
+Odwiedź [wiki ESH](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-pl), gdzie znajdziesz [wykaz ustawień](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Settings-reference-pl), [usługi tłumaczeniowe i konfigurację AI](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Translation-services-pl) oraz [rozwiązywanie problemów](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Troubleshooting-pl).
 
 ## 🤖 O użyciu AI
 
-Ten projekt został **w całości napisany przez AI** i **przetestowany przez ludzi**. Zaczął się w 2024 r. od darmowego modelu ChatGPT, w 2026 r. przepisano go z ChatGPT (Sol 5.6), a od tego czasu powstaje z Claude (Sonnet 5.5, Opus 5.5 i Fable 5.2). Mogą zdarzyć się niedociągnięcia; jeśli je znajdziesz, załóż issue.
+Ten projekt został **w całości napisany przez AI** i **przetestowany przez ludzi**. Zaczął się w 2024 r. od darmowego modelu ChatGPT, w 2026 r. przepisano go z ChatGPT (Sol 5.6), a od tego czasu powstaje z Claude (Sonnet 5.5, Opus 5.5 i Fable 5.2). Mogą zdarzyć się niedociągnięcia; jeśli je znajdziesz, zgłoś problem w GitHub Issues.
 
 ## 🙏 Podziękowania
 

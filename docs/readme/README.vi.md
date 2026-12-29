@@ -1,12 +1,13 @@
 <div align="center">
 
-# ESH
+# Extended Subtitle Helper (ESH) cho mpv
 
-**Trợ lý phụ đề mở rộng cho [mpv](https://mpv.io)**
+**ESH** là plugin dịch phụ đề dành cho [mpv](https://mpv.io) trên **Windows, Linux và macOS**. Bạn có thể dùng ESH để học ngoại ngữ khi xem phim, phim truyền hình và anime.
+
+Đặt con trỏ lên một từ để xem bản dịch, hoặc bật phụ đề song ngữ để đọc bản gốc và bản dịch cạnh nhau. Bạn có thể tìm một dòng phụ đề trong trình duyệt phụ đề, phát lại đoạn đó và tạo thẻ ghi nhớ Anki kèm âm thanh và ảnh chụp màn hình. ESH hỗ trợ các dịch vụ dịch thuật trực tuyến, dịch bằng AI và mô hình ngôn ngữ chạy trên máy.
 
 [English](../../README.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · **Tiếng Việt** · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
 
-Dịch phụ đề khi đang xem: trỏ vào một từ, dịch mọi dòng, hoặc mở một dòng trên trang web bạn thích.
 
 <sub>Do AI dịch; bản README tiếng Anh là chuẩn.</sub>
 
@@ -17,7 +18,7 @@ Dịch phụ đề khi đang xem: trỏ vào một từ, dịch mọi dòng, ho�
 
 <br>
 
-<img src="../../assets/screenshots/hover.png" alt="Dịch khi trỏ vào" width="720">
+<img src="../../assets/screenshots/hover.png" alt="Dịch khi trỏ vào từ vào từ" width="720">
 
 </div>
 
@@ -27,19 +28,19 @@ Dịch phụ đề khi đang xem: trỏ vào một từ, dịch mọi dòng, ho�
 
 | | |
 |---|---|
-| 🖱️ **Dịch khi trỏ vào** | Đặt con trỏ lên một từ, hộp nổi sẽ hiện bản dịch. Video có thể tạm dừng khi bạn đọc. |
-| 📖 **Chế độ chi tiết** | Hộp chi tiết tùy chọn: phiên âm, mục từ điển, định nghĩa, ví dụ. Nghe đọc từ đó. |
-| 💾 **Lưu từ** | Một cú nhấp thêm từ, bản dịch và dòng phụ đề vào danh sách TSV, và nếu muốn, thêm thẻ kèm âm thanh và ảnh chụp vào Anki. |
-| 🔤 **Click-a-Word** | Nhấp vào một từ để mở trong trình dịch hoặc từ điển (Google, DeepL, Linguee, Wiktionary, Oxford, Cambridge và nhiều nữa). |
+| 🖱️ **Dịch khi trỏ vào từ vào từ** | Đặt con trỏ lên một từ, cửa sổ bật lên sẽ hiện bản dịch. Video có thể tạm dừng khi bạn đọc. |
+| 📖 **Chế độ chi tiết** | Cửa sổ tùy chọn với nội dung phong phú hơn: phiên âm, mục từ điển, định nghĩa và câu ví dụ. Bạn cũng có thể nghe phát âm của từ. |
+| 💾 **Lưu từ** | Chỉ cần nhấp một lần để lưu từ, bản dịch và dòng phụ đề vào danh sách TSV. Nếu muốn, bạn có thể thêm thẻ Anki kèm âm thanh và ảnh chụp màn hình. |
+| 🔤 **Click-a-Word** | Nhấp vào một từ để mở trong trình dịch hoặc từ điển (Google, DeepL, Linguee, Wiktionary, Oxford, Cambridge và nhiều dịch vụ khác). |
 | ✂️ **Chọn từ** | Giữ Ctrl và kéo qua nhiều từ để dịch cụm từ ngay; thả ra để mở trong trình duyệt. |
-| 🌐 **Tìm trong trình duyệt** | Một phím gửi phụ đề hiện tại đến trang dịch và tạm dừng video trong khi bạn đọc. |
+| 🌐 **Tìm trong trình duyệt** | Một phím tắt gửi phụ đề hiện tại đến trang dịch và tạm dừng video trong khi bạn đọc. |
 | 🔁 **Dịch tự động** | Mọi phụ đề được dịch khi phát và hiển thị cạnh bản gốc. |
-| 🤖 **Dịch bằng AI** | ChatGPT, Claude, Gemini, DeepSeek và các dịch vụ khác, hoặc mô hình trên máy bạn (Ollama, LM Studio). |
-| 🎞️ **Trượt phụ đề** | Phụ đề nâng lên khi thanh phát hiện ra và hạ xuống khi thanh ẩn. Hoạt động với uosc, OSC của mpv, ModernZ và hơn nữa. |
-| 🗂️ **Trình duyệt phụ đề** | Cửa sổ riêng liệt kê mọi dòng của một rãnh: bám theo tiến trình phát, tìm kiếm, nhấp đúp để nhảy tới, và hiện ngôn ngữ thứ hai bên cạnh. |
-| 🎨 **Menu cài đặt** | Mọi thứ được cấu hình ngay trong trình phát: nhiều kiểu menu, hơn 30 bảng màu và 34 ngôn ngữ giao diện. |
+| 🤖 **Dịch bằng AI** | Dùng ChatGPT, Claude, Gemini, DeepSeek và các dịch vụ khác, hoặc mô hình chạy trên máy của bạn (Ollama, LM Studio). |
+| 🎞️ **Trượt phụ đề** | Phụ đề nâng lên khi thanh điều khiển phát hiện ra và hạ xuống khi thanh ẩn. Hoạt động với uosc, OSC của mpv, ModernZ và các giao diện khác. |
+| 🗂️ **Trình duyệt phụ đề** | Cửa sổ riêng liệt kê mọi dòng của một luồng phụ đề: theo dõi tiến trình phát, tìm kiếm, nhấp đúp để tua đến dòng đó và hiển thị phụ đề bằng ngôn ngữ thứ hai bên cạnh. |
+| 🎨 **Menu cài đặt** | Mọi thứ được cấu hình ngay trong trình phát: nhiều chủ đề menu, hơn 30 chủ đề màu và 34 ngôn ngữ giao diện. |
 
-Dịch khi trỏ và dịch tự động chạy trong trình phát, không cần tài khoản: dịch vụ mặc định (MyMemory) miễn phí và không cần khóa.
+Dịch khi trỏ vào từ và dịch tự động chạy trong trình phát, không cần tài khoản: dịch vụ mặc định (MyMemory) miễn phí và không cần khóa.
 
 ## 📸 Ảnh chụp màn hình
 
@@ -71,7 +72,7 @@ curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 irm https://tsune-reient.github.io/esh.ps1 | iex
 ```
 
-Trình cài đặt tìm thư mục cấu hình mpv (trên Windows cả mpv bản portable; nếu có nhiều sẽ hỏi), tải ESH mới nhất và cài đặt. **Chạy lại để cập nhật**; cài đặt của bạn được giữ (mục mới chỉ thêm sau khi hỏi). Nó cũng cho biết chương trình tùy chọn nào còn thiếu và cách cài. Bạn cũng có thể cập nhật từ trình phát: **Alt+m, Cập nhật**. Thêm `--check` (Windows: `-Check`) để chỉ kiểm tra cập nhật. Xem thêm tại [Cài đặt](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-vi).
+Trình cài đặt tìm thư mục cấu hình mpv (kể cả bản portable trên Windows, và hỏi bạn nếu tìm thấy nhiều thư mục), tải phiên bản ESH mới nhất rồi cài đặt. **Bạn có thể chạy lại bất cứ lúc nào để cập nhật**; các cài đặt hiện tại được giữ nguyên (mục cài đặt mới chỉ được thêm sau khi hỏi). Trình cài đặt sử dụng ngôn ngữ hệ thống của bạn (hỗ trợ tất cả ngôn ngữ trong menu), đồng thời cho biết các chương trình tùy chọn còn thiếu và cách cài đặt. Bạn cũng có thể cập nhật từ trình phát: **Alt+m, Cập nhật**. Thêm `--check` (Windows: `-Check`) để chỉ kiểm tra cập nhật. Xem thêm tại [Cài đặt](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-vi).
 
 <details>
 <summary><b>Cài thủ công</b></summary>
@@ -89,7 +90,7 @@ Thư mục `scripts/esh/` và tệp `script-opts/esh.conf` phải giữ nguyên 
 
 </details>
 
-ESH gọi `curl` để kết nối dịch vụ dịch (có sẵn trên Windows 10/11 và macOS; trên Linux hãy cài bằng trình quản lý gói).
+ESH gọi `curl` để kết nối dịch vụ dịch thuật (có sẵn trên Windows 10/11 và macOS; trên Linux hãy cài bằng trình quản lý gói).
 
 <details>
 <summary><b>Thành phần tùy chọn</b></summary>
@@ -99,8 +100,8 @@ ESH gọi `curl` để kết nối dịch vụ dịch (có sẵn trên Windows 1
 | Dùng cho | Cần có |
 |---|---|
 | Cửa sổ trình duyệt phụ đề | Python 3 và `pywebview` (`pip install pywebview`; Arch: `python-pywebview`; Debian/Ubuntu: `python3-webview`) |
-| Phông nhúng trong video, ghép câu bị tách, rãnh không phải Matroska trong trình duyệt phụ đề | `ffmpeg` và `ffprobe` |
-| Đọc to một từ | `mpv` hoặc `ffplay` trong `PATH` |
+| Phông chữ nhúng trong video, ghép câu bị chia thành nhiều dòng, luồng phụ đề trong định dạng chứa khác Matroska ở trình duyệt phụ đề | `ffmpeg` và `ffprobe` |
+| Nghe phát âm một từ | `mpv` hoặc `ffplay` trong `PATH` |
 
 Chi tiết cho từng hệ điều hành có tại [Cài đặt](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-vi).
 
@@ -118,7 +119,7 @@ Chi tiết cho từng hệ điều hành có tại [Cài đặt](https://github.
 |---|---|
 | Mở phụ đề trên trang web | `c` |
 | Bật / tắt dịch tự động | `Alt+t` |
-| Bật / tắt dịch khi trỏ | `Alt+h` |
+| Bật / tắt dịch khi trỏ vào từ | `Alt+h` |
 | Bật / tắt chế độ chi tiết | `Alt+d` |
 | Menu cài đặt | `Alt+m` |
 | Trình duyệt phụ đề | `Alt+b` |
@@ -127,25 +128,25 @@ Chi tiết cho từng hệ điều hành có tại [Cài đặt](https://github.
 | Mở một từ trên trang web | nhấp chuột trái vào từ |
 | Dịch và mở cụm từ | `Ctrl` + kéo qua các từ |
 | Lưu từ | nhấp chuột giữa vào từ |
-| Chế độ chi tiết: đọc to | nhấp chuột phải vào từ |
+| Chế độ chi tiết: nghe phát âm | nhấp chuột phải vào từ |
 
 Mọi phím đều có thể đổi hoặc tắt trong menu ở mục **Phím tắt**.
 
 ## 🔒 Quyền riêng tư
 
-Văn bản phụ đề và các từ được trỏ sẽ gửi đến dịch vụ dịch bạn chọn (hoặc ở lại trên máy nếu dùng mô hình cục bộ). Khóa API lưu dạng văn bản thường trong `esh.conf`, đừng chia sẻ tệp đó. Chi tiết: [Quyền riêng tư và bảo mật](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-vi).
+Văn bản phụ đề và các từ mà bạn trỏ chuột lên được gửi tới dịch vụ dịch thuật bạn chọn (hoặc ở lại trên máy nếu dùng mô hình cục bộ). Khóa API lưu dạng văn bản thường trong `esh.conf`, đừng chia sẻ tệp đó. Chi tiết: [Quyền riêng tư và bảo mật](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-vi).
 
 ## 📚 Tài liệu
 
-Mọi thứ còn lại (toàn bộ cài đặt, dịch vụ dịch, thiết lập AI, khắc phục sự cố) có trong [tài liệu](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-vi).
+Truy cập [Wiki ESH](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-vi) để xem [tham chiếu cài đặt](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Settings-reference-vi), [dịch vụ dịch thuật và thiết lập AI](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Translation-services-vi), cùng hướng dẫn [khắc phục sự cố](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Troubleshooting-vi).
 
 ## 🤖 Công bố về AI
 
-Dự án này được **viết hoàn toàn bằng AI** và **do con người kiểm thử**. Bắt đầu năm 2024 với một mô hình ChatGPT miễn phí, viết lại năm 2026 bằng ChatGPT (Sol 5.6), và từ đó phát triển cùng Claude (Sonnet 5.5, Opus 5.5 và Fable 5.2). Đôi khi có chỗ chưa trơn tru; hãy mở issue nếu bạn gặp.
+Dự án này được **viết hoàn toàn bằng AI** và **do con người kiểm thử**. Bắt đầu năm 2024 với một mô hình ChatGPT miễn phí, viết lại năm 2026 bằng ChatGPT (Sol 5.6), và từ đó phát triển cùng Claude (Sonnet 5.5, Opus 5.5 và Fable 5.2). Một số chỗ có thể chưa hoàn thiện. Hãy tạo issue để báo cáo lỗi nếu bạn gặp phải.
 
 ## 🙏 Ghi công
 
-- [**interSubs**](https://github.com/oltodosel/interSubs) (oltodosel): nguồn cảm hứng cho chế độ chi tiết (hộp cuộn nhiều từ điển, phát âm, từ điển ngoại tuyến và lưu từ).
+- [**interSubs**](https://github.com/oltodosel/interSubs) (oltodosel): nguồn cảm hứng cho chế độ chi tiết (cửa sổ bật lên có thể cuộn, tích hợp nhiều từ điển, phát âm, từ điển ngoại tuyến và lưu từ).
 - [**Anki**](https://apps.ankiweb.net/), [**AnkiConnect**](https://github.com/FooSoft/anki-connect): thẻ ghi nhớ, và tiện ích mà ESH dùng để gửi từ đã lưu.
 - [**PotPlayer**](https://potplayer.daum.net/): nguồn cảm hứng cho phụ đề trượt và trình duyệt phụ đề.
 - [**uosc**](https://github.com/tomasklaen/uosc) (tomasklaen): giao diện và hiệu ứng trượt của menu mô phỏng theo nó.

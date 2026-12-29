@@ -1,12 +1,12 @@
 <div align="center">
 
-# ESH
+# Extended Subtitle Helper (ESH) pro mpv
 
-**Rozšířený pomocník s titulky pro [mpv](https://mpv.io)**
+**ESH** je doplněk pro překlad titulků v přehrávači [mpv](https://mpv.io) v systémech **Windows, Linux a macOS**. Učte se jazyky při sledování filmů, seriálů a anime.
+
+Najeďte ukazatelem na slovo a zobrazí se jeho překlad, nebo zapněte dvojjazyčné titulky a čtěte originál i překlad současně. Najděte repliku v prohlížeči titulků, přehrajte ji znovu a vytvořte si kartičku v Anki se zvukem a snímkem obrazovky. ESH podporuje online překladatelské služby, překlad pomocí AI a místní jazykové modely.
 
 [English](../../README.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · **Čeština** · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
-
-Překládejte titulky při sledování: ukažte na slovo, překládejte každou repliku nebo ji otevřete na oblíbeném webu.
 
 <sub>Přeloženo umělou inteligencí; rozhodující je anglické README.</sub>
 
@@ -28,18 +28,18 @@ Překládejte titulky při sledování: ukažte na slovo, překládejte každou 
 | | |
 |---|---|
 | 🖱️ **Překlad při najetí** | Podržte ukazatel na slově a ve vyskakovacím okně se zobrazí překlad. Video se může při čtení pozastavit. |
-| 📖 **Podrobný režim** | Volitelné bohatší okno: výslovnost, slovníková hesla, definice, příklady. Slovo si můžete nechat přečíst. |
+| 📖 **Podrobný režim** | Volitelné rozšířené okno: fonetický přepis, slovníková hesla, definice, příklady. Slovo si můžete nechat přečíst nahlas. |
 | 💾 **Ukládání slov** | Jedno kliknutí přidá slovo, jeho překlady a řádek titulků do seznamu TSV a podle přání i kartu se zvukem a snímkem obrazovky do Anki. |
 | 🔤 **Click-a-Word** | Kliknutím na slovo ho otevřete v překladači nebo slovníku (Google, DeepL, Linguee, Wiktionary, Oxford, Cambridge a další). |
-| ✂️ **Výběr slov** | Podržte Ctrl a táhněte přes několik slov: fráze se překládá průběžně a po puštění se otevře v prohlížeči. |
-| 🌐 **Hledat v prohlížeči** | Jedna klávesa pošle aktuální titulek na překladatelský web a po dobu čtení video pozastaví. |
+| ✂️ **Výběr slov** | Podržte Ctrl a přetáhněte ukazatel přes několik slov: fráze se překládá průběžně a po uvolnění tlačítka se otevře v prohlížeči. |
+| 🌐 **Hledání v prohlížeči** | Jedna klávesa pošle aktuální titulek na překladatelský web a po dobu čtení video pozastaví. |
 | 🔁 **Automatický překlad** | Každý titulek se překládá během přehrávání a zobrazuje vedle originálu. |
 | 🤖 **Překlad pomocí AI** | ChatGPT, Claude, Gemini, DeepSeek a další, nebo model ve vašem počítači (Ollama, LM Studio). |
 | 🎞️ **Posun titulků** | Titulky se zvednou, když se objeví panel přehrávání, a klesnou, když zmizí. Funguje s uosc, vlastním OSC přehrávače mpv, ModernZ a dalšími. |
-| 🗂️ **Prohlížeč titulků** | Samostatné okno se všemi řádky stopy: sleduje přehrávání, vyhledává, dvojklikem přeskočí na místo a zobrazí vedle druhý jazyk. |
-| 🎨 **Nabídka nastavení** | Vše se nastavuje přímo v přehrávači: několik stylů nabídky, přes 30 barevných motivů a 34 jazyků rozhraní. |
+| 🗂️ **Prohlížeč titulků** | Samostatné okno se všemi řádky stopy: sleduje přehrávání, umožňuje vyhledávat a dvojklikem přecházet na čas repliky a zobrazuje druhý jazyk vedle prvního. |
+| 🎨 **Nabídka nastavení** | Vše se nastavuje přímo v přehrávači: několik motivů nabídky, přes 30 barevných motivů a 34 jazyků rozhraní. |
 
-Překlad po najetí a automatický překlad fungují v přehrávači bez účtu: výchozí služba (MyMemory) je zdarma a nevyžaduje klíč.
+Překlad při najetí a automatický překlad fungují v přehrávači bez účtu: výchozí služba (MyMemory) je zdarma a nevyžaduje klíč.
 
 ## 📸 Snímky obrazovky
 
@@ -71,7 +71,7 @@ curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 irm https://tsune-reient.github.io/esh.ps1 | iex
 ```
 
-Instalátor najde konfigurační složku mpv (ve Windows i přenosné mpv; je-li jich víc, zeptá se), stáhne nejnovější ESH a nainstaluje ho. **Aktualizaci provedete dalším spuštěním**; nastavení zůstanou (nová se přidají až po dotazu). Také oznámí, které volitelné programy chybí a jak je nainstalovat. Aktualizovat lze i z přehrávače: **Alt+m, Aktualizace**. S `--check` (Windows: `-Check`) instalátor jen zkontroluje aktualizace. Více v [Instalace](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-cs).
+Instalátor najde konfigurační složku mpv (ve Windows i přenosné mpv; je-li jich víc, zeptá se), stáhne nejnovější verzi ESH a nainstaluje ji. **Chcete-li ESH aktualizovat, kdykoli znovu spusťte instalátor**; nastavení zůstanou (nová se přidají až po dotazu). Používá jazyk vašeho systému (podporuje všechny jazyky nabídky), oznámí, které volitelné programy chybí, a poradí, jak je nainstalovat. Aktualizovat lze i z přehrávače: **Alt+m, Aktualizace**. S `--check` (Windows: `-Check`) instalátor jen zkontroluje aktualizace. Více v návodu [Instalace](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-cs).
 
 <details>
 <summary><b>Ruční instalace</b></summary>
@@ -89,7 +89,7 @@ Složka `scripts/esh/` a soubor `script-opts/esh.conf` musí tyto názvy zachova
 
 </details>
 
-ESH volá překladatelské služby přes `curl` (je součástí Windows 10/11 a macOS; v Linuxu ho nainstalujte správcem balíčků).
+ESH komunikuje s překladatelskými službami prostřednictvím `curl` (je součástí Windows 10/11 a macOS; v Linuxu ho nainstalujte správcem balíčků).
 
 <details>
 <summary><b>Volitelné doplňky</b></summary>
@@ -99,10 +99,10 @@ ESH volá překladatelské služby přes `curl` (je součástí Windows 10/11 a 
 | K čemu | Co je potřeba |
 |---|---|
 | Okno prohlížeče titulků | Python 3 a `pywebview` (`pip install pywebview`; Arch: `python-pywebview`; Debian/Ubuntu: `python3-webview`) |
-| Písma vložená ve videu, spojování rozdělených vět, stopy mimo Matroska v prohlížeči titulků | `ffmpeg` a `ffprobe` |
+| Písma vložená ve videu, spojování rozdělených vět, stopy v jiných kontejnerech než Matroska v prohlížeči titulků | `ffmpeg` a `ffprobe` |
 | Čtení slova nahlas | `mpv` nebo `ffplay` v `PATH` |
 
-Podrobnosti pro každý systém najdete v [Instalace](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-cs).
+Podrobnosti pro každý systém najdete v návodu [Instalace](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-cs).
 
 </details>
 
@@ -118,11 +118,11 @@ Podrobnosti pro každý systém najdete v [Instalace](https://github.com/Tsune-R
 |---|---|
 | Otevřít titulek na webu | `c` |
 | Automatický překlad zap. / vyp. | `Alt+t` |
-| Překlad po najetí zap. / vyp. | `Alt+h` |
+| Překlad při najetí zap. / vyp. | `Alt+h` |
 | Podrobný režim zap. / vyp. | `Alt+d` |
 | Nabídka nastavení | `Alt+m` |
 | Prohlížeč titulků | `Alt+b` |
-| Kopírovat titulek | `Ctrl+Alt+c` |
+| Kopírovat titulky | `Ctrl+Alt+c` |
 | Kopírovat překlad | `Ctrl+Shift+c` |
 | Otevřít slovo na webu | kliknutí levým tlačítkem na slovo |
 | Přeložit a otevřít frázi | `Ctrl` + tažení přes slova |
@@ -137,11 +137,11 @@ Text titulků a slova pod ukazatelem se posílají zvolené překladatelské slu
 
 ## 📚 Dokumentace
 
-Vše ostatní (všechna nastavení, překladatelské služby, nastavení AI, řešení potíží) je v [dokumentaci](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-cs).
+Navštivte [wiki ESH](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-cs), kde najdete [přehled nastavení](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Settings-reference-cs), [překladatelské služby a nastavení AI](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Translation-services-cs) a [řešení problémů](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Troubleshooting-cs).
 
 ## 🤖 O využití AI
 
-Tento projekt je **celý napsaný umělou inteligencí** a **testovaný lidmi**. Začal v roce 2024 s bezplatným modelem ChatGPT, v roce 2026 byl přepsán s ChatGPT (Sol 5.6) a od té doby se vyvíjí s Claude (Sonnet 5.5, Opus 5.5 a Fable 5.2). Občas můžete narazit na nedokonalost; pokud ji najdete, založte issue.
+Tento projekt je **celý napsaný umělou inteligencí** a **testovaný lidmi**. Začal v roce 2024 s bezplatným modelem ChatGPT, v roce 2026 byl přepsán s ChatGPT (Sol 5.6) a od té doby se vyvíjí s Claude (Sonnet 5.5, Opus 5.5 a Fable 5.2). Občas můžete narazit na nedokonalost; pokud ji najdete, nahlaste ji v GitHub Issues.
 
 ## 🙏 Poděkování
 

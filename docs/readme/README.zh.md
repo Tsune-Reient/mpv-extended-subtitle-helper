@@ -1,12 +1,13 @@
 <div align="center">
 
-# ESH
+# 适用于 mpv 的 Extended Subtitle Helper (ESH)
 
-**适用于 [mpv](https://mpv.io) 的增强字幕助手**
+**ESH** 是适用于 [mpv](https://mpv.io) 的字幕翻译插件，支持 **Windows、Linux 和 macOS**。借助它，你可以在观看电影、电视剧和动画的同时学习语言。
+
+将指针悬停在单词上即可查看译文，也可以开启双语字幕，同时阅读原文和译文。使用字幕浏览器搜索某行字幕、重播该行，并制作带音频和截图的 Anki 卡片。ESH 支持在线翻译服务、AI 翻译和本地语言模型。
 
 [English](../../README.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · **简体中文** · [繁體中文](README.zh-tw.md)
 
-边看边翻译字幕：指向单词、翻译每一句，或在喜欢的网站打开字幕。
 
 <sub>本文由 AI 翻译，以英文版 README 为准。</sub>
 
@@ -35,11 +36,11 @@
 | 🌐 **在浏览器中搜索** | 一个按键将当前字幕发送到翻译网站，并在阅读时暂停视频。 |
 | 🔁 **自动翻译** | 播放时翻译每一句字幕，并显示在原文旁边。 |
 | 🤖 **AI 翻译** | 使用 ChatGPT、Claude、Gemini、DeepSeek 等，或自己电脑上的模型（Ollama、LM Studio）。 |
-| 🎞️ **字幕滑动** | 播放栏出现时字幕上移，隐藏时下移。支持 uosc、mpv 自带 OSC、ModernZ 等。 |
-| 🗂️ **字幕浏览器** | 独立窗口列出字幕轨的每一行：跟随播放、搜索、双击跳转，并可并排显示第二语言。 |
-| 🎨 **设置菜单** | 一切都在播放器内设置：多种菜单主题、30 多种配色和 34 种界面语言。 |
+| 🎞️ **字幕滑动** | 播放控制栏出现时字幕上移，隐藏时下移。支持 uosc、mpv 自带 OSC、ModernZ 等。 |
+| 🗂️ **字幕浏览器** | 独立窗口列出字幕轨道的每一行：跟随播放、搜索、双击跳转，并可并排显示第二种语言的字幕。 |
+| 🎨 **设置菜单** | 一切都在播放器内设置：多种菜单主题、30 多种配色主题和 34 种界面语言。 |
 
-悬停翻译和自动翻译无需账号即可使用：默认服务（MyMemory）免费且无需密钥。
+悬停翻译和自动翻译均在播放器内运行，无需账户即可使用：默认服务（MyMemory）免费且无需密钥。
 
 ## 📸 截图
 
@@ -65,13 +66,13 @@
 curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 ```
 
-**Windows (PowerShell):**
+**Windows（PowerShell）：**
 
 ```powershell
 irm https://tsune-reient.github.io/esh.ps1 | iex
 ```
 
-安装程序会找到 mpv 配置文件夹（Windows 上包括便携版 mpv；有多个时会询问），下载最新的 ESH 并安装。**再次运行即可更新**；你的设置会保留（新设置询问后才添加）。它还会指出缺少哪些可选程序及安装方法。也可在播放器中更新：**Alt+m，更新**。加上 `--check`（Windows：`-Check`）则只检查更新。详见 [安装](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-zh)。
+安装程序会找到 mpv 配置文件夹（Windows 上包括便携版 mpv；有多个时会询问），下载最新的 ESH 并安装。**再次运行即可更新**；你的设置会保留（新设置询问后才添加）。安装程序使用你的系统语言（支持菜单中的所有语言），并提示缺少哪些可选程序及其安装方法。也可在播放器中更新：**Alt+m，更新**。加上 `--check`（Windows：`-Check`）则只检查更新。详见 [安装](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-zh)。
 
 <details>
 <summary><b>手动安装</b></summary>
@@ -99,7 +100,7 @@ ESH 通过 `curl` 访问翻译服务（Windows 10/11 和 macOS 内置；Linux �
 | 用途 | 需要 |
 |---|---|
 | 字幕浏览器窗口 | Python 3 和 `pywebview`（`pip install pywebview`；Arch：`python-pywebview`；Debian/Ubuntu：`python3-webview`） |
-| 视频内嵌字体、合并被拆开的句子、字幕浏览器中的非 Matroska 轨道 | `ffmpeg` 和 `ffprobe` |
+| 视频内嵌字体、合并被拆分的句子、字幕浏览器中的非 Matroska 轨道 | `ffmpeg` 和 `ffprobe` |
 | 朗读单词 | `PATH` 中的 `mpv` 或 `ffplay` |
 
 各系统的详细说明见 [安装](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-zh)。
@@ -133,11 +134,11 @@ ESH 通过 `curl` 访问翻译服务（Windows 10/11 和 macOS 内置；Linux �
 
 ## 🔒 隐私
 
-字幕文本和指向的单词会发送到你选择的翻译服务（使用本地模型则留在电脑上）。API 密钥以明文保存在 `esh.conf` 中，请勿分享该文件。详见：[隐私和安全](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-zh)。
+字幕文本和指向的单词会发送到你选择的翻译服务（使用本地模型则留在电脑上）。API 密钥以明文保存在 `esh.conf` 中，请勿分享该文件。详见：[隐私与安全](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-zh)。
 
 ## 📚 文档
 
-其他内容（所有设置、翻译服务、AI 配置、故障排除）见[文档](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-zh)。
+访问 [ESH Wiki](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-zh)，查看[设置参考](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Settings-reference-zh)、[翻译服务和 AI 配置](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Translation-services-zh)以及[故障排除](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Troubleshooting-zh)。
 
 ## 🤖 AI 使用声明
 
@@ -146,7 +147,7 @@ ESH 通过 `curl` 访问翻译服务（Windows 10/11 和 macOS 内置；Linux �
 ## 🙏 致谢
 
 - [**interSubs**](https://github.com/oltodosel/interSubs) (oltodosel): 详细模式的灵感来源（可滚动的多词典弹窗、发音、离线词典和单词保存）。
-- [**Anki**](https://apps.ankiweb.net/), [**AnkiConnect**](https://github.com/FooSoft/anki-connect): 记忆卡片，以及 ESH 发送单词所用的插件。
+- [**Anki**](https://apps.ankiweb.net/), [**AnkiConnect**](https://github.com/FooSoft/anki-connect): 闪卡，以及 ESH 发送单词所用的插件。
 - [**PotPlayer**](https://potplayer.daum.net/): 字幕滑动和字幕浏览器的灵感来源。
 - [**uosc**](https://github.com/tomasklaen/uosc) (tomasklaen): 菜单的外观和滑动以它为蓝本。
 - [**rootBrz**](https://github.com/rootBrz), [**mdawec**](https://github.com/mdawec): 点子、反馈和测试。

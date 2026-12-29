@@ -1,12 +1,12 @@
 <div align="center">
 
-# ESH
+# Extended Subtitle Helper (ESH) para mpv
 
-**Asistente ampliado de subtítulos para [mpv](https://mpv.io)**
+**ESH** es un complemento de traducción de subtítulos para [mpv](https://mpv.io) en **Windows, Linux y macOS**. Aprende idiomas mientras ves películas, series y anime.
+
+Deja el puntero sobre una palabra para ver su traducción, o activa los subtítulos dobles para leer el original y la traducción a la vez. Busca una línea en el explorador de subtítulos, reprodúcela de nuevo y crea una tarjeta de Anki con audio y una captura de pantalla. ESH admite servicios de traducción en línea, traducción con IA y modelos de lenguaje locales.
 
 [English](../../README.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · **Español** · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
-
-Traduce subtítulos mientras ves: señala una palabra, traduce cada línea o abre una en tu sitio web favorito.
 
 <sub>Traducido por IA; la referencia es el README en inglés.</sub>
 
@@ -28,18 +28,18 @@ Traduce subtítulos mientras ves: señala una palabra, traduce cada línea o abr
 | | |
 |---|---|
 | 🖱️ **Traducción al pasar el puntero** | Deja el puntero sobre una palabra y una ventana emergente muestra su traducción. El vídeo puede pausarse mientras lees. |
-| 📖 **Modo detallado** | Una ventana opcional más completa: fonética, entradas de diccionario, definiciones, ejemplos. Escucha la palabra. |
-| 💾 **Guardar palabras** | Un clic añade una palabra, sus traducciones y su línea de subtítulo a una lista TSV y, si quieres, una tarjeta con audio y captura a Anki. |
+| 📖 **Modo detallado** | Una ventana opcional más completa: fonética, entradas de diccionario, definiciones y ejemplos. Escucha la palabra en voz alta. |
+| 💾 **Guardar palabras** | Un clic añade una palabra, sus traducciones y su línea de subtítulo a una lista TSV y, si quieres, una tarjeta con audio y captura de pantalla a Anki. |
 | 🔤 **Click-a-Word** | Haz clic en una palabra para abrirla en un traductor o diccionario (Google, DeepL, Linguee, Wiktionary, Oxford, Cambridge y más). |
 | ✂️ **Selección de palabras** | Mantén Ctrl y arrastra sobre varias palabras para traducir una frase al momento; suelta para abrirla en el navegador. |
 | 🌐 **Buscar en el navegador** | Una tecla envía el subtítulo actual a una web de traducción y pausa el vídeo mientras lees. |
 | 🔁 **Traducción automática** | Cada subtítulo se traduce durante la reproducción y se muestra junto al original. |
 | 🤖 **Traducción con IA** | Usa ChatGPT, Claude, Gemini, DeepSeek y otros, o un modelo en tu ordenador (Ollama, LM Studio). |
 | 🎞️ **Deslizamiento de subtítulos** | Los subtítulos suben cuando aparece la barra de reproducción y bajan cuando se oculta. Funciona con uosc, el OSC de mpv, ModernZ y más. |
-| 🗂️ **Explorador de subtítulos** | Una ventana aparte con todas las líneas de una pista: sigue la reproducción, busca, salta con doble clic y muestra un segundo idioma al lado. |
+| 🗂️ **Explorador de subtítulos** | Una ventana aparte con todas las líneas de una pista: sigue la reproducción, busca, va a la línea con doble clic y muestra un segundo idioma al lado. |
 | 🎨 **Menú de ajustes** | Todo se configura dentro del reproductor: varios temas de menú, más de 30 temas de color y 34 idiomas de interfaz. |
 
-El modo al pasar el puntero y la traducción automática funcionan sin cuenta: el servicio por defecto (MyMemory) es gratuito y no pide clave.
+La traducción al pasar el puntero y la traducción automática funcionan dentro del reproductor y sin cuenta: el servicio por defecto (MyMemory) es gratuito y no pide clave.
 
 ## 📸 Capturas
 
@@ -71,7 +71,7 @@ curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 irm https://tsune-reient.github.io/esh.ps1 | iex
 ```
 
-El instalador encuentra tu carpeta de configuración de mpv (en Windows también un mpv portátil; si hay varios, pregunta), descarga el ESH más reciente y lo instala. **Ejecútalo de nuevo para actualizar**; tus ajustes se conservan (los nuevos solo se añaden tras preguntar). También indica qué programas opcionales faltan y cómo instalarlos. Puedes actualizar desde el reproductor: **Alt+m, Actualización**. Con `--check` (Windows: `-Check`) solo busca actualizaciones. Más en [Instalación](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-es).
+El instalador encuentra tu carpeta de configuración de mpv (en Windows también un mpv portátil; si hay varios, pregunta), descarga el ESH más reciente y lo instala. **Ejecútalo de nuevo para actualizar**; tus ajustes se conservan (los nuevos solo se añaden tras preguntar). Se muestra en el idioma de tu sistema (admite todos los idiomas del menú) e indica qué programas opcionales faltan y cómo instalarlos. Puedes actualizar desde el reproductor: **Alt+m, Actualización**. Con `--check` (Windows: `-Check`) solo busca actualizaciones. Más en [Instalación](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-es).
 
 <details>
 <summary><b>Instalar a mano</b></summary>
@@ -98,8 +98,8 @@ ESH usa `curl` para llegar a los servicios de traducción (incluido en Windows 1
 
 | Para | Necesitas |
 |---|---|
-| Ventana del navegador de subtítulos | Python 3 y `pywebview` (`pip install pywebview`; Arch: `python-pywebview`; Debian/Ubuntu: `python3-webview`) |
-| Fuentes incrustadas en el vídeo, unir frases partidas, pistas que no son Matroska en el navegador de subtítulos | `ffmpeg` y `ffprobe` |
+| Ventana del explorador de subtítulos | Python 3 y `pywebview` (`pip install pywebview`; Arch: `python-pywebview`; Debian/Ubuntu: `python3-webview`) |
+| Fuentes incrustadas en el vídeo, unir frases partidas, pistas que no son Matroska en el explorador de subtítulos | `ffmpeg` y `ffprobe` |
 | Leer una palabra en voz alta | `mpv` o `ffplay` en tu `PATH` |
 
 Todos los detalles de cada sistema están en [Instalación](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-es).
@@ -133,21 +133,21 @@ Todas las teclas se pueden cambiar o desactivar en el menú, en **Atajos de tecl
 
 ## 🔒 Privacidad
 
-El texto de los subtítulos y las palabras señaladas se envían al servicio que elijas (o se quedan en tu equipo con un modelo local). Las claves API se guardan en `esh.conf` como texto plano: no compartas ese archivo. Detalles: [Privacidad y seguridad](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-es).
+El texto de los subtítulos y las palabras señaladas se envían al servicio que elijas (o se quedan en tu equipo con un modelo de IA local). Las claves API se guardan en `esh.conf` como texto plano: no compartas ese archivo. Detalles: [Privacidad y seguridad](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-es).
 
 ## 📚 Documentación
 
-Todo lo demás (cada ajuste, servicios de traducción, IA, solución de problemas) está en la [documentación](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-es).
+Visita la [wiki de ESH](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-es) para consultar la [referencia de ajustes](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Settings-reference-es), los [servicios de traducción y la configuración de IA](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Translation-services-es) y la [solución de problemas](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Troubleshooting-es).
 
 ## 🤖 Aviso sobre IA
 
-Este proyecto fue **escrito íntegramente por IA** y **probado por personas**. Empezó en 2024 con un modelo gratuito de ChatGPT, se reescribió en 2026 con ChatGPT (Sol 5.6) y desde entonces se desarrolla con Claude (Sonnet 5.5, Opus 5.5 y Fable 5.2). Puede haber asperezas; abre una incidencia si encuentras alguna.
+Este proyecto fue **escrito íntegramente por IA** y **probado por personas**. Empezó en 2024 con un modelo gratuito de ChatGPT, se reescribió en 2026 con ChatGPT (Sol 5.6) y desde entonces se desarrolla con Claude (Sonnet 5.5, Opus 5.5 y Fable 5.2). Puede haber algún fallo; abre una incidencia si encuentras alguno.
 
 ## 🙏 Créditos
 
 - [**interSubs**](https://github.com/oltodosel/interSubs) (oltodosel): la inspiración del modo detallado (ventana desplazable con varios diccionarios, pronunciación, diccionarios sin conexión y palabras guardadas).
 - [**Anki**](https://apps.ankiweb.net/), [**AnkiConnect**](https://github.com/FooSoft/anki-connect): tarjetas de memoria y el complemento por el que ESH envía las palabras guardadas.
-- [**PotPlayer**](https://potplayer.daum.net/): la inspiración del deslizamiento y del navegador de subtítulos.
+- [**PotPlayer**](https://potplayer.daum.net/): la inspiración del deslizamiento y del explorador de subtítulos.
 - [**uosc**](https://github.com/tomasklaen/uosc) (tomasklaen): el aspecto y el deslizamiento de los menús se basan en él.
 - [**rootBrz**](https://github.com/rootBrz), [**mdawec**](https://github.com/mdawec): ideas, comentarios y pruebas.
 

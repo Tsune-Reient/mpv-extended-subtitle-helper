@@ -1,12 +1,13 @@
 <div align="center">
 
-# ESH
+# Extended Subtitle Helper (ESH) til mpv
 
-**Udvidet undertekstassistent til [mpv](https://mpv.io)**
+**ESH** er et tilføjelsesprogram til oversættelse af undertekster i [mpv](https://mpv.io) på **Windows, Linux og macOS**. Lær sprog, mens du ser film, tv-serier og anime.
+
+Peg på et ord for at se oversættelsen, eller slå tosprogede undertekster til for at læse originalen og oversættelsen samtidig. Find en replik i undertekstbrowseren, afspil den igen, og opret et Anki-kort med lyd og skærmbillede. ESH understøtter onlineoversættelsestjenester, AI-oversættelse og lokale sprogmodeller.
 
 [English](../../README.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · **Dansk** · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
 
-Oversæt undertekster, mens du ser: peg på et ord, oversæt hver replik, eller åbn den på din yndlingsside.
 
 <sub>Oversat af AI; den engelske README er den gældende.</sub>
 
@@ -17,7 +18,7 @@ Oversæt undertekster, mens du ser: peg på et ord, oversæt hver replik, eller 
 
 <br>
 
-<img src="../../assets/screenshots/hover.png" alt="Oversættelse ved peg" width="720">
+<img src="../../assets/screenshots/hover.png" alt="Oversættelse ved at pege" width="720">
 
 </div>
 
@@ -27,19 +28,19 @@ Oversæt undertekster, mens du ser: peg på et ord, oversæt hver replik, eller 
 
 | | |
 |---|---|
-| 🖱️ **Oversættelse ved peg** | Hold markøren over et ord, og en boble viser oversættelsen. Videoen kan holde pause, mens du læser. |
+| 🖱️ **Oversættelse ved at pege** | Hold markøren over et ord, og en boble viser oversættelsen. Videoen kan holde pause, mens du læser. |
 | 📖 **Detaljetilstand** | Et valgfrit, mere udførligt vindue: lydskrift, ordbogsopslag, definitioner, eksempler. Få ordet læst op. |
-| 💾 **Gem ord** | Ét klik føjer et ord, dets oversættelser og underteksten til en TSV-liste og, hvis du vil, et kort med lyd og skærmbillede til Anki. |
+| 💾 **Gem ord** | Med ét klik føjer du et ord, dets oversættelser og undertekstlinjen til en TSV-liste, og hvis du vil, opretter du et Anki-kort med lyd og skærmbillede. |
 | 🔤 **Click-a-Word** | Klik på et ord for at åbne det i en oversætter eller ordbog (Google, DeepL, Linguee, Wiktionary, Oxford, Cambridge m.fl.). |
 | ✂️ **Ordmarkering** | Hold Ctrl nede, og træk hen over flere ord for at oversætte en vending løbende; slip for at åbne den i en browser. |
-| 🌐 **Søg i browser** | Én tast sender den aktuelle undertekst til et oversættelsessite og sætter videoen på pause, mens du læser. |
+| 🌐 **Søg i browser** | Én tast sender den aktuelle undertekst til et websted til oversættelse og sætter videoen på pause, mens du læser. |
 | 🔁 **Automatisk oversættelse** | Hver undertekst oversættes under afspilningen og vises ved siden af originalen. |
 | 🤖 **AI-oversættelse** | ChatGPT, Claude, Gemini, DeepSeek m.fl. eller en model på din egen computer (Ollama, LM Studio). |
 | 🎞️ **Undertekstglidning** | Underteksterne løftes, når afspilningslinjen vises, og sænkes, når den skjules. Virker med uosc, mpv's egen OSC, ModernZ m.fl. |
-| 🗂️ **Undertekstbrowser** | Et separat vindue med alle replikker i et spor: følger afspilningen, søger, springer ved dobbeltklik og viser et andet sprog ved siden af. |
-| 🎨 **Indstillingsmenu** | Alt indstilles inde i afspilleren: flere menutemaer, over 30 farvetemaer og 34 grænsefladesprog. |
+| 🗂️ **Undertekstbrowser** | Et separat vindue med alle linjer i et undertekstspor: følger afspilningen, lader dig søge og springe til en linje med dobbeltklik og viser et andet sprog ved siden af. |
+| 🎨 **Indstillingsmenu** | Alt indstilles inde i afspilleren: flere menutemaer, over 30 farvetemaer og 34 sprog til brugerfladen. |
 
-Hover og automatisk oversættelse virker i afspilleren uden konto: standardtjenesten (MyMemory) er gratis og kræver ingen nøgle.
+Oversættelse ved at pege og automatisk oversættelse virker i afspilleren uden konto: standardtjenesten (MyMemory) er gratis og kræver ingen nøgle.
 
 ## 📸 Skærmbilleder
 
@@ -71,7 +72,7 @@ curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 irm https://tsune-reient.github.io/esh.ps1 | iex
 ```
 
-Installationsprogrammet finder din mpv-konfigurationsmappe (på Windows også en bærbar mpv; er der flere, spørger det), henter den nyeste ESH og installerer den. **Kør det igen for at opdatere**; dine indstillinger bevares (nye tilføjes kun efter at have spurgt). Det fortæller også, hvilke valgfrie programmer der mangler, og hvordan de installeres. Du kan også opdatere fra afspilleren: **Alt+m, Opdatering**. Med `--check` (Windows: `-Check`) søges kun efter opdateringer. Mere i [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-da).
+Installationsprogrammet finder din mpv-konfigurationsmappe (på Windows også en portabel udgave af mpv; er der flere, bliver du bedt om at vælge), henter den nyeste version af ESH og installerer den. **Kør det igen for at opdatere**; dine indstillinger bevares (nye tilføjes kun efter at have spurgt). Installationsprogrammet bruger systemets sprog (alle menusprog understøttes) og fortæller, hvilke valgfrie programmer der mangler, og hvordan de installeres. Du kan også opdatere fra afspilleren: **Alt+m, Opdatering**. Med `--check` (Windows: `-Check`) søges kun efter opdateringer. Mere i [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-da).
 
 <details>
 <summary><b>Manuel installation</b></summary>
@@ -99,7 +100,7 @@ ESH kalder `curl` for at nå oversættelsestjenester (indbygget i Windows 10/11 
 | Til | Du skal bruge |
 |---|---|
 | Undertekstbrowserens vindue | Python 3 og `pywebview` (`pip install pywebview`; Arch: `python-pywebview`; Debian/Ubuntu: `python3-webview`) |
-| Skrifttyper indlejret i videoen, samling af delte sætninger, ikke-Matroska-spor i undertekstbrowseren | `ffmpeg` og `ffprobe` |
+| Skrifttyper indlejret i videoen, sammenfletning af delte sætninger, spor i andre containerformater end Matroska i undertekstbrowseren | `ffmpeg` og `ffprobe` |
 | Oplæsning af et ord | `mpv` eller `ffplay` i din `PATH` |
 
 Alle detaljer for hvert system står i [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-da).
@@ -108,7 +109,7 @@ Alle detaljer for hvert system står i [Installation](https://github.com/Tsune-R
 
 ## ⚡ Kom hurtigt i gang
 
-1. Start mpv. Et lille **velkomstvindue** spørger om **kildesprog** (underteksternes sprog, eller `auto`) og **målsprog**; tryk så på **Færdig**.
+1. Start mpv. Et lille **velkomstvindue** spørger om **Kildesprog** (underteksternes sprog, eller `auto`) og **Målsprog**; tryk så på **Færdig**.
 2. Afspil en video med undertekster, og hold markøren over et ord.
 3. Tryk på `Alt+m` når som helst for at åbne indstillingsmenuen.
 
@@ -116,28 +117,28 @@ Alle detaljer for hvert system står i [Installation](https://github.com/Tsune-R
 
 | Handling | Tast |
 |---|---|
-| Åbn underteksten på et website | `c` |
-| Automatisk oversættelse til / fra | `Alt+t` |
-| Hover-oversættelse til / fra | `Alt+h` |
-| Detaljeret tilstand til / fra | `Alt+d` |
+| Åbn underteksten på et websted | `c` |
+| Automatisk oversættelse til/fra | `Alt+t` |
+| Oversættelse ved at pege til/fra | `Alt+h` |
+| Detaljetilstand til/fra | `Alt+d` |
 | Indstillingsmenu | `Alt+m` |
 | Undertekstbrowser | `Alt+b` |
-| Kopiér underteksten | `Ctrl+Alt+c` |
+| Kopiér undertekst | `Ctrl+Alt+c` |
 | Kopiér oversættelsen | `Ctrl+Shift+c` |
-| Åbn et ord på et website | venstreklik på ordet |
+| Åbn et ord på et websted | venstreklik på ordet |
 | Oversæt og åbn en vending | `Ctrl` + træk hen over ordene |
 | Gem ordet | midterklik på ordet |
-| Detaljeret tilstand: læs op | højreklik på ordet |
+| Detaljetilstand: læs op | højreklik på ordet |
 
 Alle taster kan ændres eller slås fra i menuen under **Genvejstaster**.
 
 ## 🔒 Privatliv
 
-Underteksttekst og ord, du peger på, sendes til den valgte oversættelsestjeneste (eller bliver på din computer med en lokal AI-model). API-nøgler gemmes som ren tekst i `esh.conf`, så del ikke den fil. Detaljer: [Privatliv og sikkerhed](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-da).
+Tekst fra undertekster og ord, du peger på, sendes til den valgte oversættelsestjeneste (eller bliver på din computer med en lokal AI-model). API-nøgler gemmes som klartekst i `esh.conf`, så del ikke den fil. Detaljer: [Privatliv og sikkerhed](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-da).
 
 ## 📚 Dokumentation
 
-Alt andet (alle indstillinger, oversættelsestjenester, AI-opsætning, fejlfinding) står i [dokumentationen](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-da).
+Besøg [ESH-wikien](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-da) for [indstillingsoversigten](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Settings-reference-da), [oversættelsestjenester og AI-opsætning](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Translation-services-da) og [fejlfinding](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Troubleshooting-da).
 
 ## 🤖 Oplysning om AI
 
@@ -145,7 +146,7 @@ Projektet er **skrevet udelukkende af AI** og **testet af mennesker**. Det begyn
 
 ## 🙏 Tak til
 
-- [**interSubs**](https://github.com/oltodosel/interSubs) (oltodosel): inspirationen til detaljeret tilstand (det rullende vindue med flere ordbøger, udtale, offlineordbøger og gemte ord).
+- [**interSubs**](https://github.com/oltodosel/interSubs) (oltodosel): inspirationen til detaljetilstand (popup-vinduet med rulning med flere ordbøger, udtale, offlineordbøger og gemte ord).
 - [**Anki**](https://apps.ankiweb.net/), [**AnkiConnect**](https://github.com/FooSoft/anki-connect): huskekort og tilføjelsen, som ESH sender gemte ord igennem.
 - [**PotPlayer**](https://potplayer.daum.net/): inspirationen til undertekstglidningen og undertekstbrowseren.
 - [**uosc**](https://github.com/tomasklaen/uosc) (tomasklaen): menuernes udseende og glidning er bygget efter den.

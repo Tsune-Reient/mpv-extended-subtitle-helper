@@ -18,5 +18,7 @@
 	"API keys, behavior, debugging, system": "API keys, behaviour, debugging, system",
 	"Centered": "Centred",
 	"the window's look: the menu's by default, or colors and font of its own": "the window's look: the menu's by default, or colours and font of its own",
-	"The clipboard holds no hex color.": "The clipboard holds no hex colour."
+	"The clipboard holds no hex color.": "The clipboard holds no hex colour.",
+	"Favorites": "Favourites",
+	"→ or ★: favorite": "→ or ★: favourite"
 }
