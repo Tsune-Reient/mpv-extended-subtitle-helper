@@ -150,6 +150,7 @@ def validate(src, translated, lang):
         raise ValueError("Empty or unchanged translation")
     if "<!-- esh-" in translated or translated.startswith("🌐"):
         raise ValueError("Import the body only, without Wiki navigation/metadata")
+    translated = re.sub(r'(?m)^<a name="[^"]+"></a>\n(?:\n)?', "", translated)
     if len(section_hashes(src)) != len(section_hashes(translated)):
         raise ValueError("Section count changed")
     if [h[0] for h in headings(src)] != [h[0] for h in headings(translated)]:
