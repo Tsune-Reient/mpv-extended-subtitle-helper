@@ -27,7 +27,7 @@ KEYS = re.compile(r"\b(?:(?:Alt|Ctrl|Shift|Meta)\+)+[\w-]+")
 CONFIG = re.compile(r"\b[a-z][a-z0-9]*(?:_[a-z0-9]+)+\b|\{[a-z_]+\}")
 URL = re.compile(r'''https?://[^\s<>)\]"`]+''')
 TREE = re.compile(r"^([│ ├└─]*[├└]─\s+)(.*)$")
- 
+
 def digest(text):
     return hashlib.sha256(text.encode()).hexdigest()
 
