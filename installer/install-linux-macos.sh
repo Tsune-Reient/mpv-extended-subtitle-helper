@@ -16,7 +16,6 @@
 #   -y, --yes           never ask, and do every step except installing programs; fails when the choice is ambiguous (use --path then)
 #   --force             reinstall even when already up to date
 #   --overwrite-config  replace script-opts/esh.conf with the default one (the old one is saved as .bak)
-#   --no-merge-config   do not offer to bring your esh.conf up to date
 #   --no-backup         with --yes: do not make a backup of esh.conf before updating it
 #   --lang CODE         language of the messages, e.g. de or pt-pt (default: the language of your system)
 #   --deps              only check the programs ESH can use and offer to install the missing ones
@@ -30,7 +29,7 @@ REF="${ESH_REF:-}"
 [ "$REF" != release ] || REF=""    # ("release": the latest release, as with no --ref)
 TRACK=""                            # what .esh-version follows: "release", or the --ref
 
-TARGET_ARG=""; CHECK=""; YES=""; FORCE=""; OVERWRITE_CONF=""; NO_GIT=""; NO_MERGE=""; NO_BACKUP=""; DEPS_ONLY=""; UI_LANG=""
+TARGET_ARG=""; CHECK=""; YES=""; FORCE=""; OVERWRITE_CONF=""; NO_GIT=""; NO_BACKUP=""; DEPS_ONLY=""; UI_LANG=""
 
 if [ -t 1 ]; then
     BOLD=$'\033[1m'; GREEN=$'\033[32m'; YELLOW=$'\033[33m'; RED=$'\033[31m'; DIM=$'\033[2m'; RESET=$'\033[0m'
@@ -59,7 +58,6 @@ while [ $# -gt 0 ]; do
         --force)            FORCE=1; shift ;;
         --overwrite-config) OVERWRITE_CONF=1; shift ;;
         --no-git)           NO_GIT=1; shift ;;
-        --no-merge-config)  NO_MERGE=1; shift ;;
         --no-backup)        NO_BACKUP=1; shift ;;
         --deps)             DEPS_ONLY=1; shift ;;
         -h|--help)          usage; exit 0 ;;
@@ -583,7 +581,6 @@ install_files() {                    # install_files TARGET COMMIT
         { cp -p "$conf" "$backup" && cp "$SRC/script-opts/esh.conf" "$conf"; } || die "$(t "Cannot write to %s" "$conf")"
         say "$(t "Settings reset to the defaults. The old file was saved as %s" "$backup")"
     else
-        say "${DIM}$(t "Your settings in %s were kept." "$conf")${RESET}"
         merge_config "$SRC/script-opts/esh.conf" "$conf"
     fi
 }
@@ -668,13 +665,12 @@ merge_config() {                     # merge_config SHIPPED_CONF USER_CONF
     : > "$report"
     LC_ALL=C awk -v report="$report" -v eol="$eol" "$MERGE_AWK" "$renames" "$conf" "$shipped" > "$new" && [ -s "$new" ] \
         || { warn "$(t "Cannot write to %s" "$new")"; return 0; }
-    if cmp -s "$new" "$conf"; then return 0; fi
+    if cmp -s "$new" "$conf"; then say "${DIM}$(t "Your settings in %s were kept." "$conf")${RESET}"; return 0; fi
     say ""
     if names_of added "$report"; then say "$(t "New settings that your esh.conf does not have yet: %s" "${BOLD}$COUNT${RESET}")"; say "  $SHOWN"; fi
     if names_of renamed "$report"; then say "$(t "Renamed settings (your values are kept): %s" "${BOLD}$COUNT${RESET}")"; say "  $SHOWN"; fi
     if names_of removed "$report"; then say "$(t "Obsolete settings that will be removed: %s" "${BOLD}$COUNT${RESET}")"; say "  $SHOWN"; fi
-    [ -z "$NO_MERGE" ] || return 0
-    confirm "$(t "Update your esh.conf to match this version? Your values are kept, your own comments are not.")" || return 0
+    say "$(t "Your values are kept, your own comments are not.")"
     if [ -n "$YES" ]; then backup="${NO_BACKUP:+no}"
     else confirm "$(t "Save a backup copy of your esh.conf first?")" || backup=no; fi
     if [ "$backup" != no ]; then

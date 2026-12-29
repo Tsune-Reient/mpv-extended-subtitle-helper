@@ -27,7 +27,7 @@
 	"New settings that your esh.conf does not have yet: %s": "Nya inställningar som din esh.conf inte har än: %s",
 	"Renamed settings (your values are kept): %s": "Inställningar som bytt namn (dina värden behålls): %s",
 	"Obsolete settings that will be removed: %s": "Föråldrade inställningar som tas bort: %s",
-	"Update your esh.conf to match this version? Your values are kept, your own comments are not.": "Uppdatera din esh.conf till den här versionen? Dina värden behålls, dina egna kommentarer inte.",
+	"Your values are kept, your own comments are not.": "Dina värden behålls, dina egna kommentarer inte.",
 	"esh.conf updated.": "esh.conf har uppdaterats.",
 	"Save a backup copy of your esh.conf first?": "Spara en säkerhetskopia av din esh.conf först?",
 	"Backup saved: %s": "Säkerhetskopia sparad: %s",

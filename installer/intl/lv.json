@@ -27,7 +27,7 @@
 	"New settings that your esh.conf does not have yet: %s": "Jauni iestatījumi, kuru jūsu esh.conf vēl nav: %s",
 	"Renamed settings (your values are kept): %s": "Pārdēvētie iestatījumi (jūsu vērtības saglabājas): %s",
 	"Obsolete settings that will be removed: %s": "Novecojuši iestatījumi, kas tiks noņemti: %s",
-	"Update your esh.conf to match this version? Your values are kept, your own comments are not.": "Vai atjaunināt jūsu esh.conf atbilstoši šai versijai? Jūsu vērtības saglabāsies, jūsu komentāri ne.",
+	"Your values are kept, your own comments are not.": "Jūsu vērtības saglabāsies, jūsu komentāri ne.",
 	"esh.conf updated.": "esh.conf atjaunināts.",
 	"Save a backup copy of your esh.conf first?": "Vispirms saglabāt esh.conf rezerves kopiju?",
 	"Backup saved: %s": "Rezerves kopija saglabāta: %s",

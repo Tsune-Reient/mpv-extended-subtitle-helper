@@ -131,7 +131,7 @@ class InstallTests:
         self.assertNotEqual(self.run_installer("path")[0], 0)
         self.assertFalse(os.path.exists(self.mpv))
 
-    def test_every_change_can_be_declined(self):
+    def test_questions_before_changes(self):
         out = self.answer("n", "path")
         self.assertIn("Nothing was changed.", out)
         self.assertFalse(os.path.exists(self.mpv))
@@ -147,12 +147,17 @@ class InstallTests:
                 f.write(read(os.path.join(ROOT, "script-opts", "esh.conf")) + "# mine\n")
         self.answer("n", "path", "overwrite")            # keep the installed files
         self.assertTrue(os.path.exists(mine))
-        self.answer("y\nn", "path", "overwrite")         # replace them, but keep esh.conf
+        self.answer("y\nn\ny", "path", "overwrite")      # replace them, keep the values, save a backup
         self.assertFalse(os.path.exists(mine))
-        self.assertIn("# mine", read(self.conf))
-        self.answer("y\ny", "path", "overwrite")
+        self.assertNotIn("# mine", read(self.conf))      # (the update itself is not asked about)
+        folder = os.path.dirname(self.conf)
+        backups = [f for f in os.listdir(folder) if ".bak." in f]
+        self.assertEqual(len(backups), 1)
+        self.assertIn("# mine", read(os.path.join(folder, backups[0])))
+        with open(self.conf, "a") as f:
+            f.write("# mine\n")
+        self.answer("y\ny", "path", "overwrite")         # back to the defaults
         self.assertNotIn("# mine", read(self.conf))
-        self.assertEqual(len([f for f in os.listdir(os.path.dirname(self.conf)) if ".bak." in f]), 1)
 
     def test_language(self):
         title = "ESH installer"

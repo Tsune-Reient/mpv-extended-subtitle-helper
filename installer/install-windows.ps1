@@ -22,8 +22,6 @@
   Reinstall even when already up to date.
 .PARAMETER OverwriteConfig
   Replace script-opts\esh.conf with the default one (the old one is saved as .bak).
-.PARAMETER NoMergeConfig
-  Do not offer to bring your esh.conf up to date.
 .PARAMETER NoBackup
   With -Yes: do not make a backup of esh.conf before updating it.
 .PARAMETER Lang
@@ -44,7 +42,6 @@ param(
     [switch]$Yes,
     [switch]$Force,
     [switch]$OverwriteConfig,
-    [switch]$NoMergeConfig,
     [switch]$NoBackup,
     [string]$Lang,
     [switch]$Deps,
@@ -650,7 +647,6 @@ function Install-Files([string]$target, [string]$commit) {
         } catch { Fail (T 'Cannot write to %s' $conf) }
         Say (T 'Settings reset to the defaults. The old file was saved as %s' $backup)
     } else {
-        Write-Host (T 'Your settings in %s were kept.' $conf) -ForegroundColor DarkGray
         Merge-Config $shipped $conf
     }
 }
@@ -745,13 +741,12 @@ function Show-Settings([string]$message, $names) {
 
 function Merge-Config([string]$shipped, [string]$conf) {
     $r = Get-UpdatedSettings $conf $shipped (Join-All @($script:Src, 'installer', 'renamed-settings.txt'))
-    if (-not $r.Changed) { return }
+    if (-not $r.Changed) { Write-Host (T 'Your settings in %s were kept.' $conf) -ForegroundColor DarkGray; return }
     Say ''
     Show-Settings 'New settings that your esh.conf does not have yet: %s' $r.Added
     Show-Settings 'Renamed settings (your values are kept): %s' $r.Renamed
     Show-Settings 'Obsolete settings that will be removed: %s' $r.Removed
-    if ($NoMergeConfig) { return }
-    if (-not (Confirm-Yes (T 'Update your esh.conf to match this version? Your values are kept, your own comments are not.'))) { return }
+    Say (T 'Your values are kept, your own comments are not.')
     $save = if ($Yes) { -not $NoBackup } else { Confirm-Yes (T 'Save a backup copy of your esh.conf first?') }
     if ($save) {
         $backup = "$conf.bak." + (Get-Date -Format 'yyyyMMddHHmmss')

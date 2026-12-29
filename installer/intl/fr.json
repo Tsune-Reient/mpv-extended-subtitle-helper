@@ -27,7 +27,7 @@
 	"New settings that your esh.conf does not have yet: %s": "Nouveaux paramètres absents de votre esh.conf : %s",
 	"Renamed settings (your values are kept): %s": "Réglages renommés (vos valeurs sont conservées) : %s",
 	"Obsolete settings that will be removed: %s": "Réglages obsolètes qui seront supprimés : %s",
-	"Update your esh.conf to match this version? Your values are kept, your own comments are not.": "Mettre votre esh.conf à jour pour cette version ? Vos valeurs sont conservées, pas vos commentaires personnels.",
+	"Your values are kept, your own comments are not.": "Vos valeurs sont conservées, pas vos commentaires personnels.",
 	"esh.conf updated.": "esh.conf mis à jour.",
 	"Save a backup copy of your esh.conf first?": "Enregistrer d’abord une sauvegarde de votre esh.conf ?",
 	"Backup saved: %s": "Sauvegarde enregistrée : %s",
