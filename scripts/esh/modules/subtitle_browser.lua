@@ -1,6 +1,6 @@
 -- Subtitle browser: a window of its own (subtitle_browser/subtitle_browser.py, Python 3 with pywebview) that lists
 -- every line of a subtitle track with timestamps, follows playback, searches, seeks, copies lines and shows the
--- other tracks at the same moment without switching the track in the player (docs/Subtitle-browser.md).
+-- other tracks at the same moment without switching the track in the player (https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Subtitle-browser).
 -- The window talks to mpv over its JSON IPC. It is drawn in the look of the menu (Menu theme and Menu
 -- appearance: colors and font), which it follows live, and its texts are in the menu language.
 -- Loaded by main.lua the first time the window is asked for; replaces feature.subtitle_browser.
@@ -48,7 +48,7 @@ end
 -- (called by apply_settings: the menu's look may have changed)
 function feature.subtitle_browser_restyle() ui.apply_look(); feature.subtitle_browser_options() end
 
--- What the window needs of the settings: whether the second column may open by itself (docs/Subtitle-browser.md)
+-- What the window needs of the settings: whether the second column may open by itself (https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Subtitle-browser)
 local function window_options()
     return {auto_second = options.subtitle_browser_auto_second ~= false,
         any_layout = options.any_keyboard_layout == true}

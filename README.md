@@ -123,7 +123,7 @@ Subtitle text and hovered words are sent to the translation service you choose (
 
 ## 📚 Documentation
 
-Visit the [ESH Wiki](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki) for the [settings reference](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Settings-reference), [translation services and AI setup](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Translation-services), and [troubleshooting](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Troubleshooting). You can also [browse the Markdown guides](docs/Home.md) in this repository.
+Visit the [ESH Wiki](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki) for the [settings reference](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Settings-reference), [translation services and AI setup](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Translation-services), and [troubleshooting](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Troubleshooting).
 
 ## 🤖 AI disclosure
 

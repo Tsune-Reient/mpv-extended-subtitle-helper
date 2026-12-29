@@ -1,5 +1,5 @@
 -- Subtitle slide: raises the subtitles when the playback bar appears and lowers them when it hides
--- (like PotPlayer), by animating mpv's own `sub-pos` (docs/Features.md, "Subtitle slide"). Nothing else about
+-- (like PotPlayer), by animating mpv's own `sub-pos` (https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Features, "Subtitle slide"). Nothing else about
 -- the subtitles changes. The bar that is followed is found by itself: the UI script installed in
 -- mpv's `scripts` folder, or mpv's built-in OSC. Known UIs: mpv's OSC and its forks (the thumbfast
 -- one), uosc, ModernZ, ModernX (cyl0 and zydezu), modern (maoiscat), tethys, oscc, progressbar, mfpbar.

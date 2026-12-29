@@ -2,7 +2,7 @@ local mp = require "mp"
 local utils = require "mp.utils"
 local options = {
     -- Built-in defaults. Change them in script-opts/esh.conf or in the settings
-    -- menu. Every option is explained in docs/Settings-reference.md.
+    -- menu. Every option is explained in https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Settings-reference.
     source_lang = "", -- not set until the person chooses it (a welcome window asks for it)
     target_lang = "",
     favorite_languages = "", -- codes marked in the language lists, e.g. ja,ru: shown first there
@@ -10,13 +10,13 @@ local options = {
     -- a color theme laid over the menu theme (Catppuccin, Nord ...); ui: the colors of the playback UI in use
     -- (ModernZ, ModernX, uosc ...: what it has set); empty: the theme's own colors
     menu_palette = "ui",
-    -- The look of the menu, on top of the theme (docs/Appearance.md). Empty: the theme's own.
+    -- The look of the menu, on top of the theme (https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Appearance). Empty: the theme's own.
     menu_color_panel = "", menu_color_border = "", menu_color_text = "", menu_color_dim = "",
     menu_color_accent = "", menu_color_selection = "", menu_color_button = "", menu_color_good = "",
     menu_color_bad = "",
     menu_opacity = "", menu_corner_radius = "", menu_border_width = "", menu_corner_style = "theme",
     menu_size = 100, menu_font_match = true, menu_width = 0, menu_height = 72, menu_font = "", menu_font_size = 100,
-    -- sliding menus, as in uosc (docs/Appearance.md, "Sliding menus")
+    -- sliding menus, as in uosc (https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Appearance, "Sliding menus")
     menu_slide = true, menu_slide_time = 100, menu_slide_opacity = 40,
     menu_title = true, menu_footer = true, menu_position = "top",
     -- the video is darkened behind the menu like uosc's curtain (111111 at 80 %); subtitles and previews stay as they are
@@ -42,7 +42,7 @@ local options = {
     custom_api_key = "",
     custom_api_response = "auto",
     custom_api_field = "translation",
-    -- LLM translation (docs/Translation-services.md, "LLM translation")
+    -- LLM translation (https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Translation-services, "LLM translation")
     llm_preset = "",
     llm_model = "",
     llm_api_key = "",
@@ -86,7 +86,7 @@ local options = {
     google_api_key = "",
     word_hover = true,
     select_hover = true,
-    -- Subtitle slide: the subtitles rise with the playback bar (docs/Features.md, "Subtitle slide")
+    -- Subtitle slide: the subtitles rise with the playback bar (https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Features, "Subtitle slide")
     slide = true,
     slide_source = "auto",
     slide_duration = 0.15,
@@ -105,7 +105,7 @@ local options = {
     auto_preload = 6,
     auto_preload_parallel = 2,
     probe_font = "",
-    -- Detailed mode: dictionary, phonetics and pronunciation on hover (docs/Features.md, "Detailed mode")
+    -- Detailed mode: dictionary, phonetics and pronunciation on hover (https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Features, "Detailed mode")
     detail_mode = false,
     key_detail = "Alt+d",
     detail_google = true,
@@ -141,7 +141,7 @@ local options = {
     anki_api_key = "", -- only if AnkiConnect's config has an apiKey
     anki_screenshot = true, -- the card gets the frame on screen
     anki_audio = true, -- and the sound of the subtitle line
-    -- Subtitle browser: a window listing every subtitle line (docs/Subtitle-browser.md)
+    -- Subtitle browser: a window listing every subtitle line (https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Subtitle-browser)
     key_subtitle_browser = "Alt+b",
     any_keyboard_layout = true, -- shortcuts on letters also work while another keyboard layout is active
     subtitle_browser_auto_open = false,

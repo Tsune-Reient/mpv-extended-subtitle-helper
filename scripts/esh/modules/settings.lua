@@ -1903,7 +1903,7 @@ runtime.show_settings = function(mode)
             tr("Reset unsaved changes: back to the saved values."),
             tr("Reset to defaults: built-in values (when nothing there is unsaved). The welcome window's choices are kept."),
             tr("Neither reset writes to disk. API keys are typed masked."),
-            tr("More: docs/Home.md"),
+            tr("More: https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki"),
         }
         local function up() open_node(root, "help") end
         ui.list({title = tr("Help"), entries = ui.prose_entries(lines, "help"), escape = up, filter = false, prose = true,
