@@ -59,7 +59,7 @@
 | Windows | `install-windows.zip` | `.bat` をダブルクリック |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-インストーラーは mpv の設定フォルダーを探し（Windows ではポータブル版も。複数あれば確認します）、最新の ESH をダウンロードして導入します。**更新するにはもう一度実行してください**。設定は保持されます（新しい項目は確認してから追加します）。不足している任意のプログラムとその入れ方も表示します。プレーヤーからも更新できます：**Alt+m、更新**。`--check`（Windows は `-Check`）を付けると更新の確認だけを行います。詳しくは [Installation](../Installation.md)。
+インストーラーは mpv の設定フォルダーを探し（Windows ではポータブル版も。複数あれば確認します）、最新の ESH をダウンロードして導入します。**更新するにはもう一度実行してください**。設定は保持されます（新しい項目は確認してから追加します）。不足している任意のプログラムとその入れ方も表示します。プレーヤーからも更新できます：**Alt+m、更新**。`--check`（Windows は `-Check`）を付けると更新の確認だけを行います。詳しくは [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation)。
 
 <details>
 <summary><b>手動インストール</b></summary>
@@ -90,7 +90,7 @@ ESH は翻訳サービスへの接続に `curl` を使います（Windows 10/11 
 | 動画に埋め込まれたフォント、分割された文の結合、字幕ブラウザでの Matroska 以外のトラック | `ffmpeg` と `ffprobe` |
 | 単語の読み上げ | `PATH` 上の `mpv` または `ffplay` |
 
-各システムの詳細は [Installation](../Installation.md) にあります。
+各システムの詳細は [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation) にあります。
 
 </details>
 
@@ -121,11 +121,11 @@ ESH は翻訳サービスへの接続に `curl` を使います（Windows 10/11 
 
 ## 🔒 プライバシー
 
-字幕の文章と指した単語は、選んだ翻訳サービスに送信されます（ローカル AI モデルならパソコン内に留まります）。API キーは `esh.conf` に平文で保存されるため、このファイルは共有しないでください。詳細：[Privacy and security](../Privacy-and-security.md)。
+字幕の文章と指した単語は、選んだ翻訳サービスに送信されます（ローカル AI モデルならパソコン内に留まります）。API キーは `esh.conf` に平文で保存されるため、このファイルは共有しないでください。詳細：[Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security)。
 
 ## 📚 ドキュメント
 
-その他すべて（全設定、翻訳サービス、AI の設定、トラブル対処）は[ドキュメント](../Home.md)にあります。
+その他すべて（全設定、翻訳サービス、AI の設定、トラブル対処）は[ドキュメント](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki)にあります。
 
 ## 🤖 AI の利用について
 

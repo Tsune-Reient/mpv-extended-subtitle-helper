@@ -59,7 +59,7 @@ Cài **mpv 0.41 trở lên**, rồi dùng trình cài đặt từ trang [Release
 | Windows | `install-windows.zip` | nhấp đúp vào `.bat` |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-Trình cài đặt tìm thư mục cấu hình mpv (trên Windows cả mpv bản portable; nếu có nhiều sẽ hỏi), tải ESH mới nhất và cài đặt. **Chạy lại để cập nhật**; cài đặt của bạn được giữ (mục mới chỉ thêm sau khi hỏi). Nó cũng cho biết chương trình tùy chọn nào còn thiếu và cách cài. Bạn cũng có thể cập nhật từ trình phát: **Alt+m, Cập nhật**. Thêm `--check` (Windows: `-Check`) để chỉ kiểm tra cập nhật. Xem thêm tại [Installation](../Installation.md).
+Trình cài đặt tìm thư mục cấu hình mpv (trên Windows cả mpv bản portable; nếu có nhiều sẽ hỏi), tải ESH mới nhất và cài đặt. **Chạy lại để cập nhật**; cài đặt của bạn được giữ (mục mới chỉ thêm sau khi hỏi). Nó cũng cho biết chương trình tùy chọn nào còn thiếu và cách cài. Bạn cũng có thể cập nhật từ trình phát: **Alt+m, Cập nhật**. Thêm `--check` (Windows: `-Check`) để chỉ kiểm tra cập nhật. Xem thêm tại [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
 
 <details>
 <summary><b>Cài thủ công</b></summary>
@@ -90,7 +90,7 @@ ESH gọi `curl` để kết nối dịch vụ dịch (có sẵn trên Windows 1
 | Phông nhúng trong video, ghép câu bị tách, rãnh không phải Matroska trong trình duyệt phụ đề | `ffmpeg` và `ffprobe` |
 | Đọc to một từ | `mpv` hoặc `ffplay` trong `PATH` |
 
-Chi tiết cho từng hệ điều hành có tại [Installation](../Installation.md).
+Chi tiết cho từng hệ điều hành có tại [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
 
 </details>
 
@@ -121,11 +121,11 @@ Mọi phím đều có thể đổi hoặc tắt trong menu ở mục **Phím t�
 
 ## 🔒 Quyền riêng tư
 
-Văn bản phụ đề và các từ được trỏ sẽ gửi đến dịch vụ dịch bạn chọn (hoặc ở lại trên máy nếu dùng mô hình cục bộ). Khóa API lưu dạng văn bản thường trong `esh.conf`, đừng chia sẻ tệp đó. Chi tiết: [Privacy and security](../Privacy-and-security.md).
+Văn bản phụ đề và các từ được trỏ sẽ gửi đến dịch vụ dịch bạn chọn (hoặc ở lại trên máy nếu dùng mô hình cục bộ). Khóa API lưu dạng văn bản thường trong `esh.conf`, đừng chia sẻ tệp đó. Chi tiết: [Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security).
 
 ## 📚 Tài liệu
 
-Mọi thứ còn lại (toàn bộ cài đặt, dịch vụ dịch, thiết lập AI, khắc phục sự cố) có trong [tài liệu](../Home.md).
+Mọi thứ còn lại (toàn bộ cài đặt, dịch vụ dịch, thiết lập AI, khắc phục sự cố) có trong [tài liệu](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki).
 
 ## 🤖 Công bố về AI
 

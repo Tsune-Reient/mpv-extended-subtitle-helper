@@ -59,7 +59,7 @@ Asenna **mpv 0.41 tai uudempi** ja käytä sitten asennusohjelmaa sivulta [Relea
 | Windows | `install-windows.zip` | kaksoisnapsauta `.bat`-tiedostoa |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-Asennusohjelma löytää mpv:n asetuskansion (Windowsissa myös siirrettävän mpv:n; jos niitä on useita, se kysyy), lataa uusimman ESH:n ja asentaa sen. **Päivitä suorittamalla se uudelleen**; asetuksesi säilyvät (uudet lisätään vasta kysymisen jälkeen). Se myös kertoo puuttuvat valinnaiset ohjelmat ja niiden asennuksen. Päivittää voi myös soittimesta: **Alt+m, Päivitys**. Valitsimella `--check` (Windows: `-Check`) vain tarkistetaan päivitykset. Lisää: [Installation](../Installation.md).
+Asennusohjelma löytää mpv:n asetuskansion (Windowsissa myös siirrettävän mpv:n; jos niitä on useita, se kysyy), lataa uusimman ESH:n ja asentaa sen. **Päivitä suorittamalla se uudelleen**; asetuksesi säilyvät (uudet lisätään vasta kysymisen jälkeen). Se myös kertoo puuttuvat valinnaiset ohjelmat ja niiden asennuksen. Päivittää voi myös soittimesta: **Alt+m, Päivitys**. Valitsimella `--check` (Windows: `-Check`) vain tarkistetaan päivitykset. Lisää: [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
 
 <details>
 <summary><b>Asennus käsin</b></summary>
@@ -90,7 +90,7 @@ ESH tavoittaa käännöspalvelut `curl`-ohjelmalla (mukana Windows 10/11:ssä ja
 | Videoon upotetut fontit, katkenneiden lauseiden yhdistäminen, muut kuin Matroska-raidat tekstitysselaimessa | `ffmpeg` ja `ffprobe` |
 | Sanan ääneen lukeminen | `mpv` tai `ffplay` `PATH`-polussa |
 
-Kaikkien järjestelmien tiedot: [Installation](../Installation.md).
+Kaikkien järjestelmien tiedot: [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
 
 </details>
 
@@ -121,11 +121,11 @@ Jokaisen näppäimen voi vaihtaa tai poistaa valikon kohdassa **Pikanäppäimet*
 
 ## 🔒 Tietosuoja
 
-Tekstitysteksti ja osoitetut sanat lähetetään valitsemaasi käännöspalveluun (tai pysyvät koneellasi paikallisella mallilla). API-avaimet tallennetaan `esh.conf`-tiedostoon selkotekstinä, joten älä jaa sitä. Tarkemmin: [Privacy and security](../Privacy-and-security.md).
+Tekstitysteksti ja osoitetut sanat lähetetään valitsemaasi käännöspalveluun (tai pysyvät koneellasi paikallisella mallilla). API-avaimet tallennetaan `esh.conf`-tiedostoon selkotekstinä, joten älä jaa sitä. Tarkemmin: [Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security).
 
 ## 📚 Ohjeistus
 
-Kaikki muu (asetukset, käännöspalvelut, tekoälyn käyttöönotto, vianetsintä) on [ohjeissa](../Home.md).
+Kaikki muu (asetukset, käännöspalvelut, tekoälyn käyttöönotto, vianetsintä) on [ohjeissa](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki).
 
 ## 🤖 Tietoa tekoälyn käytöstä
 

@@ -59,7 +59,7 @@ Instalați **mpv 0.41 sau mai nou**, apoi folosiți programul de instalare de pe
 | Windows | `install-windows.zip` | dublu clic pe `.bat` |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-Programul de instalare găsește dosarul de configurare mpv (pe Windows și un mpv portabil; dacă sunt mai multe, întreabă), descarcă cel mai nou ESH și îl instalează. **Rulați-l din nou pentru actualizare**; setările se păstrează (cele noi se adaugă doar după întrebare). Spune și ce programe opționale lipsesc și cum se instalează. Puteți actualiza și din player: **Alt+m, Actualizare**. Cu `--check` (Windows: `-Check`) doar caută actualizări. Detalii în [Installation](../Installation.md).
+Programul de instalare găsește dosarul de configurare mpv (pe Windows și un mpv portabil; dacă sunt mai multe, întreabă), descarcă cel mai nou ESH și îl instalează. **Rulați-l din nou pentru actualizare**; setările se păstrează (cele noi se adaugă doar după întrebare). Spune și ce programe opționale lipsesc și cum se instalează. Puteți actualiza și din player: **Alt+m, Actualizare**. Cu `--check` (Windows: `-Check`) doar caută actualizări. Detalii în [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
 
 <details>
 <summary><b>Instalare manuală</b></summary>
@@ -90,7 +90,7 @@ ESH apelează `curl` pentru serviciile de traducere (inclus în Windows 10/11 ș
 | Fonturi incluse în video, unirea propozițiilor rupte, piste non-Matroska în browserul de subtitrări | `ffmpeg` și `ffprobe` |
 | Citirea unui cuvânt | `mpv` sau `ffplay` în `PATH` |
 
-Toate detaliile pentru fiecare sistem sunt în [Installation](../Installation.md).
+Toate detaliile pentru fiecare sistem sunt în [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
 
 </details>
 
@@ -121,11 +121,11 @@ Orice tastă poate fi schimbată sau dezactivată din meniu, la **Comenzi rapide
 
 ## 🔒 Confidențialitate
 
-Textul subtitrărilor și cuvintele indicate sunt trimise serviciului ales (sau rămân pe calculator cu un model local). Cheile API sunt păstrate ca text simplu în `esh.conf`, deci nu distribuiți acel fișier. Detalii: [Privacy and security](../Privacy-and-security.md).
+Textul subtitrărilor și cuvintele indicate sunt trimise serviciului ales (sau rămân pe calculator cu un model local). Cheile API sunt păstrate ca text simplu în `esh.conf`, deci nu distribuiți acel fișier. Detalii: [Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security).
 
 ## 📚 Documentație
 
-Restul (toate setările, serviciile de traducere, configurarea IA, depanarea) este în [documentație](../Home.md).
+Restul (toate setările, serviciile de traducere, configurarea IA, depanarea) este în [documentație](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki).
 
 ## 🤖 Declarație privind IA
 

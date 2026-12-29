@@ -59,7 +59,7 @@
 | Windows | `install-windows.zip` | `.bat` 두 번 클릭 |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-설치 프로그램은 mpv 설정 폴더를 찾고(Windows에서는 휴대용 mpv도. 여러 개면 물어봅니다) 최신 ESH를 받아 설치합니다. **업데이트하려면 다시 실행하세요**. 설정은 유지됩니다(새 설정은 물어본 뒤에만 추가). 없는 선택 프로그램과 설치 방법도 알려 줍니다. 플레이어에서도 업데이트할 수 있습니다: **Alt+m, 업데이트**. `--check`(Windows: `-Check`)를 붙이면 업데이트 확인만 합니다. 자세한 내용은 [Installation](../Installation.md).
+설치 프로그램은 mpv 설정 폴더를 찾고(Windows에서는 휴대용 mpv도. 여러 개면 물어봅니다) 최신 ESH를 받아 설치합니다. **업데이트하려면 다시 실행하세요**. 설정은 유지됩니다(새 설정은 물어본 뒤에만 추가). 없는 선택 프로그램과 설치 방법도 알려 줍니다. 플레이어에서도 업데이트할 수 있습니다: **Alt+m, 업데이트**. `--check`(Windows: `-Check`)를 붙이면 업데이트 확인만 합니다. 자세한 내용은 [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
 
 <details>
 <summary><b>직접 설치</b></summary>
@@ -90,7 +90,7 @@ ESH는 번역 서비스에 `curl`로 접속합니다(Windows 10/11과 macOS에 �
 | 영상에 포함된 글꼴, 나뉜 문장 잇기, 자막 브라우저의 비 Matroska 트랙 | `ffmpeg`와 `ffprobe` |
 | 단어 소리 내어 읽기 | `PATH`의 `mpv` 또는 `ffplay` |
 
-시스템별 자세한 내용은 [Installation](../Installation.md)에 있습니다.
+시스템별 자세한 내용은 [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation)에 있습니다.
 
 </details>
 
@@ -121,11 +121,11 @@ ESH는 번역 서비스에 `curl`로 접속합니다(Windows 10/11과 macOS에 �
 
 ## 🔒 개인정보
 
-자막 텍스트와 가리킨 단어는 선택한 번역 서비스로 전송됩니다(로컬 AI 모델이면 컴퓨터에 남습니다). API 키는 `esh.conf`에 평문으로 저장되므로 이 파일을 공유하지 마세요. 자세히: [Privacy and security](../Privacy-and-security.md).
+자막 텍스트와 가리킨 단어는 선택한 번역 서비스로 전송됩니다(로컬 AI 모델이면 컴퓨터에 남습니다). API 키는 `esh.conf`에 평문으로 저장되므로 이 파일을 공유하지 마세요. 자세히: [Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security).
 
 ## 📚 문서
 
-그 밖의 모든 내용(모든 설정, 번역 서비스, AI 설정, 문제 해결)은 [문서](../Home.md)에 있습니다.
+그 밖의 모든 내용(모든 설정, 번역 서비스, AI 설정, 문제 해결)은 [문서](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki)에 있습니다.
 
 ## 🤖 AI 사용 고지
 

@@ -59,7 +59,7 @@ Installera **mpv 0.41 eller senare** och använd sedan installationsprogrammet f
 | Windows | `install-windows.zip` | dubbelklicka på `.bat` |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-Installationsprogrammet hittar din mpv-konfigurationsmapp (på Windows även en portabel mpv; finns flera frågar det), hämtar senaste ESH och installerar. **Kör det igen för att uppdatera**; dina inställningar behålls (nya läggs till först efter en fråga). Det talar också om vilka valfria program som saknas och hur de installeras. Du kan även uppdatera från spelaren: **Alt+m, Uppdatering**. Med `--check` (Windows: `-Check`) söker det bara efter uppdateringar. Mer i [Installation](../Installation.md).
+Installationsprogrammet hittar din mpv-konfigurationsmapp (på Windows även en portabel mpv; finns flera frågar det), hämtar senaste ESH och installerar. **Kör det igen för att uppdatera**; dina inställningar behålls (nya läggs till först efter en fråga). Det talar också om vilka valfria program som saknas och hur de installeras. Du kan även uppdatera från spelaren: **Alt+m, Uppdatering**. Med `--check` (Windows: `-Check`) söker det bara efter uppdateringar. Mer i [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
 
 <details>
 <summary><b>Installera för hand</b></summary>
@@ -90,7 +90,7 @@ ESH anropar `curl` för att nå översättningstjänster (ingår i Windows 10/11
 | Typsnitt inbäddade i videon, sammanfogning av delade meningar, spår utanför Matroska i undertextbläddraren | `ffmpeg` och `ffprobe` |
 | Uppläsning av ett ord | `mpv` eller `ffplay` i `PATH` |
 
-Alla detaljer för varje system finns i [Installation](../Installation.md).
+Alla detaljer för varje system finns i [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
 
 </details>
 
@@ -121,11 +121,11 @@ Alla tangenter kan ändras eller stängas av i menyn under **Kortkommandon**.
 
 ## 🔒 Integritet
 
-Undertexttext och utpekade ord skickas till den valda översättningstjänsten (eller stannar på datorn med en lokal modell). API-nycklar sparas som klartext i `esh.conf`, så dela inte den filen. Detaljer: [Privacy and security](../Privacy-and-security.md).
+Undertexttext och utpekade ord skickas till den valda översättningstjänsten (eller stannar på datorn med en lokal modell). API-nycklar sparas som klartext i `esh.conf`, så dela inte den filen. Detaljer: [Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security).
 
 ## 📚 Dokumentation
 
-Allt övrigt (alla inställningar, översättningstjänster, AI-konfiguration, felsökning) finns i [dokumentationen](../Home.md).
+Allt övrigt (alla inställningar, översättningstjänster, AI-konfiguration, felsökning) finns i [dokumentationen](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki).
 
 ## 🤖 Om AI
 

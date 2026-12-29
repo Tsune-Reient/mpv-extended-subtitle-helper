@@ -59,7 +59,7 @@ Vertimas užvedus ir automatinis vertimas veikia be paskyros: numatytoji paslaug
 | Windows | `install-windows.zip` | dukart spustelėkite `.bat` |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-Diegimo programa randa mpv nustatymų aplanką (Windows sistemoje ir nešiojamąjį mpv; jei jų keli, paklausia), atsisiunčia naujausią ESH ir įdiegia. **Norėdami atnaujinti, paleiskite ją dar kartą**; nustatymai išlieka (nauji pridedami tik paklausus). Ji taip pat praneša, kurių pasirenkamų programų trūksta ir kaip jas įdiegti. Atnaujinti galima ir iš grotuvo: **Alt+m, Atnaujinimas**. Su `--check` (Windows: `-Check`) tik tikrinami atnaujinimai. Daugiau: [Installation](../Installation.md).
+Diegimo programa randa mpv nustatymų aplanką (Windows sistemoje ir nešiojamąjį mpv; jei jų keli, paklausia), atsisiunčia naujausią ESH ir įdiegia. **Norėdami atnaujinti, paleiskite ją dar kartą**; nustatymai išlieka (nauji pridedami tik paklausus). Ji taip pat praneša, kurių pasirenkamų programų trūksta ir kaip jas įdiegti. Atnaujinti galima ir iš grotuvo: **Alt+m, Atnaujinimas**. Su `--check` (Windows: `-Check`) tik tikrinami atnaujinimai. Daugiau: [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
 
 <details>
 <summary><b>Diegimas rankiniu būdu</b></summary>
@@ -90,7 +90,7 @@ ESH vertimo paslaugas pasiekia per `curl` (yra Windows 10/11 ir macOS; Linux sis
 | Vaizdo įraše įterpti šriftai, perskeltų sakinių sujungimas, ne Matroska takeliai subtitrų naršyklėje | `ffmpeg` ir `ffprobe` |
 | Žodžio skaitymas balsu | `mpv` arba `ffplay` kelyje `PATH` |
 
-Išsami informacija apie kiekvieną sistemą: [Installation](../Installation.md).
+Išsami informacija apie kiekvieną sistemą: [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
 
 </details>
 
@@ -121,11 +121,11 @@ Kiekvieną klavišą galima pakeisti ar išjungti meniu skiltyje **Klavišų pri
 
 ## 🔒 Privatumas
 
-Subtitrų tekstas ir pažymėti žodžiai siunčiami pasirinktai vertimo paslaugai (arba lieka kompiuteryje naudojant vietinį modelį). API raktai faile `esh.conf` saugomi atviru tekstu, todėl šio failo neplatinkite. Išsamiau: [Privacy and security](../Privacy-and-security.md).
+Subtitrų tekstas ir pažymėti žodžiai siunčiami pasirinktai vertimo paslaugai (arba lieka kompiuteryje naudojant vietinį modelį). API raktai faile `esh.conf` saugomi atviru tekstu, todėl šio failo neplatinkite. Išsamiau: [Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security).
 
 ## 📚 Dokumentacija
 
-Visa kita (visi nustatymai, vertimo paslaugos, DI parengimas, trikčių šalinimas) – [dokumentacijoje](../Home.md).
+Visa kita (visi nustatymai, vertimo paslaugos, DI parengimas, trikčių šalinimas) – [dokumentacijoje](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki).
 
 ## 🤖 Apie DI naudojimą
 

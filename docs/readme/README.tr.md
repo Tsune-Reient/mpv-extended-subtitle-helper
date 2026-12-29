@@ -59,7 +59,7 @@
 | Windows | `install-windows.zip` | `.bat` dosyasına çift tıklayın |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-Yükleyici mpv yapılandırma klasörünüzü bulur (Windows’ta taşınabilir mpv’yi de; birden fazlaysa sorar), en yeni ESH’yi indirip kurar. **Güncellemek için yeniden çalıştırın**; ayarlarınız korunur (yenileri yalnızca sorduktan sonra eklenir). Eksik isteğe bağlı programları ve nasıl kurulacaklarını da söyler. Oynatıcıdan da güncelleyebilirsiniz: **Alt+m, Güncelleme**. `--check` (Windows: `-Check`) yalnızca güncelleme arar. Ayrıntılar: [Installation](../Installation.md).
+Yükleyici mpv yapılandırma klasörünüzü bulur (Windows’ta taşınabilir mpv’yi de; birden fazlaysa sorar), en yeni ESH’yi indirip kurar. **Güncellemek için yeniden çalıştırın**; ayarlarınız korunur (yenileri yalnızca sorduktan sonra eklenir). Eksik isteğe bağlı programları ve nasıl kurulacaklarını da söyler. Oynatıcıdan da güncelleyebilirsiniz: **Alt+m, Güncelleme**. `--check` (Windows: `-Check`) yalnızca güncelleme arar. Ayrıntılar: [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
 
 <details>
 <summary><b>Elle kurulum</b></summary>
@@ -90,7 +90,7 @@ ESH çeviri hizmetlerine `curl` ile ulaşır (Windows 10/11 ve macOS’ta yerle�
 | Videoya gömülü yazı tipleri, bölünmüş cümleleri birleştirme, altyazı tarayıcısında Matroska dışı parçalar | `ffmpeg` ve `ffprobe` |
 | Sözcüğü sesli okuma | `PATH` üzerinde `mpv` veya `ffplay` |
 
-Her sistemin ayrıntıları [Installation](../Installation.md) sayfasındadır.
+Her sistemin ayrıntıları [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation) sayfasındadır.
 
 </details>
 
@@ -121,11 +121,11 @@ Her tuş menüde **Tuş atamaları** altından değiştirilebilir veya kapatıla
 
 ## 🔒 Gizlilik
 
-Altyazı metni ve gösterilen sözcükler seçtiğiniz çeviri hizmetine gönderilir (yerel modelle bilgisayarınızda kalır). API anahtarları `esh.conf` içinde düz metin olarak saklanır, bu dosyayı paylaşmayın. Ayrıntılar: [Privacy and security](../Privacy-and-security.md).
+Altyazı metni ve gösterilen sözcükler seçtiğiniz çeviri hizmetine gönderilir (yerel modelle bilgisayarınızda kalır). API anahtarları `esh.conf` içinde düz metin olarak saklanır, bu dosyayı paylaşmayın. Ayrıntılar: [Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security).
 
 ## 📚 Belgeler
 
-Geri kalan her şey (tüm ayarlar, çeviri hizmetleri, yapay zekâ kurulumu, sorun giderme) [belgelerde](../Home.md).
+Geri kalan her şey (tüm ayarlar, çeviri hizmetleri, yapay zekâ kurulumu, sorun giderme) [belgelerde](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki).
 
 ## 🤖 Yapay zekâ bildirimi
 

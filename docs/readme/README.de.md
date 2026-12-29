@@ -59,7 +59,7 @@ Installiere **mpv 0.41 oder neuer** und nutze dann das Installationsprogramm von
 | Windows | `install-windows.zip` | Doppelklick auf die `.bat` |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-Das Installationsprogramm findet deinen mpv-Konfigurationsordner (unter Windows auch ein portables mpv; bei mehreren fragt es nach), lädt das neueste ESH und installiert es. **Zum Aktualisieren einfach erneut ausführen**; deine Einstellungen bleiben (neue werden erst nach Rückfrage ergänzt). Es nennt auch fehlende optionale Programme und wie man sie installiert. Aktualisieren geht auch aus dem Player: **Alt+m, Aktualisierung**. Mit `--check` (Windows: `-Check`) wird nur nach Updates gesucht. Mehr unter [Installation](../Installation.md).
+Das Installationsprogramm findet deinen mpv-Konfigurationsordner (unter Windows auch ein portables mpv; bei mehreren fragt es nach), lädt das neueste ESH und installiert es. **Zum Aktualisieren einfach erneut ausführen**; deine Einstellungen bleiben (neue werden erst nach Rückfrage ergänzt). Es nennt auch fehlende optionale Programme und wie man sie installiert. Aktualisieren geht auch aus dem Player: **Alt+m, Aktualisierung**. Mit `--check` (Windows: `-Check`) wird nur nach Updates gesucht. Mehr unter [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
 
 <details>
 <summary><b>Von Hand installieren</b></summary>
@@ -90,7 +90,7 @@ ESH erreicht Übersetzungsdienste über `curl` (in Windows 10/11 und macOS entha
 | Im Video eingebettete Schriften, Zusammenfügen geteilter Sätze, Nicht-Matroska-Spuren im Untertitel-Browser | `ffmpeg` und `ffprobe` |
 | Ein Wort vorlesen | `mpv` oder `ffplay` im `PATH` |
 
-Alle Details für jedes System stehen unter [Installation](../Installation.md).
+Alle Details für jedes System stehen unter [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
 
 </details>
 
@@ -121,11 +121,11 @@ Jede Taste lässt sich im Menü unter **Tastenbelegung** ändern oder abschalten
 
 ## 🔒 Datenschutz
 
-Untertiteltext und angezeigte Wörter werden an den gewählten Übersetzungsdienst gesendet (oder bleiben mit einem lokalen KI-Modell auf deinem Rechner). API-Schlüssel stehen als Klartext in `esh.conf`, gib diese Datei also nicht weiter. Details: [Privacy and security](../Privacy-and-security.md).
+Untertiteltext und angezeigte Wörter werden an den gewählten Übersetzungsdienst gesendet (oder bleiben mit einem lokalen KI-Modell auf deinem Rechner). API-Schlüssel stehen als Klartext in `esh.conf`, gib diese Datei also nicht weiter. Details: [Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security).
 
 ## 📚 Dokumentation
 
-Alles Weitere (jede Einstellung, Übersetzungsdienste, KI-Einrichtung, Fehlerbehebung) steht in der [Dokumentation](../Home.md).
+Alles Weitere (jede Einstellung, Übersetzungsdienste, KI-Einrichtung, Fehlerbehebung) steht in der [Dokumentation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki).
 
 ## 🤖 Hinweis zur KI
 

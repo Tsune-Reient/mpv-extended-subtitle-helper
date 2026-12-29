@@ -57,7 +57,7 @@ Install **mpv 0.41 or newer**, then use the installer from the [Releases](../../
 | Windows | `install-windows.zip` | double-click the `.bat` |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-The installer finds your mpv config folder (on Windows also a portable mpv, and it asks when there are several), downloads the newest ESH and installs it. **Run it again any time to update**; your settings are kept (new settings are added only after asking). It speaks your system's language (all the languages of the menu), and tells you which optional programs are missing and how to install them. You can also update from the player: **Alt+m, Update**. Add `--check` (Windows: `-Check`) to the installer to only look for updates. More in [Installation](docs/Installation.md).
+The installer finds your mpv config folder (on Windows also a portable mpv, and it asks when there are several), downloads the newest ESH and installs it. **Run it again any time to update**; your settings are kept (new settings are added only after asking). It speaks your system's language (all the languages of the menu), and tells you which optional programs are missing and how to install them. You can also update from the player: **Alt+m, Update**. Add `--check` (Windows: `-Check`) to the installer to only look for updates. More in [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
 
 <details>
 <summary><b>Install by hand</b></summary>
@@ -88,7 +88,7 @@ ESH calls `curl` to reach translation services (built into Windows 10/11 and mac
 | Fonts embedded in the video, joining split sentences, non-Matroska tracks in the Subtitle browser | `ffmpeg` and `ffprobe` |
 | Reading a word aloud | `mpv` or `ffplay` on your `PATH` |
 
-Full details for every system are in [Installation](docs/Installation.md).
+Full details for every system are in [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
 
 </details>
 
@@ -119,11 +119,11 @@ Every key can be changed or turned off in the menu under **Keybindings**.
 
 ## 🔒 Privacy
 
-Subtitle text and hovered words are sent to the translation service you choose (or stay on your computer with a local AI model). API keys are stored in `esh.conf` as plain text, so do not share that file. Details: [Privacy and security](docs/Privacy-and-security.md).
+Subtitle text and hovered words are sent to the translation service you choose (or stay on your computer with a local AI model). API keys are stored in `esh.conf` as plain text, so do not share that file. Details: [Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security).
 
 ## 📚 Documentation
 
-Everything else (every setting, translation services, AI setup, troubleshooting) is in the [documentation](docs/Home.md).
+Visit the [ESH Wiki](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki) for the [settings reference](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Settings-reference), [translation services and AI setup](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Translation-services), and [troubleshooting](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Troubleshooting). You can also [browse the Markdown guides](docs/Home.md) in this repository.
 
 ## 🤖 AI disclosure
 

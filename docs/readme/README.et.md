@@ -59,7 +59,7 @@ Paigalda **mpv 0.41 või uuem** ja kasuta siis paigaldajat lehelt [Releases](../
 | Windows | `install-windows.zip` | topeltklõps failil `.bat` |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-Paigaldaja leiab mpv seadete kausta (Windowsis ka kaasaskantava mpv; mitme korral küsib), laadib alla uusima ESH ja paigaldab selle. **Uuendamiseks käivita see uuesti**; seaded jäävad alles (uued lisatakse alles pärast küsimist). Samuti ütleb see, millised valikulised programmid puuduvad ja kuidas neid paigaldada. Uuendada saab ka pleierist: **Alt+m, Uuendamine**. Võtmega `--check` (Windows: `-Check`) otsitakse ainult uuendusi. Lähemalt: [Installation](../Installation.md).
+Paigaldaja leiab mpv seadete kausta (Windowsis ka kaasaskantava mpv; mitme korral küsib), laadib alla uusima ESH ja paigaldab selle. **Uuendamiseks käivita see uuesti**; seaded jäävad alles (uued lisatakse alles pärast küsimist). Samuti ütleb see, millised valikulised programmid puuduvad ja kuidas neid paigaldada. Uuendada saab ka pleierist: **Alt+m, Uuendamine**. Võtmega `--check` (Windows: `-Check`) otsitakse ainult uuendusi. Lähemalt: [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
 
 <details>
 <summary><b>Käsitsi paigaldamine</b></summary>
@@ -90,7 +90,7 @@ ESH kasutab tõlketeenusteni jõudmiseks `curl`-i (olemas Windows 10/11-s ja mac
 | Videosse põimitud fondid, poolitatud lausete liitmine, mitte-Matroska rajad subtiitribrauseris | `ffmpeg` ja `ffprobe` |
 | Sõna ettelugemine | `mpv` või `ffplay` `PATH`-is |
 
-Üksikasjad iga süsteemi kohta on lehel [Installation](../Installation.md).
+Üksikasjad iga süsteemi kohta on lehel [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
 
 </details>
 
@@ -121,11 +121,11 @@ Iga klahvi saab menüüs jaotises **Klahvisidumised** muuta või välja lülitad
 
 ## 🔒 Privaatsus
 
-Subtiitritekst ja näidatud sõnad saadetakse valitud tõlketeenusele (või jäävad kohaliku mudeliga sinu arvutisse). API-võtmed on failis `esh.conf` lihttekstina, ära seda faili jaga. Lähemalt: [Privacy and security](../Privacy-and-security.md).
+Subtiitritekst ja näidatud sõnad saadetakse valitud tõlketeenusele (või jäävad kohaliku mudeliga sinu arvutisse). API-võtmed on failis `esh.conf` lihttekstina, ära seda faili jaga. Lähemalt: [Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security).
 
 ## 📚 Dokumentatsioon
 
-Kõik muu (seaded, tõlketeenused, tehisaru seadistamine, tõrkeotsing) on [dokumentatsioonis](../Home.md).
+Kõik muu (seaded, tõlketeenused, tehisaru seadistamine, tõrkeotsing) on [dokumentatsioonis](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki).
 
 ## 🤖 Tehisaru kasutamisest
 

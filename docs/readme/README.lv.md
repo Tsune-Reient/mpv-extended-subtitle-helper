@@ -59,7 +59,7 @@ Instalējiet **mpv 0.41 vai jaunāku** un izmantojiet instalētāju no lapas [Re
 | Windows | `install-windows.zip` | veiciet dubultklikšķi uz `.bat` |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-Instalētājs atrod mpv konfigurācijas mapi (Windows arī pārnēsājamo mpv; ja to ir vairāki, pajautā), lejupielādē jaunāko ESH un instalē to. **Lai atjauninātu, palaidiet to vēlreiz**; iestatījumi saglabājas (jaunus pievieno tikai pēc jautājuma). Tas arī pasaka, kuru izvēles programmu trūkst un kā tās instalēt. Atjaunināt var arī no atskaņotāja: **Alt+m, Atjaunināšana**. Ar `--check` (Windows: `-Check`) tikai meklē atjauninājumus. Vairāk: [Installation](../Installation.md).
+Instalētājs atrod mpv konfigurācijas mapi (Windows arī pārnēsājamo mpv; ja to ir vairāki, pajautā), lejupielādē jaunāko ESH un instalē to. **Lai atjauninātu, palaidiet to vēlreiz**; iestatījumi saglabājas (jaunus pievieno tikai pēc jautājuma). Tas arī pasaka, kuru izvēles programmu trūkst un kā tās instalēt. Atjaunināt var arī no atskaņotāja: **Alt+m, Atjaunināšana**. Ar `--check` (Windows: `-Check`) tikai meklē atjauninājumus. Vairāk: [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
 
 <details>
 <summary><b>Manuāla instalēšana</b></summary>
@@ -90,7 +90,7 @@ ESH tulkošanas pakalpojumus sasniedz ar `curl` (iekļauts Windows 10/11 un macO
 | Video iegultie fonti, pārrautu teikumu savienošana, celiņi ārpus Matroska subtitru pārlūkā | `ffmpeg` un `ffprobe` |
 | Vārda nolasīšana | `mpv` vai `ffplay` ceļā `PATH` |
 
-Sīkāk par katru sistēmu: [Installation](../Installation.md).
+Sīkāk par katru sistēmu: [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
 
 </details>
 
@@ -121,11 +121,11 @@ Katru taustiņu var mainīt vai izslēgt izvēlnes sadaļā **Taustiņu saistīj
 
 ## 🔒 Privātums
 
-Subtitru teksts un norādītie vārdi tiek sūtīti izvēlētajam tulkošanas pakalpojumam (vai ar vietēju modeli paliek datorā). API atslēgas failā `esh.conf` glabājas atklātā tekstā, tāpēc nedalieties ar šo failu. Sīkāk: [Privacy and security](../Privacy-and-security.md).
+Subtitru teksts un norādītie vārdi tiek sūtīti izvēlētajam tulkošanas pakalpojumam (vai ar vietēju modeli paliek datorā). API atslēgas failā `esh.conf` glabājas atklātā tekstā, tāpēc nedalieties ar šo failu. Sīkāk: [Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security).
 
 ## 📚 Dokumentācija
 
-Viss pārējais (visi iestatījumi, tulkošanas pakalpojumi, MI iestatīšana, problēmu novēršana) ir [dokumentācijā](../Home.md).
+Viss pārējais (visi iestatījumi, tulkošanas pakalpojumi, MI iestatīšana, problēmu novēršana) ir [dokumentācijā](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki).
 
 ## 🤖 Par MI izmantošanu
 

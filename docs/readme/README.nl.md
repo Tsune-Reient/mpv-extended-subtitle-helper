@@ -59,7 +59,7 @@ Installeer **mpv 0.41 of nieuwer** en gebruik dan het installatieprogramma van d
 | Windows | `install-windows.zip` | dubbelklik op de `.bat` |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-Het installatieprogramma vindt je mpv-configuratiemap (op Windows ook een draagbare mpv; bij meerdere vraagt het), downloadt de nieuwste ESH en installeert die. **Voer het opnieuw uit om bij te werken**; je instellingen blijven behouden (nieuwe worden pas na een vraag toegevoegd). Het meldt ook welke optionele programma’s ontbreken en hoe je ze installeert. Bijwerken kan ook vanuit de speler: **Alt+m, Bijwerken**. Met `--check` (Windows: `-Check`) wordt alleen op updates gecontroleerd. Meer in [Installation](../Installation.md).
+Het installatieprogramma vindt je mpv-configuratiemap (op Windows ook een draagbare mpv; bij meerdere vraagt het), downloadt de nieuwste ESH en installeert die. **Voer het opnieuw uit om bij te werken**; je instellingen blijven behouden (nieuwe worden pas na een vraag toegevoegd). Het meldt ook welke optionele programma’s ontbreken en hoe je ze installeert. Bijwerken kan ook vanuit de speler: **Alt+m, Bijwerken**. Met `--check` (Windows: `-Check`) wordt alleen op updates gecontroleerd. Meer in [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
 
 <details>
 <summary><b>Handmatig installeren</b></summary>
@@ -90,7 +90,7 @@ ESH bereikt vertaaldiensten via `curl` (ingebouwd in Windows 10/11 en macOS; ins
 | Lettertypen in de video, gesplitste zinnen samenvoegen, niet-Matroska-sporen in de ondertitelbrowser | `ffmpeg` en `ffprobe` |
 | Een woord voorlezen | `mpv` of `ffplay` in je `PATH` |
 
-Alle details per systeem staan in [Installation](../Installation.md).
+Alle details per systeem staan in [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
 
 </details>
 
@@ -121,11 +121,11 @@ Elke toets kun je wijzigen of uitzetten in het menu onder **Sneltoetsen**.
 
 ## 🔒 Privacy
 
-Ondertiteltekst en aangewezen woorden gaan naar de gekozen vertaaldienst (of blijven met een lokaal model op je computer). API-sleutels staan als leesbare tekst in `esh.conf`, deel dat bestand dus niet. Details: [Privacy and security](../Privacy-and-security.md).
+Ondertiteltekst en aangewezen woorden gaan naar de gekozen vertaaldienst (of blijven met een lokaal model op je computer). API-sleutels staan als leesbare tekst in `esh.conf`, deel dat bestand dus niet. Details: [Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security).
 
 ## 📚 Documentatie
 
-Al het overige (alle instellingen, vertaaldiensten, AI instellen, problemen oplossen) staat in de [documentatie](../Home.md).
+Al het overige (alle instellingen, vertaaldiensten, AI instellen, problemen oplossen) staat in de [documentatie](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki).
 
 ## 🤖 Over AI
 

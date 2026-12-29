@@ -59,7 +59,7 @@ Instale o **mpv 0.41 ou mais novo** e use o instalador da página [Releases](../
 | Windows | `install-windows.zip` | clique duas vezes no `.bat` |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-O instalador encontra a pasta de configuração do mpv (no Windows também um mpv portátil; se houver vários, ele pergunta), baixa o ESH mais recente e instala. **Execute-o de novo para atualizar**; suas configurações são mantidas (as novas só entram depois de perguntar). Ele também avisa quais programas opcionais faltam e como instalá-los. Dá para atualizar pelo player: **Alt+m, Atualização**. Com `--check` (Windows: `-Check`) ele só procura atualizações. Mais em [Installation](../Installation.md).
+O instalador encontra a pasta de configuração do mpv (no Windows também um mpv portátil; se houver vários, ele pergunta), baixa o ESH mais recente e instala. **Execute-o de novo para atualizar**; suas configurações são mantidas (as novas só entram depois de perguntar). Ele também avisa quais programas opcionais faltam e como instalá-los. Dá para atualizar pelo player: **Alt+m, Atualização**. Com `--check` (Windows: `-Check`) ele só procura atualizações. Mais em [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
 
 <details>
 <summary><b>Instalar manualmente</b></summary>
@@ -90,7 +90,7 @@ O ESH usa o `curl` para acessar os serviços de tradução (já vem no Windows 1
 | Fontes embutidas no vídeo, junção de frases quebradas, faixas não Matroska no navegador de legendas | `ffmpeg` e `ffprobe` |
 | Ler uma palavra em voz alta | `mpv` ou `ffplay` no `PATH` |
 
-Todos os detalhes por sistema estão em [Installation](../Installation.md).
+Todos os detalhes por sistema estão em [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
 
 </details>
 
@@ -121,11 +121,11 @@ Todas as teclas podem ser alteradas ou desativadas no menu, em **Atalhos**.
 
 ## 🔒 Privacidade
 
-O texto das legendas e as palavras apontadas são enviados ao serviço escolhido (ou ficam no computador com um modelo local). As chaves de API ficam em texto puro no `esh.conf`; não compartilhe esse arquivo. Detalhes: [Privacy and security](../Privacy-and-security.md).
+O texto das legendas e as palavras apontadas são enviados ao serviço escolhido (ou ficam no computador com um modelo local). As chaves de API ficam em texto puro no `esh.conf`; não compartilhe esse arquivo. Detalhes: [Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security).
 
 ## 📚 Documentação
 
-Todo o resto (configurações, serviços de tradução, configuração de IA, solução de problemas) está na [documentação](../Home.md).
+Todo o resto (configurações, serviços de tradução, configuração de IA, solução de problemas) está na [documentação](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki).
 
 ## 🤖 Aviso sobre IA
 

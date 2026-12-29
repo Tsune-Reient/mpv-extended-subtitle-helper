@@ -59,7 +59,7 @@ Pasang **mpv 0.41 atau lebih baru**, lalu gunakan pemasang dari halaman [Release
 | Windows | `install-windows.zip` | klik ganda `.bat` |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-Pemasang mencari folder konfigurasi mpv (di Windows juga mpv portabel; bertanya bila ada beberapa), mengunduh ESH terbaru, dan memasangnya. **Jalankan lagi untuk memperbarui**; pengaturan Anda dipertahankan (yang baru ditambahkan hanya setelah bertanya). Ia juga memberi tahu program opsional yang belum ada dan cara memasangnya. Bisa juga memperbarui dari pemutar: **Alt+m, Pembaruan**. Dengan `--check` (Windows: `-Check`) hanya memeriksa pembaruan. Selengkapnya di [Installation](../Installation.md).
+Pemasang mencari folder konfigurasi mpv (di Windows juga mpv portabel; bertanya bila ada beberapa), mengunduh ESH terbaru, dan memasangnya. **Jalankan lagi untuk memperbarui**; pengaturan Anda dipertahankan (yang baru ditambahkan hanya setelah bertanya). Ia juga memberi tahu program opsional yang belum ada dan cara memasangnya. Bisa juga memperbarui dari pemutar: **Alt+m, Pembaruan**. Dengan `--check` (Windows: `-Check`) hanya memeriksa pembaruan. Selengkapnya di [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
 
 <details>
 <summary><b>Pasang manual</b></summary>
@@ -90,7 +90,7 @@ ESH memanggil `curl` untuk menjangkau layanan terjemahan (sudah ada di Windows 1
 | Fon tertanam di video, menyambung kalimat terpotong, trek non-Matroska di penjelajah subtitle | `ffmpeg` dan `ffprobe` |
 | Membacakan kata | `mpv` atau `ffplay` di `PATH` |
 
-Rincian tiap sistem ada di [Installation](../Installation.md).
+Rincian tiap sistem ada di [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
 
 </details>
 
@@ -121,11 +121,11 @@ Setiap tombol bisa diubah atau dimatikan di menu pada **Pintasan keyboard**.
 
 ## 🔒 Privasi
 
-Teks subtitle dan kata yang ditunjuk dikirim ke layanan terjemahan pilihan Anda (atau tetap di komputer dengan model AI lokal). Kunci API disimpan di `esh.conf` sebagai teks biasa, jadi jangan bagikan berkas itu. Rincian: [Privacy and security](../Privacy-and-security.md).
+Teks subtitle dan kata yang ditunjuk dikirim ke layanan terjemahan pilihan Anda (atau tetap di komputer dengan model AI lokal). Kunci API disimpan di `esh.conf` sebagai teks biasa, jadi jangan bagikan berkas itu. Rincian: [Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security).
 
 ## 📚 Dokumentasi
 
-Selebihnya (semua pengaturan, layanan terjemahan, penyiapan AI, pemecahan masalah) ada di [dokumentasi](../Home.md).
+Selebihnya (semua pengaturan, layanan terjemahan, penyiapan AI, pemecahan masalah) ada di [dokumentasi](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki).
 
 ## 🤖 Pengungkapan AI
 

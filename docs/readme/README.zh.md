@@ -59,7 +59,7 @@
 | Windows | `install-windows.zip` | 双击 `.bat` |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-安装程序会找到 mpv 配置文件夹（Windows 上包括便携版 mpv；有多个时会询问），下载最新的 ESH 并安装。**再次运行即可更新**；你的设置会保留（新设置询问后才添加）。它还会指出缺少哪些可选程序及安装方法。也可在播放器中更新：**Alt+m，更新**。加上 `--check`（Windows：`-Check`）则只检查更新。详见 [Installation](../Installation.md)。
+安装程序会找到 mpv 配置文件夹（Windows 上包括便携版 mpv；有多个时会询问），下载最新的 ESH 并安装。**再次运行即可更新**；你的设置会保留（新设置询问后才添加）。它还会指出缺少哪些可选程序及安装方法。也可在播放器中更新：**Alt+m，更新**。加上 `--check`（Windows：`-Check`）则只检查更新。详见 [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation)。
 
 <details>
 <summary><b>手动安装</b></summary>
@@ -90,7 +90,7 @@ ESH 通过 `curl` 访问翻译服务（Windows 10/11 和 macOS 内置；Linux �
 | 视频内嵌字体、合并被拆开的句子、字幕浏览器中的非 Matroska 轨道 | `ffmpeg` 和 `ffprobe` |
 | 朗读单词 | `PATH` 中的 `mpv` 或 `ffplay` |
 
-各系统的详细说明见 [Installation](../Installation.md)。
+各系统的详细说明见 [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation)。
 
 </details>
 
@@ -121,11 +121,11 @@ ESH 通过 `curl` 访问翻译服务（Windows 10/11 和 macOS 内置；Linux �
 
 ## 🔒 隐私
 
-字幕文本和指向的单词会发送到你选择的翻译服务（使用本地模型则留在电脑上）。API 密钥以明文保存在 `esh.conf` 中，请勿分享该文件。详见：[Privacy and security](../Privacy-and-security.md)。
+字幕文本和指向的单词会发送到你选择的翻译服务（使用本地模型则留在电脑上）。API 密钥以明文保存在 `esh.conf` 中，请勿分享该文件。详见：[Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security)。
 
 ## 📚 文档
 
-其他内容（所有设置、翻译服务、AI 配置、故障排除）见[文档](../Home.md)。
+其他内容（所有设置、翻译服务、AI 配置、故障排除）见[文档](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki)。
 
 ## 🤖 AI 使用声明
 
