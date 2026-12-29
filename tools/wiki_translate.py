@@ -25,7 +25,7 @@ LINK = re.compile(r"\]\(([^)\n]+)\)")
 CODE = re.compile(r"(?<!`)`[^`\n]+`(?!`)")
 KEYS = re.compile(r"\b(?:(?:Alt|Ctrl|Shift|Meta)\+)+[\w-]+")
 CONFIG = re.compile(r"\b[a-z][a-z0-9]*(?:_[a-z0-9]+)+\b|\{[a-z_]+\}")
-URL = re.compile(r"https?://[^\s<>)\]]+")
+URL = re.compile(r'''https?://[^\s<>)\]"`]+''')
 TREE = re.compile(r"^([│ ├└─]*[├└]─\s+)(.*)$")
  
 def digest(text):
@@ -179,8 +179,15 @@ def validate(src, translated, lang):
                 raise ValueError(f"Menu tree label or branch changed: {old}")
     sp = "".join(x for t,x in sb if t == "prose")
     tp = "".join(x for t,x in tb if t == "prose")
+    # These are display descriptions, not actual keybindings. Keep the
+    # exception list narrow and explicit; unknown changes still fail closed.
+    display_examples = {
+        "ru": {"`c (Cyrillic)`": "`c (кириллица)`",
+               "Shift+letter": "Shift+буква", "Ctrl+wheel": "Ctrl+колёсико"}
+    }
+    reverse = {v:k for k,v in display_examples.get(lang, {}).items()}
     for pattern in [CODE, KEYS, CONFIG]:
-        if Counter(pattern.findall(sp)) != Counter(pattern.findall(tp)):
+        if Counter(pattern.findall(sp)) != Counter(reverse.get(x,x) for x in pattern.findall(tp)):
             raise ValueError("Protected literal changed: " + pattern.pattern)
     if Counter(rewrite(x,lang) for x in LINK.findall(sp)) != Counter(LINK.findall(tp)):
         raise ValueError("Link destination mismatch; use the localized Wiki links")
