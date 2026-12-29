@@ -30,7 +30,9 @@ Commands and configuration keys in backticks, links and images, heading
 levels, table shapes, and executable code fences must survive unchanged.
 The settings-menu diagram is special: translate the labels using the actual
 UI glossary without changing its tree branch structure, and translate
-the explanatory annotations. English heading anchors are generated on import.
+the explanatory annotations. English heading anchors are generated on import. The Russian display-only
+examples `c (Cyrillic)`, `Shift+letter` and `Ctrl+wheel` have narrowly
+allowlisted localized equivalents; executable syntax remains exact.
 
 Only after linguistic and functional review:
 
