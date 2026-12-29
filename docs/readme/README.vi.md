@@ -62,7 +62,7 @@ Cài **mpv 0.41 trở lên**, rồi dùng trình cài đặt từ trang [Release
 Trên Linux và macOS, bạn cũng có thể tải xuống và chạy trình cài đặt bằng một lệnh duy nhất trong terminal:
 
 ```bash
-curl -fsSL https://tsune-reient.github.io/mpv-extended-subtitle-helper/install.sh | bash
+curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 ```
 
 Trình cài đặt tìm thư mục cấu hình mpv (trên Windows cả mpv bản portable; nếu có nhiều sẽ hỏi), tải ESH mới nhất và cài đặt. **Chạy lại để cập nhật**; cài đặt của bạn được giữ (mục mới chỉ thêm sau khi hỏi). Nó cũng cho biết chương trình tùy chọn nào còn thiếu và cách cài. Bạn cũng có thể cập nhật từ trình phát: **Alt+m, Cập nhật**. Thêm `--check` (Windows: `-Check`) để chỉ kiểm tra cập nhật. Xem thêm tại [Cài đặt](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-vi).
