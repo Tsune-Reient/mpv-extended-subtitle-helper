@@ -16,6 +16,7 @@ local setting_labels = {
     -- general
     {"source_lang", "Source language"}, {"target_lang", "Target language"},
     {"browser", "Open in browser"}, {"ui_language", "Menu language"},
+    {"update_check_on_start", "Check for updates at start"},
     -- search in browser
     {"pause_on_search", "Pause on search"},
     -- (the websites of Search in browser and Click-a-Word are named by feature.setting_label)
@@ -233,7 +234,7 @@ local setting_tree = {
             "key_debug", "key_report", "debug_directory", "debug_custom_directory"}},
         -- (settings of one system are only listed on that system)
         "curl_ssl_no_revoke", "return_focus", "return_focus_other_monitor"}},
-    {title = "Update", hint = "check for a new version of ESH and install it", update = true, items = {}},
+    {title = "Update", hint = "check for a new version of ESH and install it", update = true, items = {"update_check_on_start"}},
 }
 
 -- Numbers are changed in a stepper in the menu: arrows, the mouse wheel and the ◀ ▶ buttons move by
@@ -1532,9 +1533,10 @@ runtime.show_settings = function(mode)
     end
     -- What "Reset to defaults" puts back in a category: everything but the options of the welcome window. The two
     -- languages default to "not chosen" (that would only bring the welcome window back).
-    -- The welcome window's options (the languages, Detailed mode, the menu theme and the menu language) are
+    -- The welcome window's options (the languages, Detailed mode, the menu theme and language, the update check) are
     -- the person's own choices, not a look to undo: no reset touches them.
-    local welcome_items = {"source_lang", "target_lang", "detail_mode", "menu_theme", "ui_language"}
+    local welcome_items = {"source_lang", "target_lang", "detail_mode", "menu_theme", "ui_language",
+        "update_check_on_start"}
     local keep_on_reset = {}
     for _, name in ipairs(welcome_items) do keep_on_reset[name] = true end
     keep_on_reset.favorite_languages = true
