@@ -8,7 +8,7 @@
 
 Перакладайце субцітры падчас прагляду: навядзіце на слова, перакладайце кожную рэпліку або адкрыйце яе на любімым сайце.
 
-<sub>Перакладзена ШІ; асноўнай лічыцца англійская версія README. Дакументацыя па спасылках — на англійскай.</sub>
+<sub>Перакладзена ШІ; асноўнай лічыцца англійская версія README.</sub>
 
 [![version](https://img.shields.io/github/v/release/Tsune-Reient/mpv-extended-subtitle-helper?label=version&color=blue)](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest)
 ![mpv](https://img.shields.io/badge/mpv-0.41%2B-8a2be2)
@@ -59,7 +59,7 @@
 | Windows | `install-windows.zip` | двойчы пстрыкніце `.bat` |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-Усталёўшчык знаходзіць папку налад mpv (у Windows таксама партатыўны mpv; калі іх некалькі, пытаецца), спампоўвае найноўшы ESH і ўсталёўвае яго. **Запусціце яго зноў, каб абнавіць**: налады захоўваюцца (новыя дадаюцца толькі пасля пытання). Ён таксама паведамляе, якіх неабавязковых праграм не хапае і як іх усталяваць. Абнавіцца можна і з плэера: **Alt+m, Абнаўленне**. З ключом `--check` (Windows: `-Check`) усталёўшчык толькі праверыць абнаўленні. Падрабязней у [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
+Усталёўшчык знаходзіць папку налад mpv (у Windows таксама партатыўны mpv; калі іх некалькі, пытаецца), спампоўвае найноўшы ESH і ўсталёўвае яго. **Запусціце яго зноў, каб абнавіць**: налады захоўваюцца (новыя дадаюцца толькі пасля пытання). Ён таксама паведамляе, якіх неабавязковых праграм не хапае і як іх усталяваць. Абнавіцца можна і з плэера: **Alt+m, Абнаўленне**. З ключом `--check` (Windows: `-Check`) усталёўшчык толькі праверыць абнаўленні. Падрабязней у [Усталяванне](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-be).
 
 <details>
 <summary><b>Усталяванне ўручную</b></summary>
@@ -90,7 +90,7 @@ ESH звяртаецца да служб перакладу праз `curl` (ё�
 | Убудаваныя ў відэа шрыфты, аб’яднанне разарваных сказаў, не-Matroska дарожкі ў браўзеры субцітраў | `ffmpeg` і `ffprobe` |
 | Чытанне слова ўголас | `mpv` або `ffplay` у `PATH` |
 
-Падрабязнасці для кожнай сістэмы — у [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
+Падрабязнасці для кожнай сістэмы — у [Усталяванне](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-be).
 
 </details>
 
@@ -121,11 +121,11 @@ ESH звяртаецца да служб перакладу праз `curl` (ё�
 
 ## 🔒 Прыватнасць
 
-Тэкст субцітраў і словы пад паказальнікам адпраўляюцца ў выбраную вамі службу перакладу (або застаюцца на камп’ютары з лакальнай мадэллю ШІ). Ключы API захоўваюцца ў `esh.conf` адкрытым тэкстам, таму не дзяліцеся гэтым файлам. Падрабязней: [Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security).
+Тэкст субцітраў і словы пад паказальнікам адпраўляюцца ў выбраную вамі службу перакладу (або застаюцца на камп’ютары з лакальнай мадэллю ШІ). Ключы API захоўваюцца ў `esh.conf` адкрытым тэкстам, таму не дзяліцеся гэтым файлам. Падрабязней: [Прыватнасць і бяспека](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-be).
 
 ## 📚 Дакументацыя
 
-Усё астатняе (усе параметры, службы перакладу, налада ШІ, вырашэнне праблем) — у [дакументацыі](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki).
+Усё астатняе (усе параметры, службы перакладу, налада ШІ, вырашэнне праблем) — у [дакументацыі](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-be).
 
 ## 🤖 Пра ўдзел ШІ
 

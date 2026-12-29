@@ -8,7 +8,7 @@
 
 Fordíts feliratot nézés közben: mutass egy szóra, fordíttass minden sort, vagy nyiss meg egyet a kedvenc oldaladon.
 
-<sub>MI fordította; az angol README az irányadó. A hivatkozott dokumentáció angol nyelvű.</sub>
+<sub>MI fordította; az angol README az irányadó.</sub>
 
 [![version](https://img.shields.io/github/v/release/Tsune-Reient/mpv-extended-subtitle-helper?label=version&color=blue)](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest)
 ![mpv](https://img.shields.io/badge/mpv-0.41%2B-8a2be2)
@@ -59,7 +59,7 @@ Telepítsd az **mpv 0.41 vagy újabb** változatát, majd használd a telepítő
 | Windows | `install-windows.zip` | dupla kattintás a `.bat` fájlra |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-A telepítő megkeresi az mpv beállítómappáját (Windowson a hordozható mpv-t is; ha több van, megkérdezi), letölti a legújabb ESH-t és telepíti. **Frissítéshez futtasd újra**; a beállításaid megmaradnak (az újak csak kérdés után kerülnek be). Azt is megmondja, mely választható programok hiányoznak és hogyan telepíthetők. A lejátszóból is frissíthetsz: **Alt+m, Frissítés**. A `--check` (Windows: `-Check`) kapcsolóval csak frissítést keres. Bővebben: [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
+A telepítő megkeresi az mpv beállítómappáját (Windowson a hordozható mpv-t is; ha több van, megkérdezi), letölti a legújabb ESH-t és telepíti. **Frissítéshez futtasd újra**; a beállításaid megmaradnak (az újak csak kérdés után kerülnek be). Azt is megmondja, mely választható programok hiányoznak és hogyan telepíthetők. A lejátszóból is frissíthetsz: **Alt+m, Frissítés**. A `--check` (Windows: `-Check`) kapcsolóval csak frissítést keres. Bővebben: [Telepítés](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-hu).
 
 <details>
 <summary><b>Kézi telepítés</b></summary>
@@ -90,7 +90,7 @@ Az ESH a `curl` programmal éri el a fordítószolgáltatásokat (Windows 10/11-
 | Videóba ágyazott betűtípusok, szétvágott mondatok összefűzése, nem Matroska sávok a feliratböngészőben | `ffmpeg` és `ffprobe` |
 | Szó felolvasása | `mpv` vagy `ffplay` a `PATH`-on |
 
-A rendszerenkénti részletek: [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
+A rendszerenkénti részletek: [Telepítés](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-hu).
 
 </details>
 
@@ -121,11 +121,11 @@ Minden billentyű módosítható vagy kikapcsolható a menü **Billentyűparancs
 
 ## 🔒 Adatvédelem
 
-A feliratszöveg és a kijelölt szavak a választott fordítószolgáltatáshoz kerülnek (helyi MI-modellel a gépeden maradnak). Az API-kulcsok sima szövegként vannak az `esh.conf` fájlban, ezért ne oszd meg. Részletek: [Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security).
+A feliratszöveg és a kijelölt szavak a választott fordítószolgáltatáshoz kerülnek (helyi MI-modellel a gépeden maradnak). Az API-kulcsok sima szövegként vannak az `esh.conf` fájlban, ezért ne oszd meg. Részletek: [Adatvédelem és biztonság](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-hu).
 
 ## 📚 Dokumentáció
 
-Minden más (beállítások, fordítószolgáltatások, MI beállítása, hibaelhárítás) a [dokumentációban](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki) van.
+Minden más (beállítások, fordítószolgáltatások, MI beállítása, hibaelhárítás) a [dokumentációban](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-hu) van.
 
 ## 🤖 MI-nyilatkozat
 

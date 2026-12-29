@@ -8,7 +8,7 @@
 
 Dịch phụ đề khi đang xem: trỏ vào một từ, dịch mọi dòng, hoặc mở một dòng trên trang web bạn thích.
 
-<sub>Do AI dịch; bản README tiếng Anh là chuẩn. Tài liệu được liên kết bằng tiếng Anh.</sub>
+<sub>Do AI dịch; bản README tiếng Anh là chuẩn.</sub>
 
 [![version](https://img.shields.io/github/v/release/Tsune-Reient/mpv-extended-subtitle-helper?label=version&color=blue)](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest)
 ![mpv](https://img.shields.io/badge/mpv-0.41%2B-8a2be2)
@@ -59,7 +59,7 @@ Cài **mpv 0.41 trở lên**, rồi dùng trình cài đặt từ trang [Release
 | Windows | `install-windows.zip` | nhấp đúp vào `.bat` |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-Trình cài đặt tìm thư mục cấu hình mpv (trên Windows cả mpv bản portable; nếu có nhiều sẽ hỏi), tải ESH mới nhất và cài đặt. **Chạy lại để cập nhật**; cài đặt của bạn được giữ (mục mới chỉ thêm sau khi hỏi). Nó cũng cho biết chương trình tùy chọn nào còn thiếu và cách cài. Bạn cũng có thể cập nhật từ trình phát: **Alt+m, Cập nhật**. Thêm `--check` (Windows: `-Check`) để chỉ kiểm tra cập nhật. Xem thêm tại [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
+Trình cài đặt tìm thư mục cấu hình mpv (trên Windows cả mpv bản portable; nếu có nhiều sẽ hỏi), tải ESH mới nhất và cài đặt. **Chạy lại để cập nhật**; cài đặt của bạn được giữ (mục mới chỉ thêm sau khi hỏi). Nó cũng cho biết chương trình tùy chọn nào còn thiếu và cách cài. Bạn cũng có thể cập nhật từ trình phát: **Alt+m, Cập nhật**. Thêm `--check` (Windows: `-Check`) để chỉ kiểm tra cập nhật. Xem thêm tại [Cài đặt](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-vi).
 
 <details>
 <summary><b>Cài thủ công</b></summary>
@@ -90,7 +90,7 @@ ESH gọi `curl` để kết nối dịch vụ dịch (có sẵn trên Windows 1
 | Phông nhúng trong video, ghép câu bị tách, rãnh không phải Matroska trong trình duyệt phụ đề | `ffmpeg` và `ffprobe` |
 | Đọc to một từ | `mpv` hoặc `ffplay` trong `PATH` |
 
-Chi tiết cho từng hệ điều hành có tại [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
+Chi tiết cho từng hệ điều hành có tại [Cài đặt](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-vi).
 
 </details>
 
@@ -121,11 +121,11 @@ Mọi phím đều có thể đổi hoặc tắt trong menu ở mục **Phím t�
 
 ## 🔒 Quyền riêng tư
 
-Văn bản phụ đề và các từ được trỏ sẽ gửi đến dịch vụ dịch bạn chọn (hoặc ở lại trên máy nếu dùng mô hình cục bộ). Khóa API lưu dạng văn bản thường trong `esh.conf`, đừng chia sẻ tệp đó. Chi tiết: [Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security).
+Văn bản phụ đề và các từ được trỏ sẽ gửi đến dịch vụ dịch bạn chọn (hoặc ở lại trên máy nếu dùng mô hình cục bộ). Khóa API lưu dạng văn bản thường trong `esh.conf`, đừng chia sẻ tệp đó. Chi tiết: [Quyền riêng tư và bảo mật](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-vi).
 
 ## 📚 Tài liệu
 
-Mọi thứ còn lại (toàn bộ cài đặt, dịch vụ dịch, thiết lập AI, khắc phục sự cố) có trong [tài liệu](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki).
+Mọi thứ còn lại (toàn bộ cài đặt, dịch vụ dịch, thiết lập AI, khắc phục sự cố) có trong [tài liệu](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-vi).
 
 ## 🤖 Công bố về AI
 

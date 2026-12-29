@@ -8,7 +8,7 @@
 
 देखते हुए सबटाइटल का अनुवाद करें: शब्द पर पॉइंटर ले जाएँ, हर पंक्ति का अनुवाद करें, या उसे अपनी पसंदीदा वेबसाइट पर खोलें।
 
-<sub>AI द्वारा अनूदित; अंग्रेज़ी README ही प्रामाणिक है। लिंक किए गए दस्तावेज़ अंग्रेज़ी में हैं।</sub>
+<sub>AI द्वारा अनूदित; अंग्रेज़ी README ही प्रामाणिक है।</sub>
 
 [![version](https://img.shields.io/github/v/release/Tsune-Reient/mpv-extended-subtitle-helper?label=version&color=blue)](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest)
 ![mpv](https://img.shields.io/badge/mpv-0.41%2B-8a2be2)
@@ -59,7 +59,7 @@
 | Windows | `install-windows.zip` | `.bat` पर डबल-क्लिक करें |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-इंस्टॉलर आपका mpv कॉन्फ़िग फ़ोल्डर ढूँढता है (Windows पर पोर्टेबल mpv भी; कई हों तो पूछता है), नवीनतम ESH डाउनलोड करके इंस्टॉल करता है। **अपडेट के लिए इसे फिर चलाएँ**; आपकी सेटिंग्स बनी रहती हैं (नई सेटिंग्स पूछकर ही जुड़ती हैं)। यह गायब वैकल्पिक प्रोग्राम और उन्हें इंस्टॉल करने का तरीका भी बताता है। प्लेयर से भी अपडेट कर सकते हैं: **Alt+m, अपडेट**। `--check` (Windows: `-Check`) से केवल अपडेट की जाँच होती है। अधिक जानकारी [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation) में।
+इंस्टॉलर आपका mpv कॉन्फ़िग फ़ोल्डर ढूँढता है (Windows पर पोर्टेबल mpv भी; कई हों तो पूछता है), नवीनतम ESH डाउनलोड करके इंस्टॉल करता है। **अपडेट के लिए इसे फिर चलाएँ**; आपकी सेटिंग्स बनी रहती हैं (नई सेटिंग्स पूछकर ही जुड़ती हैं)। यह गायब वैकल्पिक प्रोग्राम और उन्हें इंस्टॉल करने का तरीका भी बताता है। प्लेयर से भी अपडेट कर सकते हैं: **Alt+m, अपडेट**। `--check` (Windows: `-Check`) से केवल अपडेट की जाँच होती है। अधिक जानकारी [इंस्टॉलेशन](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-hi) में।
 
 <details>
 <summary><b>हाथ से इंस्टॉल करें</b></summary>
@@ -90,7 +90,7 @@ ESH अनुवाद सेवाओं तक पहुँचने के �
 | वीडियो में एम्बेड फ़ॉन्ट, टूटे वाक्य जोड़ना, सबटाइटल ब्राउज़र में गैर-Matroska ट्रैक | `ffmpeg` और `ffprobe` |
 | शब्द ज़ोर से पढ़ना | आपके `PATH` में `mpv` या `ffplay` |
 
-हर सिस्टम का पूरा विवरण [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation) में है।
+हर सिस्टम का पूरा विवरण [इंस्टॉलेशन](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-hi) में है।
 
 </details>
 
@@ -121,11 +121,11 @@ ESH अनुवाद सेवाओं तक पहुँचने के �
 
 ## 🔒 निजता
 
-सबटाइटल का पाठ और चुने गए शब्द आपकी चुनी अनुवाद सेवा को भेजे जाते हैं (स्थानीय AI मॉडल के साथ कंप्यूटर पर ही रहते हैं)। API कुंजियाँ `esh.conf` में सादे पाठ में रहती हैं, इसलिए वह फ़ाइल साझा न करें। विवरण: [Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security)।
+सबटाइटल का पाठ और चुने गए शब्द आपकी चुनी अनुवाद सेवा को भेजे जाते हैं (स्थानीय AI मॉडल के साथ कंप्यूटर पर ही रहते हैं)। API कुंजियाँ `esh.conf` में सादे पाठ में रहती हैं, इसलिए वह फ़ाइल साझा न करें। विवरण: [गोपनीयता और सुरक्षा](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-hi)।
 
 ## 📚 दस्तावेज़
 
-बाकी सब (हर सेटिंग, अनुवाद सेवाएँ, AI सेटअप, समस्या निवारण) [दस्तावेज़ों](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki) में है।
+बाकी सब (हर सेटिंग, अनुवाद सेवाएँ, AI सेटअप, समस्या निवारण) [दस्तावेज़ों](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-hi) में है।
 
 ## 🤖 AI प्रकटीकरण
 

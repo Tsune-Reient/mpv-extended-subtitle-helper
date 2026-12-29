@@ -8,7 +8,7 @@
 
 Översätt undertexter medan du tittar: peka på ett ord, översätt varje replik eller öppna en på din favoritsajt.
 
-<sub>Översatt av AI; den engelska README-filen gäller. Länkad dokumentation är på engelska.</sub>
+<sub>Översatt av AI; den engelska README-filen gäller.</sub>
 
 [![version](https://img.shields.io/github/v/release/Tsune-Reient/mpv-extended-subtitle-helper?label=version&color=blue)](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest)
 ![mpv](https://img.shields.io/badge/mpv-0.41%2B-8a2be2)
@@ -59,7 +59,7 @@ Installera **mpv 0.41 eller senare** och använd sedan installationsprogrammet f
 | Windows | `install-windows.zip` | dubbelklicka på `.bat` |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-Installationsprogrammet hittar din mpv-konfigurationsmapp (på Windows även en portabel mpv; finns flera frågar det), hämtar senaste ESH och installerar. **Kör det igen för att uppdatera**; dina inställningar behålls (nya läggs till först efter en fråga). Det talar också om vilka valfria program som saknas och hur de installeras. Du kan även uppdatera från spelaren: **Alt+m, Uppdatering**. Med `--check` (Windows: `-Check`) söker det bara efter uppdateringar. Mer i [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
+Installationsprogrammet hittar din mpv-konfigurationsmapp (på Windows även en portabel mpv; finns flera frågar det), hämtar senaste ESH och installerar. **Kör det igen för att uppdatera**; dina inställningar behålls (nya läggs till först efter en fråga). Det talar också om vilka valfria program som saknas och hur de installeras. Du kan även uppdatera från spelaren: **Alt+m, Uppdatering**. Med `--check` (Windows: `-Check`) söker det bara efter uppdateringar. Mer i [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-sv).
 
 <details>
 <summary><b>Installera för hand</b></summary>
@@ -90,7 +90,7 @@ ESH anropar `curl` för att nå översättningstjänster (ingår i Windows 10/11
 | Typsnitt inbäddade i videon, sammanfogning av delade meningar, spår utanför Matroska i undertextbläddraren | `ffmpeg` och `ffprobe` |
 | Uppläsning av ett ord | `mpv` eller `ffplay` i `PATH` |
 
-Alla detaljer för varje system finns i [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
+Alla detaljer för varje system finns i [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-sv).
 
 </details>
 
@@ -121,11 +121,11 @@ Alla tangenter kan ändras eller stängas av i menyn under **Kortkommandon**.
 
 ## 🔒 Integritet
 
-Undertexttext och utpekade ord skickas till den valda översättningstjänsten (eller stannar på datorn med en lokal modell). API-nycklar sparas som klartext i `esh.conf`, så dela inte den filen. Detaljer: [Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security).
+Undertexttext och utpekade ord skickas till den valda översättningstjänsten (eller stannar på datorn med en lokal modell). API-nycklar sparas som klartext i `esh.conf`, så dela inte den filen. Detaljer: [Integritet och säkerhet](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-sv).
 
 ## 📚 Dokumentation
 
-Allt övrigt (alla inställningar, översättningstjänster, AI-konfiguration, felsökning) finns i [dokumentationen](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki).
+Allt övrigt (alla inställningar, översättningstjänster, AI-konfiguration, felsökning) finns i [dokumentationen](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-sv).
 
 ## 🤖 Om AI
 

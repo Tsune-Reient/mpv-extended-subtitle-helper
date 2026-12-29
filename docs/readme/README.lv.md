@@ -8,7 +8,7 @@
 
 Tulkojiet subtitrus skatīšanās laikā: norādiet uz vārdu, tulkojiet katru rindu vai atveriet to iecienītā vietnē.
 
-<sub>Tulkojis MI; noteicošais ir angļu README. Saistītā dokumentācija ir angļu valodā.</sub>
+<sub>Tulkojis MI; noteicošais ir angļu README.</sub>
 
 [![version](https://img.shields.io/github/v/release/Tsune-Reient/mpv-extended-subtitle-helper?label=version&color=blue)](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest)
 ![mpv](https://img.shields.io/badge/mpv-0.41%2B-8a2be2)
@@ -59,7 +59,7 @@ Instalējiet **mpv 0.41 vai jaunāku** un izmantojiet instalētāju no lapas [Re
 | Windows | `install-windows.zip` | veiciet dubultklikšķi uz `.bat` |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-Instalētājs atrod mpv konfigurācijas mapi (Windows arī pārnēsājamo mpv; ja to ir vairāki, pajautā), lejupielādē jaunāko ESH un instalē to. **Lai atjauninātu, palaidiet to vēlreiz**; iestatījumi saglabājas (jaunus pievieno tikai pēc jautājuma). Tas arī pasaka, kuru izvēles programmu trūkst un kā tās instalēt. Atjaunināt var arī no atskaņotāja: **Alt+m, Atjaunināšana**. Ar `--check` (Windows: `-Check`) tikai meklē atjauninājumus. Vairāk: [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
+Instalētājs atrod mpv konfigurācijas mapi (Windows arī pārnēsājamo mpv; ja to ir vairāki, pajautā), lejupielādē jaunāko ESH un instalē to. **Lai atjauninātu, palaidiet to vēlreiz**; iestatījumi saglabājas (jaunus pievieno tikai pēc jautājuma). Tas arī pasaka, kuru izvēles programmu trūkst un kā tās instalēt. Atjaunināt var arī no atskaņotāja: **Alt+m, Atjaunināšana**. Ar `--check` (Windows: `-Check`) tikai meklē atjauninājumus. Vairāk: [Instalēšana](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-lv).
 
 <details>
 <summary><b>Manuāla instalēšana</b></summary>
@@ -90,7 +90,7 @@ ESH tulkošanas pakalpojumus sasniedz ar `curl` (iekļauts Windows 10/11 un macO
 | Video iegultie fonti, pārrautu teikumu savienošana, celiņi ārpus Matroska subtitru pārlūkā | `ffmpeg` un `ffprobe` |
 | Vārda nolasīšana | `mpv` vai `ffplay` ceļā `PATH` |
 
-Sīkāk par katru sistēmu: [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
+Sīkāk par katru sistēmu: [Instalēšana](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-lv).
 
 </details>
 
@@ -121,11 +121,11 @@ Katru taustiņu var mainīt vai izslēgt izvēlnes sadaļā **Taustiņu saistīj
 
 ## 🔒 Privātums
 
-Subtitru teksts un norādītie vārdi tiek sūtīti izvēlētajam tulkošanas pakalpojumam (vai ar vietēju modeli paliek datorā). API atslēgas failā `esh.conf` glabājas atklātā tekstā, tāpēc nedalieties ar šo failu. Sīkāk: [Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security).
+Subtitru teksts un norādītie vārdi tiek sūtīti izvēlētajam tulkošanas pakalpojumam (vai ar vietēju modeli paliek datorā). API atslēgas failā `esh.conf` glabājas atklātā tekstā, tāpēc nedalieties ar šo failu. Sīkāk: [Privātums un drošība](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-lv).
 
 ## 📚 Dokumentācija
 
-Viss pārējais (visi iestatījumi, tulkošanas pakalpojumi, MI iestatīšana, problēmu novēršana) ir [dokumentācijā](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki).
+Viss pārējais (visi iestatījumi, tulkošanas pakalpojumi, MI iestatīšana, problēmu novēršana) ir [dokumentācijā](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-lv).
 
 ## 🤖 Par MI izmantošanu
 

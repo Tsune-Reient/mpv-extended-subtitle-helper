@@ -8,7 +8,7 @@
 
 Tõlgi subtiitreid vaatamise ajal: näita sõnale, tõlgi iga repliik või ava see oma lemmiklehel.
 
-<sub>Tõlkinud tehisaru; aluseks on ingliskeelne README. Lingitud dokumentatsioon on inglise keeles.</sub>
+<sub>Tõlkinud tehisaru; aluseks on ingliskeelne README.</sub>
 
 [![version](https://img.shields.io/github/v/release/Tsune-Reient/mpv-extended-subtitle-helper?label=version&color=blue)](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest)
 ![mpv](https://img.shields.io/badge/mpv-0.41%2B-8a2be2)
@@ -59,7 +59,7 @@ Paigalda **mpv 0.41 või uuem** ja kasuta siis paigaldajat lehelt [Releases](../
 | Windows | `install-windows.zip` | topeltklõps failil `.bat` |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-Paigaldaja leiab mpv seadete kausta (Windowsis ka kaasaskantava mpv; mitme korral küsib), laadib alla uusima ESH ja paigaldab selle. **Uuendamiseks käivita see uuesti**; seaded jäävad alles (uued lisatakse alles pärast küsimist). Samuti ütleb see, millised valikulised programmid puuduvad ja kuidas neid paigaldada. Uuendada saab ka pleierist: **Alt+m, Uuendamine**. Võtmega `--check` (Windows: `-Check`) otsitakse ainult uuendusi. Lähemalt: [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
+Paigaldaja leiab mpv seadete kausta (Windowsis ka kaasaskantava mpv; mitme korral küsib), laadib alla uusima ESH ja paigaldab selle. **Uuendamiseks käivita see uuesti**; seaded jäävad alles (uued lisatakse alles pärast küsimist). Samuti ütleb see, millised valikulised programmid puuduvad ja kuidas neid paigaldada. Uuendada saab ka pleierist: **Alt+m, Uuendamine**. Võtmega `--check` (Windows: `-Check`) otsitakse ainult uuendusi. Lähemalt: [Paigaldamine](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-et).
 
 <details>
 <summary><b>Käsitsi paigaldamine</b></summary>
@@ -90,7 +90,7 @@ ESH kasutab tõlketeenusteni jõudmiseks `curl`-i (olemas Windows 10/11-s ja mac
 | Videosse põimitud fondid, poolitatud lausete liitmine, mitte-Matroska rajad subtiitribrauseris | `ffmpeg` ja `ffprobe` |
 | Sõna ettelugemine | `mpv` või `ffplay` `PATH`-is |
 
-Üksikasjad iga süsteemi kohta on lehel [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
+Üksikasjad iga süsteemi kohta on lehel [Paigaldamine](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-et).
 
 </details>
 
@@ -121,11 +121,11 @@ Iga klahvi saab menüüs jaotises **Klahvisidumised** muuta või välja lülitad
 
 ## 🔒 Privaatsus
 
-Subtiitritekst ja näidatud sõnad saadetakse valitud tõlketeenusele (või jäävad kohaliku mudeliga sinu arvutisse). API-võtmed on failis `esh.conf` lihttekstina, ära seda faili jaga. Lähemalt: [Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security).
+Subtiitritekst ja näidatud sõnad saadetakse valitud tõlketeenusele (või jäävad kohaliku mudeliga sinu arvutisse). API-võtmed on failis `esh.conf` lihttekstina, ära seda faili jaga. Lähemalt: [Privaatsus ja turvalisus](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-et).
 
 ## 📚 Dokumentatsioon
 
-Kõik muu (seaded, tõlketeenused, tehisaru seadistamine, tõrkeotsing) on [dokumentatsioonis](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki).
+Kõik muu (seaded, tõlketeenused, tehisaru seadistamine, tõrkeotsing) on [dokumentatsioonis](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-et).
 
 ## 🤖 Tehisaru kasutamisest
 

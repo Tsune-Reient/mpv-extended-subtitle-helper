@@ -8,7 +8,7 @@
 
 Verskite subtitrus žiūrėdami: nukreipkite žymeklį į žodį, verskite kiekvieną eilutę arba atverkite ją mėgstamoje svetainėje.
 
-<sub>Išversta DI; pagrindinis yra angliškas README. Susieta dokumentacija yra anglų kalba.</sub>
+<sub>Išversta DI; pagrindinis yra angliškas README.</sub>
 
 [![version](https://img.shields.io/github/v/release/Tsune-Reient/mpv-extended-subtitle-helper?label=version&color=blue)](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest)
 ![mpv](https://img.shields.io/badge/mpv-0.41%2B-8a2be2)
@@ -59,7 +59,7 @@ Vertimas užvedus ir automatinis vertimas veikia be paskyros: numatytoji paslaug
 | Windows | `install-windows.zip` | dukart spustelėkite `.bat` |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-Diegimo programa randa mpv nustatymų aplanką (Windows sistemoje ir nešiojamąjį mpv; jei jų keli, paklausia), atsisiunčia naujausią ESH ir įdiegia. **Norėdami atnaujinti, paleiskite ją dar kartą**; nustatymai išlieka (nauji pridedami tik paklausus). Ji taip pat praneša, kurių pasirenkamų programų trūksta ir kaip jas įdiegti. Atnaujinti galima ir iš grotuvo: **Alt+m, Atnaujinimas**. Su `--check` (Windows: `-Check`) tik tikrinami atnaujinimai. Daugiau: [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
+Diegimo programa randa mpv nustatymų aplanką (Windows sistemoje ir nešiojamąjį mpv; jei jų keli, paklausia), atsisiunčia naujausią ESH ir įdiegia. **Norėdami atnaujinti, paleiskite ją dar kartą**; nustatymai išlieka (nauji pridedami tik paklausus). Ji taip pat praneša, kurių pasirenkamų programų trūksta ir kaip jas įdiegti. Atnaujinti galima ir iš grotuvo: **Alt+m, Atnaujinimas**. Su `--check` (Windows: `-Check`) tik tikrinami atnaujinimai. Daugiau: [Diegimas](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-lt).
 
 <details>
 <summary><b>Diegimas rankiniu būdu</b></summary>
@@ -90,7 +90,7 @@ ESH vertimo paslaugas pasiekia per `curl` (yra Windows 10/11 ir macOS; Linux sis
 | Vaizdo įraše įterpti šriftai, perskeltų sakinių sujungimas, ne Matroska takeliai subtitrų naršyklėje | `ffmpeg` ir `ffprobe` |
 | Žodžio skaitymas balsu | `mpv` arba `ffplay` kelyje `PATH` |
 
-Išsami informacija apie kiekvieną sistemą: [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
+Išsami informacija apie kiekvieną sistemą: [Diegimas](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-lt).
 
 </details>
 
@@ -121,11 +121,11 @@ Kiekvieną klavišą galima pakeisti ar išjungti meniu skiltyje **Klavišų pri
 
 ## 🔒 Privatumas
 
-Subtitrų tekstas ir pažymėti žodžiai siunčiami pasirinktai vertimo paslaugai (arba lieka kompiuteryje naudojant vietinį modelį). API raktai faile `esh.conf` saugomi atviru tekstu, todėl šio failo neplatinkite. Išsamiau: [Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security).
+Subtitrų tekstas ir pažymėti žodžiai siunčiami pasirinktai vertimo paslaugai (arba lieka kompiuteryje naudojant vietinį modelį). API raktai faile `esh.conf` saugomi atviru tekstu, todėl šio failo neplatinkite. Išsamiau: [Privatumas ir saugumas](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-lt).
 
 ## 📚 Dokumentacija
 
-Visa kita (visi nustatymai, vertimo paslaugos, DI parengimas, trikčių šalinimas) – [dokumentacijoje](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki).
+Visa kita (visi nustatymai, vertimo paslaugos, DI parengimas, trikčių šalinimas) – [dokumentacijoje](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-lt).
 
 ## 🤖 Apie DI naudojimą
 

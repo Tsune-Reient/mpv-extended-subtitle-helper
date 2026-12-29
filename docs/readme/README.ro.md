@@ -8,7 +8,7 @@
 
 Traduceți subtitrările în timp ce vizionați: indicați un cuvânt, traduceți fiecare replică sau deschideți una pe site-ul preferat.
 
-<sub>Tradus de IA; README-ul în engleză este cel de referință. Documentația legată este în engleză.</sub>
+<sub>Tradus de IA; README-ul în engleză este cel de referință.</sub>
 
 [![version](https://img.shields.io/github/v/release/Tsune-Reient/mpv-extended-subtitle-helper?label=version&color=blue)](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest)
 ![mpv](https://img.shields.io/badge/mpv-0.41%2B-8a2be2)
@@ -59,7 +59,7 @@ Instalați **mpv 0.41 sau mai nou**, apoi folosiți programul de instalare de pe
 | Windows | `install-windows.zip` | dublu clic pe `.bat` |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-Programul de instalare găsește dosarul de configurare mpv (pe Windows și un mpv portabil; dacă sunt mai multe, întreabă), descarcă cel mai nou ESH și îl instalează. **Rulați-l din nou pentru actualizare**; setările se păstrează (cele noi se adaugă doar după întrebare). Spune și ce programe opționale lipsesc și cum se instalează. Puteți actualiza și din player: **Alt+m, Actualizare**. Cu `--check` (Windows: `-Check`) doar caută actualizări. Detalii în [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
+Programul de instalare găsește dosarul de configurare mpv (pe Windows și un mpv portabil; dacă sunt mai multe, întreabă), descarcă cel mai nou ESH și îl instalează. **Rulați-l din nou pentru actualizare**; setările se păstrează (cele noi se adaugă doar după întrebare). Spune și ce programe opționale lipsesc și cum se instalează. Puteți actualiza și din player: **Alt+m, Actualizare**. Cu `--check` (Windows: `-Check`) doar caută actualizări. Detalii în [Instalare](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-ro).
 
 <details>
 <summary><b>Instalare manuală</b></summary>
@@ -90,7 +90,7 @@ ESH apelează `curl` pentru serviciile de traducere (inclus în Windows 10/11 ș
 | Fonturi incluse în video, unirea propozițiilor rupte, piste non-Matroska în browserul de subtitrări | `ffmpeg` și `ffprobe` |
 | Citirea unui cuvânt | `mpv` sau `ffplay` în `PATH` |
 
-Toate detaliile pentru fiecare sistem sunt în [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
+Toate detaliile pentru fiecare sistem sunt în [Instalare](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-ro).
 
 </details>
 
@@ -121,11 +121,11 @@ Orice tastă poate fi schimbată sau dezactivată din meniu, la **Comenzi rapide
 
 ## 🔒 Confidențialitate
 
-Textul subtitrărilor și cuvintele indicate sunt trimise serviciului ales (sau rămân pe calculator cu un model local). Cheile API sunt păstrate ca text simplu în `esh.conf`, deci nu distribuiți acel fișier. Detalii: [Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security).
+Textul subtitrărilor și cuvintele indicate sunt trimise serviciului ales (sau rămân pe calculator cu un model local). Cheile API sunt păstrate ca text simplu în `esh.conf`, deci nu distribuiți acel fișier. Detalii: [Confidențialitate și securitate](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-ro).
 
 ## 📚 Documentație
 
-Restul (toate setările, serviciile de traducere, configurarea IA, depanarea) este în [documentație](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki).
+Restul (toate setările, serviciile de traducere, configurarea IA, depanarea) este în [documentație](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-ro).
 
 ## 🤖 Declarație privind IA
 

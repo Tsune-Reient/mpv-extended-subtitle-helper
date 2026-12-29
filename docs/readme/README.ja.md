@@ -8,7 +8,7 @@
 
 見ながら字幕を翻訳：単語を指す、すべての行を翻訳する、お気に入りのサイトで行を開く。
 
-<sub>AI による翻訳です。正本は英語版 README で、リンク先のドキュメントは英語です。</sub>
+<sub>AI による翻訳です。英語版 README が原文です。</sub>
 
 [![version](https://img.shields.io/github/v/release/Tsune-Reient/mpv-extended-subtitle-helper?label=version&color=blue)](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest)
 ![mpv](https://img.shields.io/badge/mpv-0.41%2B-8a2be2)
@@ -59,7 +59,7 @@
 | Windows | `install-windows.zip` | `.bat` をダブルクリック |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-インストーラーは mpv の設定フォルダーを探し（Windows ではポータブル版も。複数あれば確認します）、最新の ESH をダウンロードして導入します。**更新するにはもう一度実行してください**。設定は保持されます（新しい項目は確認してから追加します）。不足している任意のプログラムとその入れ方も表示します。プレーヤーからも更新できます：**Alt+m、更新**。`--check`（Windows は `-Check`）を付けると更新の確認だけを行います。詳しくは [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation)。
+インストーラーは mpv の設定フォルダーを探し（Windows ではポータブル版も。複数あれば確認します）、最新の ESH をダウンロードして導入します。**更新するにはもう一度実行してください**。設定は保持されます（新しい項目は確認してから追加します）。不足している任意のプログラムとその入れ方も表示します。プレーヤーからも更新できます：**Alt+m、更新**。`--check`（Windows は `-Check`）を付けると更新の確認だけを行います。詳しくは [インストール](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-ja)。
 
 <details>
 <summary><b>手動インストール</b></summary>
@@ -90,7 +90,7 @@ ESH は翻訳サービスへの接続に `curl` を使います（Windows 10/11 
 | 動画に埋め込まれたフォント、分割された文の結合、字幕ブラウザでの Matroska 以外のトラック | `ffmpeg` と `ffprobe` |
 | 単語の読み上げ | `PATH` 上の `mpv` または `ffplay` |
 
-各システムの詳細は [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation) にあります。
+各システムの詳細は [インストール](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-ja) にあります。
 
 </details>
 
@@ -121,11 +121,11 @@ ESH は翻訳サービスへの接続に `curl` を使います（Windows 10/11 
 
 ## 🔒 プライバシー
 
-字幕の文章と指した単語は、選んだ翻訳サービスに送信されます（ローカル AI モデルならパソコン内に留まります）。API キーは `esh.conf` に平文で保存されるため、このファイルは共有しないでください。詳細：[Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security)。
+字幕の文章と指した単語は、選んだ翻訳サービスに送信されます（ローカル AI モデルならパソコン内に留まります）。API キーは `esh.conf` に平文で保存されるため、このファイルは共有しないでください。詳細：[プライバシーとセキュリティ](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-ja)。
 
 ## 📚 ドキュメント
 
-その他すべて（全設定、翻訳サービス、AI の設定、トラブル対処）は[ドキュメント](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki)にあります。
+その他すべて（全設定、翻訳サービス、AI の設定、トラブル対処）は[ドキュメント](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-ja)にあります。
 
 ## 🤖 AI の利用について
 

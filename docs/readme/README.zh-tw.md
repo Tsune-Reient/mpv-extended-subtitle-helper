@@ -8,7 +8,7 @@
 
 邊看邊翻譯字幕：指向單字、翻譯每一句，或在喜愛的網站開啟字幕。
 
-<sub>本文由 AI 翻譯，以英文版 README 為準。連結的文件為英文。</sub>
+<sub>本文由 AI 翻譯，以英文版 README 為準。</sub>
 
 [![version](https://img.shields.io/github/v/release/Tsune-Reient/mpv-extended-subtitle-helper?label=version&color=blue)](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest)
 ![mpv](https://img.shields.io/badge/mpv-0.41%2B-8a2be2)
@@ -59,7 +59,7 @@
 | Windows | `install-windows.zip` | 按兩下 `.bat` |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-安裝程式會找到 mpv 設定資料夾（Windows 上包含可攜版 mpv；有多個時會詢問），下載最新的 ESH 並安裝。**再次執行即可更新**；你的設定會保留（新設定詢問後才加入）。它也會指出缺少哪些選用程式及安裝方法。也可在播放器中更新：**Alt+m，更新**。加上 `--check`（Windows：`-Check`）則只檢查更新。詳見 [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation)。
+安裝程式會找到 mpv 設定資料夾（Windows 上包含可攜版 mpv；有多個時會詢問），下載最新的 ESH 並安裝。**再次執行即可更新**；你的設定會保留（新設定詢問後才加入）。它也會指出缺少哪些選用程式及安裝方法。也可在播放器中更新：**Alt+m，更新**。加上 `--check`（Windows：`-Check`）則只檢查更新。詳見 [安裝](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-zh-tw)。
 
 <details>
 <summary><b>手動安裝</b></summary>
@@ -90,7 +90,7 @@ ESH 透過 `curl` 連線翻譯服務（Windows 10/11 和 macOS 內建；Linux �
 | 影片內嵌字型、合併被拆開的句子、字幕瀏覽器中的非 Matroska 軌道 | `ffmpeg` 和 `ffprobe` |
 | 朗讀單字 | `PATH` 中的 `mpv` 或 `ffplay` |
 
-各系統的詳細說明見 [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation)。
+各系統的詳細說明見 [安裝](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-zh-tw)。
 
 </details>
 
@@ -121,11 +121,11 @@ ESH 透過 `curl` 連線翻譯服務（Windows 10/11 和 macOS 內建；Linux �
 
 ## 🔒 隱私
 
-字幕文字和指向的單字會傳送到你選擇的翻譯服務（使用本機模型則留在電腦上）。API 金鑰以純文字存在 `esh.conf` 中，請勿分享該檔案。詳見：[Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security)。
+字幕文字和指向的單字會傳送到你選擇的翻譯服務（使用本機模型則留在電腦上）。API 金鑰以純文字存在 `esh.conf` 中，請勿分享該檔案。詳見：[隱私權與安全性](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-zh-tw)。
 
 ## 📚 文件
 
-其他內容（所有設定、翻譯服務、AI 設定、疑難排解）見[文件](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki)。
+其他內容（所有設定、翻譯服務、AI 設定、疑難排解）見[文件](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-zh-tw)。
 
 ## 🤖 AI 使用聲明
 

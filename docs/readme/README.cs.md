@@ -8,7 +8,7 @@
 
 Překládejte titulky při sledování: ukažte na slovo, překládejte každou repliku nebo ji otevřete na oblíbeném webu.
 
-<sub>Přeloženo umělou inteligencí; rozhodující je anglické README. Odkazovaná dokumentace je v angličtině.</sub>
+<sub>Přeloženo umělou inteligencí; rozhodující je anglické README.</sub>
 
 [![version](https://img.shields.io/github/v/release/Tsune-Reient/mpv-extended-subtitle-helper?label=version&color=blue)](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest)
 ![mpv](https://img.shields.io/badge/mpv-0.41%2B-8a2be2)
@@ -59,7 +59,7 @@ Nainstalujte **mpv 0.41 nebo novější** a pak použijte instalátor ze stránk
 | Windows | `install-windows.zip` | poklepejte na `.bat` |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-Instalátor najde konfigurační složku mpv (ve Windows i přenosné mpv; je-li jich víc, zeptá se), stáhne nejnovější ESH a nainstaluje ho. **Aktualizaci provedete dalším spuštěním**; nastavení zůstanou (nová se přidají až po dotazu). Také oznámí, které volitelné programy chybí a jak je nainstalovat. Aktualizovat lze i z přehrávače: **Alt+m, Aktualizace**. S `--check` (Windows: `-Check`) instalátor jen zkontroluje aktualizace. Více v [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
+Instalátor najde konfigurační složku mpv (ve Windows i přenosné mpv; je-li jich víc, zeptá se), stáhne nejnovější ESH a nainstaluje ho. **Aktualizaci provedete dalším spuštěním**; nastavení zůstanou (nová se přidají až po dotazu). Také oznámí, které volitelné programy chybí a jak je nainstalovat. Aktualizovat lze i z přehrávače: **Alt+m, Aktualizace**. S `--check` (Windows: `-Check`) instalátor jen zkontroluje aktualizace. Více v [Instalace](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-cs).
 
 <details>
 <summary><b>Ruční instalace</b></summary>
@@ -90,7 +90,7 @@ ESH volá překladatelské služby přes `curl` (je součástí Windows 10/11 a 
 | Písma vložená ve videu, spojování rozdělených vět, stopy mimo Matroska v prohlížeči titulků | `ffmpeg` a `ffprobe` |
 | Čtení slova nahlas | `mpv` nebo `ffplay` v `PATH` |
 
-Podrobnosti pro každý systém najdete v [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
+Podrobnosti pro každý systém najdete v [Instalace](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-cs).
 
 </details>
 
@@ -121,11 +121,11 @@ Každou klávesu lze změnit nebo vypnout v nabídce v části **Klávesové zkr
 
 ## 🔒 Soukromí
 
-Text titulků a slova pod ukazatelem se posílají zvolené překladatelské službě (nebo s místním modelem AI zůstávají v počítači). Klíče API jsou v `esh.conf` uloženy jako prostý text, proto tento soubor nesdílejte. Podrobnosti: [Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security).
+Text titulků a slova pod ukazatelem se posílají zvolené překladatelské službě (nebo s místním modelem AI zůstávají v počítači). Klíče API jsou v `esh.conf` uloženy jako prostý text, proto tento soubor nesdílejte. Podrobnosti: [Soukromí a zabezpečení](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-cs).
 
 ## 📚 Dokumentace
 
-Vše ostatní (všechna nastavení, překladatelské služby, nastavení AI, řešení potíží) je v [dokumentaci](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki).
+Vše ostatní (všechna nastavení, překladatelské služby, nastavení AI, řešení potíží) je v [dokumentaci](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-cs).
 
 ## 🤖 O využití AI
 

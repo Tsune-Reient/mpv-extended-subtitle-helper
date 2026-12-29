@@ -8,7 +8,7 @@
 
 Μεταφράστε υπότιτλους ενώ βλέπετε: δείξτε μια λέξη, μεταφράστε κάθε γραμμή ή ανοίξτε μια γραμμή στον αγαπημένο σας ιστότοπο.
 
-<sub>Μεταφρασμένο από ΤΝ· ισχύει το αγγλικό README. Η συνδεδεμένη τεκμηρίωση είναι στα αγγλικά.</sub>
+<sub>Μεταφρασμένο από ΤΝ· ισχύει το αγγλικό README.</sub>
 
 [![version](https://img.shields.io/github/v/release/Tsune-Reient/mpv-extended-subtitle-helper?label=version&color=blue)](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest)
 ![mpv](https://img.shields.io/badge/mpv-0.41%2B-8a2be2)
@@ -59,7 +59,7 @@
 | Windows | `install-windows.zip` | διπλό κλικ στο `.bat` |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-Το πρόγραμμα βρίσκει τον φάκελο ρυθμίσεων του mpv (στα Windows και φορητό mpv· αν είναι πολλοί, ρωτά), κατεβάζει το νεότερο ESH και το εγκαθιστά. **Εκτελέστε το ξανά για ενημέρωση**· οι ρυθμίσεις διατηρούνται (νέες προστίθενται μόνο αφού ρωτήσει). Λέει επίσης ποια προαιρετικά προγράμματα λείπουν και πώς εγκαθίστανται. Ενημέρωση γίνεται και από το mpv: **Alt+m, Ενημέρωση**. Με `--check` (Windows: `-Check`) μόνο ελέγχει. Περισσότερα στο [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
+Το πρόγραμμα βρίσκει τον φάκελο ρυθμίσεων του mpv (στα Windows και φορητό mpv· αν είναι πολλοί, ρωτά), κατεβάζει το νεότερο ESH και το εγκαθιστά. **Εκτελέστε το ξανά για ενημέρωση**· οι ρυθμίσεις διατηρούνται (νέες προστίθενται μόνο αφού ρωτήσει). Λέει επίσης ποια προαιρετικά προγράμματα λείπουν και πώς εγκαθίστανται. Ενημέρωση γίνεται και από το mpv: **Alt+m, Ενημέρωση**. Με `--check` (Windows: `-Check`) μόνο ελέγχει. Περισσότερα στο [Εγκατάσταση](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-el).
 
 <details>
 <summary><b>Εγκατάσταση με το χέρι</b></summary>
@@ -90,7 +90,7 @@
 | Ενσωματωμένες γραμματοσειρές, ένωση κομμένων προτάσεων, κομμάτια εκτός Matroska στον περιηγητή υποτίτλων | `ffmpeg` και `ffprobe` |
 | Ανάγνωση λέξης | `mpv` ή `ffplay` στο `PATH` |
 
-Λεπτομέρειες για κάθε σύστημα στο [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
+Λεπτομέρειες για κάθε σύστημα στο [Εγκατάσταση](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-el).
 
 </details>
 
@@ -121,11 +121,11 @@
 
 ## 🔒 Ιδιωτικότητα
 
-Το κείμενο των υποτίτλων και οι λέξεις που δείχνετε στέλνονται στην υπηρεσία που επιλέγετε (ή μένουν στον υπολογιστή με τοπικό μοντέλο). Τα κλειδιά API αποθηκεύονται στο `esh.conf` ως απλό κείμενο, μη μοιράζεστε το αρχείο. Λεπτομέρειες: [Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security).
+Το κείμενο των υποτίτλων και οι λέξεις που δείχνετε στέλνονται στην υπηρεσία που επιλέγετε (ή μένουν στον υπολογιστή με τοπικό μοντέλο). Τα κλειδιά API αποθηκεύονται στο `esh.conf` ως απλό κείμενο, μη μοιράζεστε το αρχείο. Λεπτομέρειες: [Απόρρητο και ασφάλεια](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-el).
 
 ## 📚 Τεκμηρίωση
 
-Όλα τα υπόλοιπα (ρυθμίσεις, υπηρεσίες, ρύθμιση ΤΝ, επίλυση προβλημάτων) στην [τεκμηρίωση](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki).
+Όλα τα υπόλοιπα (ρυθμίσεις, υπηρεσίες, ρύθμιση ΤΝ, επίλυση προβλημάτων) στην [τεκμηρίωση](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-el).
 
 ## 🤖 Δήλωση χρήσης ΤΝ
 

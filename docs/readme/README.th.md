@@ -8,7 +8,7 @@
 
 แปลคำบรรยายขณะรับชม: ชี้ที่คำ แปลทุกบรรทัด หรือเปิดบรรทัดนั้นในเว็บไซต์ที่คุณชอบ
 
-<sub>แปลโดย AI โดยยึด README ภาษาอังกฤษเป็นหลัก เอกสารที่ลิงก์ไว้เป็นภาษาอังกฤษ</sub>
+<sub>แปลโดย AI โดยยึด README ภาษาอังกฤษเป็นหลัก</sub>
 
 [![version](https://img.shields.io/github/v/release/Tsune-Reient/mpv-extended-subtitle-helper?label=version&color=blue)](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest)
 ![mpv](https://img.shields.io/badge/mpv-0.41%2B-8a2be2)
@@ -59,7 +59,7 @@
 | Windows | `install-windows.zip` | ดับเบิลคลิกไฟล์ `.bat` |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-ตัวติดตั้งจะค้นหาโฟลเดอร์ตั้งค่า mpv (บน Windows รวมถึง mpv แบบพกพา หากมีหลายที่จะถาม) ดาวน์โหลด ESH ล่าสุดแล้วติดตั้ง **เรียกใช้อีกครั้งเพื่ออัปเดต** การตั้งค่าของคุณยังอยู่ (รายการใหม่จะเพิ่มหลังถามก่อนเท่านั้น) และยังบอกว่าโปรแกรมเสริมใดยังขาดและติดตั้งอย่างไร อัปเดตจากเครื่องเล่นได้ด้วย: **Alt+m, อัปเดต** เติม `--check` (Windows: `-Check`) เพื่อตรวจหาอัปเดตอย่างเดียว อ่านเพิ่มที่ [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation)
+ตัวติดตั้งจะค้นหาโฟลเดอร์ตั้งค่า mpv (บน Windows รวมถึง mpv แบบพกพา หากมีหลายที่จะถาม) ดาวน์โหลด ESH ล่าสุดแล้วติดตั้ง **เรียกใช้อีกครั้งเพื่ออัปเดต** การตั้งค่าของคุณยังอยู่ (รายการใหม่จะเพิ่มหลังถามก่อนเท่านั้น) และยังบอกว่าโปรแกรมเสริมใดยังขาดและติดตั้งอย่างไร อัปเดตจากเครื่องเล่นได้ด้วย: **Alt+m, อัปเดต** เติม `--check` (Windows: `-Check`) เพื่อตรวจหาอัปเดตอย่างเดียว อ่านเพิ่มที่ [การติดตั้ง](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-th)
 
 <details>
 <summary><b>ติดตั้งเอง</b></summary>
@@ -90,7 +90,7 @@ ESH เรียก `curl` เพื่อติดต่อบริการ�
 | ฟอนต์ที่ฝังในวิดีโอ การต่อประโยคที่ถูกแบ่ง และแทร็กที่ไม่ใช่ Matroska ในเบราว์เซอร์คำบรรยาย | `ffmpeg` และ `ffprobe` |
 | อ่านออกเสียงคำ | `mpv` หรือ `ffplay` ใน `PATH` |
 
-รายละเอียดของแต่ละระบบอยู่ใน [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation)
+รายละเอียดของแต่ละระบบอยู่ใน [การติดตั้ง](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-th)
 
 </details>
 
@@ -121,11 +121,11 @@ ESH เรียก `curl` เพื่อติดต่อบริการ�
 
 ## 🔒 ความเป็นส่วนตัว
 
-ข้อความคำบรรยายและคำที่ชี้จะถูกส่งไปยังบริการแปลที่คุณเลือก (หรืออยู่ในเครื่องหากใช้โมเดล AI ในเครื่อง) คีย์ API เก็บเป็นข้อความธรรมดาใน `esh.conf` จึงอย่าแชร์ไฟล์นี้ รายละเอียด: [Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security)
+ข้อความคำบรรยายและคำที่ชี้จะถูกส่งไปยังบริการแปลที่คุณเลือก (หรืออยู่ในเครื่องหากใช้โมเดล AI ในเครื่อง) คีย์ API เก็บเป็นข้อความธรรมดาใน `esh.conf` จึงอย่าแชร์ไฟล์นี้ รายละเอียด: [ความเป็นส่วนตัวและความปลอดภัย](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-th)
 
 ## 📚 เอกสาร
 
-เรื่องอื่นทั้งหมด (การตั้งค่า บริการแปล การตั้งค่า AI การแก้ปัญหา) อยู่ใน[เอกสาร](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki)
+เรื่องอื่นทั้งหมด (การตั้งค่า บริการแปล การตั้งค่า AI การแก้ปัญหา) อยู่ใน[เอกสาร](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-th)
 
 ## 🤖 การเปิดเผยเรื่อง AI
 

@@ -8,7 +8,7 @@
 
 Көріп отырып субтитрді аударыңыз: сөзді меңзеңіз, әр жолды аударыңыз немесе оны сүйікті сайтта ашыңыз.
 
-<sub>Жасанды интеллект аударған; негізгісі ағылшынша README. Сілтемедегі құжаттама ағылшын тілінде.</sub>
+<sub>Жасанды интеллект аударған; негізгісі ағылшынша README.</sub>
 
 [![version](https://img.shields.io/github/v/release/Tsune-Reient/mpv-extended-subtitle-helper?label=version&color=blue)](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest)
 ![mpv](https://img.shields.io/badge/mpv-0.41%2B-8a2be2)
@@ -59,7 +59,7 @@
 | Windows | `install-windows.zip` | `.bat` файлын қос шертіңіз |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-Орнатқыш mpv баптау қалтасын табады (Windows-та портативті mpv-ді де; бірнешеу болса сұрайды), ең жаңа ESH-ті жүктеп орнатады. **Жаңарту үшін оны қайта іске қосыңыз**; баптауларыңыз сақталады (жаңалары сұрағаннан кейін ғана қосылады). Қай қосымша бағдарламалар жетіспейтінін және оларды қалай орнату керегін де айтады. Ойнатқыштан да жаңартуға болады: **Alt+m, Жаңарту**. `--check` (Windows: `-Check`) тек жаңартуды тексереді. Толығырақ: [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
+Орнатқыш mpv баптау қалтасын табады (Windows-та портативті mpv-ді де; бірнешеу болса сұрайды), ең жаңа ESH-ті жүктеп орнатады. **Жаңарту үшін оны қайта іске қосыңыз**; баптауларыңыз сақталады (жаңалары сұрағаннан кейін ғана қосылады). Қай қосымша бағдарламалар жетіспейтінін және оларды қалай орнату керегін де айтады. Ойнатқыштан да жаңартуға болады: **Alt+m, Жаңарту**. `--check` (Windows: `-Check`) тек жаңартуды тексереді. Толығырақ: [Орнату](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-kk).
 
 <details>
 <summary><b>Қолмен орнату</b></summary>
@@ -90,7 +90,7 @@ ESH аударма қызметтеріне `curl` арқылы қосылады
 | Бейнеге ендірілген қаріптер, бөлінген сөйлемдерді біріктіру, субтитр шолғышындағы Matroska емес жолшықтар | `ffmpeg` және `ffprobe` |
 | Сөзді дауыстап оқу | `PATH` ішіндегі `mpv` не `ffplay` |
 
-Әр жүйе туралы толық мәлімет: [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
+Әр жүйе туралы толық мәлімет: [Орнату](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-kk).
 
 </details>
 
@@ -121,11 +121,11 @@ ESH аударма қызметтеріне `curl` арқылы қосылады
 
 ## 🔒 Құпиялылық
 
-Субтитр мәтіні мен меңзелген сөздер таңдаған аударма қызметіне жіберіледі (жергілікті ЖИ моделімен компьютерде қалады). API кілттері `esh.conf` файлында ашық мәтінмен сақталады, оны бөліспеңіз. Толығырақ: [Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security).
+Субтитр мәтіні мен меңзелген сөздер таңдаған аударма қызметіне жіберіледі (жергілікті ЖИ моделімен компьютерде қалады). API кілттері `esh.conf` файлында ашық мәтінмен сақталады, оны бөліспеңіз. Толығырақ: [Құпиялық және қауіпсіздік](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-kk).
 
 ## 📚 Құжаттама
 
-Қалғанының бәрі (барлық баптау, аударма қызметтері, ЖИ баптау, ақауларды жою) [құжаттамада](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki).
+Қалғанының бәрі (барлық баптау, аударма қызметтері, ЖИ баптау, ақауларды жою) [құжаттамада](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-kk).
 
 ## 🤖 ЖИ туралы
 

@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/wiki-translations.yml', 'tools/wiki_translate.py']
+    paths: ['.github/workflows/wiki-translations.yml', 'tools/wiki_translate.py', 'tools/wiki_labels.json', 'tools/wiki_navigation.py']
 permissions:
   contents: read
 concurrency:
@@ -65,6 +65,7 @@ jobs:
 
   publish:
     needs: [plan, translate]
+    if: always() && needs.plan.result == 'success' && (needs.translate.result == 'success' || (needs.translate.result == 'skipped' && github.event_name != 'gollum'))
     permissions:
       contents: write
     runs-on: ubuntu-latest
@@ -73,6 +74,7 @@ jobs:
         with:
           persist-credentials: false
       - uses: actions/download-artifact@v4
+        if: needs.translate.result == 'success'
         with:
           pattern: wiki-*
           merge-multiple: true
@@ -82,8 +84,10 @@ jobs:
           git clone --depth 1 "https://github.com/$GITHUB_REPOSITORY.wiki.git" wiki
           test "$(git -C wiki rev-parse HEAD)" = "${{ needs.plan.outputs.source }}"
           python3 tools/wiki_translate.py publish
+          python3 tools/wiki_navigation.py
           cd wiki
           git add -- '*.md'
+          git diff --cached --quiet && exit 0
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Sync ESH wiki translations with English guides'
       - name: Publish without overwriting concurrent edits
         env:

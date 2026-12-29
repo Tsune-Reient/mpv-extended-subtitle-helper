@@ -8,7 +8,7 @@
 
 Traduisez les sous-titres en regardant : pointez un mot, traduisez chaque réplique ou ouvrez-en une sur votre site préféré.
 
-<sub>Traduit par IA ; le README anglais fait référence. La documentation liée est en anglais.</sub>
+<sub>Traduit par IA ; le README anglais fait référence.</sub>
 
 [![version](https://img.shields.io/github/v/release/Tsune-Reient/mpv-extended-subtitle-helper?label=version&color=blue)](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest)
 ![mpv](https://img.shields.io/badge/mpv-0.41%2B-8a2be2)
@@ -59,7 +59,7 @@ Installez **mpv 0.41 ou plus récent**, puis utilisez l’installateur de la pag
 | Windows | `install-windows.zip` | double-clic sur le `.bat` |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-L’installateur trouve votre dossier de configuration mpv (sous Windows aussi un mpv portable ; s’il y en a plusieurs, il demande), télécharge le dernier ESH et l’installe. **Relancez-le pour mettre à jour** ; vos réglages sont conservés (les nouveaux ne sont ajoutés qu’après demande). Il signale aussi les programmes facultatifs manquants et comment les installer. Mise à jour possible depuis le lecteur : **Alt+m, Mise à jour**. Avec `--check` (Windows : `-Check`), il ne fait que chercher les mises à jour. Voir [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
+L’installateur trouve votre dossier de configuration mpv (sous Windows aussi un mpv portable ; s’il y en a plusieurs, il demande), télécharge le dernier ESH et l’installe. **Relancez-le pour mettre à jour** ; vos réglages sont conservés (les nouveaux ne sont ajoutés qu’après demande). Il signale aussi les programmes facultatifs manquants et comment les installer. Mise à jour possible depuis le lecteur : **Alt+m, Mise à jour**. Avec `--check` (Windows : `-Check`), il ne fait que chercher les mises à jour. Voir [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-fr).
 
 <details>
 <summary><b>Installation manuelle</b></summary>
@@ -90,7 +90,7 @@ ESH appelle `curl` pour joindre les services de traduction (inclus dans Windows 
 | Polices intégrées à la vidéo, réunion des phrases coupées, pistes non Matroska dans le navigateur de sous-titres | `ffmpeg` et `ffprobe` |
 | Lire un mot à voix haute | `mpv` ou `ffplay` dans le `PATH` |
 
-Tous les détails par système sont dans [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
+Tous les détails par système sont dans [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-fr).
 
 </details>
 
@@ -121,11 +121,11 @@ Chaque touche peut être changée ou désactivée dans le menu, sous **Raccourci
 
 ## 🔒 Confidentialité
 
-Le texte des sous-titres et les mots pointés sont envoyés au service choisi (ou restent sur votre ordinateur avec un modèle local). Les clés API sont enregistrées en clair dans `esh.conf` : ne partagez pas ce fichier. Détails : [Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security).
+Le texte des sous-titres et les mots pointés sont envoyés au service choisi (ou restent sur votre ordinateur avec un modèle local). Les clés API sont enregistrées en clair dans `esh.conf` : ne partagez pas ce fichier. Détails : [Confidentialité et sécurité](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-fr).
 
 ## 📚 Documentation
 
-Tout le reste (réglages, services de traduction, configuration de l’IA, dépannage) est dans la [documentation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki).
+Tout le reste (réglages, services de traduction, configuration de l’IA, dépannage) est dans la [documentation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-fr).
 
 ## 🤖 Transparence sur l’IA
 

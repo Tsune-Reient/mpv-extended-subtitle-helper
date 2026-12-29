@@ -8,7 +8,7 @@
 
 Käännä tekstityksiä katsellessasi: osoita sanaa, käännä jokainen repliikki tai avaa se suosikkisivustollasi.
 
-<sub>Tekoälyn kääntämä; englanninkielinen README on ensisijainen. Linkitetty ohjeistus on englanniksi.</sub>
+<sub>Tekoälyn kääntämä; englanninkielinen README on ensisijainen.</sub>
 
 [![version](https://img.shields.io/github/v/release/Tsune-Reient/mpv-extended-subtitle-helper?label=version&color=blue)](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest)
 ![mpv](https://img.shields.io/badge/mpv-0.41%2B-8a2be2)
@@ -59,7 +59,7 @@ Asenna **mpv 0.41 tai uudempi** ja käytä sitten asennusohjelmaa sivulta [Relea
 | Windows | `install-windows.zip` | kaksoisnapsauta `.bat`-tiedostoa |
 | Linux / macOS | `install-linux-macos.sh` | `bash install-linux-macos.sh` |
 
-Asennusohjelma löytää mpv:n asetuskansion (Windowsissa myös siirrettävän mpv:n; jos niitä on useita, se kysyy), lataa uusimman ESH:n ja asentaa sen. **Päivitä suorittamalla se uudelleen**; asetuksesi säilyvät (uudet lisätään vasta kysymisen jälkeen). Se myös kertoo puuttuvat valinnaiset ohjelmat ja niiden asennuksen. Päivittää voi myös soittimesta: **Alt+m, Päivitys**. Valitsimella `--check` (Windows: `-Check`) vain tarkistetaan päivitykset. Lisää: [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
+Asennusohjelma löytää mpv:n asetuskansion (Windowsissa myös siirrettävän mpv:n; jos niitä on useita, se kysyy), lataa uusimman ESH:n ja asentaa sen. **Päivitä suorittamalla se uudelleen**; asetuksesi säilyvät (uudet lisätään vasta kysymisen jälkeen). Se myös kertoo puuttuvat valinnaiset ohjelmat ja niiden asennuksen. Päivittää voi myös soittimesta: **Alt+m, Päivitys**. Valitsimella `--check` (Windows: `-Check`) vain tarkistetaan päivitykset. Lisää: [Asennus](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-fi).
 
 <details>
 <summary><b>Asennus käsin</b></summary>
@@ -90,7 +90,7 @@ ESH tavoittaa käännöspalvelut `curl`-ohjelmalla (mukana Windows 10/11:ssä ja
 | Videoon upotetut fontit, katkenneiden lauseiden yhdistäminen, muut kuin Matroska-raidat tekstitysselaimessa | `ffmpeg` ja `ffprobe` |
 | Sanan ääneen lukeminen | `mpv` tai `ffplay` `PATH`-polussa |
 
-Kaikkien järjestelmien tiedot: [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation).
+Kaikkien järjestelmien tiedot: [Asennus](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-fi).
 
 </details>
 
@@ -121,11 +121,11 @@ Jokaisen näppäimen voi vaihtaa tai poistaa valikon kohdassa **Pikanäppäimet*
 
 ## 🔒 Tietosuoja
 
-Tekstitysteksti ja osoitetut sanat lähetetään valitsemaasi käännöspalveluun (tai pysyvät koneellasi paikallisella mallilla). API-avaimet tallennetaan `esh.conf`-tiedostoon selkotekstinä, joten älä jaa sitä. Tarkemmin: [Privacy and security](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security).
+Tekstitysteksti ja osoitetut sanat lähetetään valitsemaasi käännöspalveluun (tai pysyvät koneellasi paikallisella mallilla). API-avaimet tallennetaan `esh.conf`-tiedostoon selkotekstinä, joten älä jaa sitä. Tarkemmin: [Tietosuoja ja turvallisuus](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-fi).
 
 ## 📚 Ohjeistus
 
-Kaikki muu (asetukset, käännöspalvelut, tekoälyn käyttöönotto, vianetsintä) on [ohjeissa](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki).
+Kaikki muu (asetukset, käännöspalvelut, tekoälyn käyttöönotto, vianetsintä) on [ohjeissa](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-fi).
 
 ## 🤖 Tietoa tekoälyn käytöstä
 
