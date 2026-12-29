@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111522">
+  <title>Extended Subtitle Helper (ESH) for mpv | Subtitle Translation &amp; Language Learning</title>
+  <meta name="description" content="Learn languages with mpv: instant hover translation, bilingual subtitles, AI and local translation, a searchable subtitle browser, and Anki flashcards. Free and open source for Windows, Linux and macOS.">
+  <link rel="canonical" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Extended Subtitle Helper (ESH) for mpv">
+  <meta property="og:description" content="Interactive subtitle translation and language learning in mpv.">
+  <meta property="og:url" content="https://tsune-reient.github.io/mpv-extended-subtitle-helper/">
+  <meta property="og:image" content="https://tsune-reient.github.io/mpv-extended-subtitle-helper/assets/hover.png">
+  <meta property="og:image:alt" content="ESH translating the word storm into Spanish in mpv">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Extended Subtitle Helper",
+      "alternateName": "ESH",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Windows, Linux, macOS",
+      "description": "Open-source mpv plugin for interactive subtitle translation, bilingual subtitles and Anki flashcards.",
+      "url": "https://tsune-reient.github.io/mpv-extended-subtitle-helper/",
+      "downloadUrl": "https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest",
+      "softwareRequirements": "mpv 0.41 or newer",
+      "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    }
+  </script>
+  <style>
+    :root{color-scheme:dark;--bg:#111522;--surface:#191f30;--border:#30384f;--text:#f2f4ff;--muted:#b8c2d8;--accent:#b9a7ff;--button:#c3b4ff;--ink:#19142e;--width:1160px}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}
+    a{color:var(--accent);text-underline-offset:.2em}
+    a:hover{color:#e1d8ff}
+    a:focus-visible{outline:2px solid #fff;outline-offset:4px;border-radius:4px}
+    .wrap{max-width:var(--width);margin:auto;padding-inline:clamp(20px,4vw,48px)}
+    .skip{position:absolute;left:1rem;top:-5rem;padding:10px;background:var(--button);color:var(--ink);z-index:5}
+    .skip:focus{top:1rem}
+    header{border-bottom:1px solid var(--border)}
+    .navbar{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:74px}
+    .brand{display:flex;align-items:center;gap:12px;color:var(--text);text-decoration:none;font-size:1.1rem;font-weight:760;letter-spacing:-.02em}
+    .brand img{width:37px;height:37px}
+    nav{display:flex;gap:clamp(14px,3vw,28px);flex-wrap:wrap}
+    nav a{color:var(--muted);font-size:.92rem;text-decoration:none}
+    nav a:hover{color:var(--text)}
+    .hero{background:radial-gradient(ellipse at 75% 15%,#292447 0%,transparent 65%)}
+    .hero-inner{display:grid;grid-template-columns:1fr 1.15fr;align-items:center;gap:clamp(24px,5vw,62px);padding-block:clamp(54px,8vw,100px)}
+    .eyebrow{margin:0 0 12px;color:var(--accent);font-size:.78rem;font-weight:750;text-transform:uppercase;letter-spacing:.13em}
+    h1,h2,h3,p{margin-top:0}
+    h1{font-size:clamp(2.5rem,4.7vw,4.1rem);letter-spacing:-.055em;line-height:1.04;margin-bottom:20px}
+    h1 span{display:block;color:var(--accent)}
+    .lead{font-size:clamp(1rem,1.8vw,1.18rem);color:var(--muted);margin-bottom:26px;max-width:39ch}
+    .actions{display:flex;flex-wrap:wrap;gap:12px}
+    .button{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:12px 20px;border-radius:9px;font-weight:700;text-decoration:none;border:1px solid var(--border);line-height:1.25}
+    .primary{background:var(--button);color:var(--ink);border-color:var(--button)}
+    .primary:hover{color:var(--ink);background:#d7cbff}
+    .secondary{color:var(--text);background:var(--surface)}
+    .secondary:hover{border-color:var(--accent)}
+    .platforms{color:var(--muted);font-size:.88rem;margin:20px 0 0}
+    figure{margin:0;min-width:0}
+    .screen{display:block;width:100%;height:auto;border-radius:11px;border:1px solid var(--border);background:#141827}
+    .hero .screen{box-shadow:0 20px 48px #080a1277}
+    figcaption{font-size:.85rem;color:var(--muted);margin-top:10px}
+    section.block{padding-block:clamp(44px,6vw,76px);border-top:1px solid var(--border)}
+    h2{font-size:clamp(1.7rem,3vw,2.4rem);line-height:1.15;letter-spacing:-.035em;margin-bottom:12px}
+    h3{margin-bottom:8px;font-size:1.04rem;line-height:1.3}
+    .intro{color:var(--muted);max-width:68ch;margin-bottom:28px}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+    .card{padding:22px;border:1px solid var(--border);border-radius:12px;background:var(--surface)}
+    .card .kicker{color:var(--accent);margin-bottom:13px;font-size:.75rem;letter-spacing:.1em;font-weight:750;text-transform:uppercase}
+    .card p{color:var(--muted);font-size:.95rem;margin-bottom:0}
+    .gallery{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:30px}
+    .gallery figcaption strong{color:var(--text);display:block;font-size:.98rem}
+    .install{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .install .card{display:flex;flex-direction:column;align-items:flex-start}
+    .install .button{margin-top:18px}
+    code,kbd{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.9em;color:#e3ddff;background:#262d45;border-radius:4px;padding:.13em .35em;overflow-wrap:anywhere}
+    ol.steps{padding-left:1.3em;margin:28px 0 0}
+    .steps li{padding-left:5px;margin:6px 0;color:var(--muted)}
+    .steps strong{color:var(--text)}
+    .docs{display:grid;grid-template-columns:1.15fr 1fr;align-items:start;gap:32px}
+    .doclinks{list-style:none;padding:0;margin:0}
+    .doclinks li{border-bottom:1px solid var(--border)}
+    .doclinks a{display:flex;justify-content:space-between;gap:12px;padding:13px 0;text-decoration:none;font-weight:600}
+    .doclinks a:hover{text-decoration:underline}
+    footer{border-top:1px solid var(--border);color:var(--muted);font-size:.88rem;padding-block:25px}
+    footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+    footer p{margin:0}
+    @media(max-width:850px){.hero-inner,.docs{grid-template-columns:1fr}.hero-inner{gap:30px}.lead{max-width:66ch}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:560px){.navbar{align-items:flex-start;flex-direction:column;justify-content:center;gap:10px;padding-block:13px}.grid,.gallery,.install{grid-template-columns:1fr}.card{padding:18px}.actions .button{flex:1 1 auto}.platforms{font-size:.82rem}}
+  </style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap navbar">
+    <a class="brand" href="./" aria-label="ESH home"><img src="favicon.svg" alt="" width="37" height="37">ESH <span style="font-weight:400;color:var(--muted)">for mpv</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#features">Features</a>
+      <a href="#install">Install</a>
+      <a href="#docs">Docs</a>
+      <a href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper">GitHub ↗</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <p class="eyebrow">Open source · Language learning</p>
+        <h1>Extended Subtitle Helper <span>for mpv</span></h1>
+        <p class="lead">Learn languages while watching. Translate words on hover, read bilingual subtitles, and turn new vocabulary into Anki flashcards without interrupting playback.</p>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest">Download latest release</a>
+          <a class="button secondary" href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki">Read the Wiki ↗</a>
+        </div>
+        <p class="platforms">Windows · Linux · macOS &nbsp; | &nbsp; mpv 0.41+</p>
+      </div>
+      <figure>
+        <img class="screen" src="assets/hover.png" width="1276" height="716" alt="Hovering over the English word storm in mpv displays its Spanish translation, tormenta.">
+        <figcaption>Instant word translation, right inside the video player.</figcaption>
+      </figure>
+    </div>
+  </div>
+  <section id="features" class="block">
+    <div class="wrap">
+      <p class="eyebrow">Make every subtitle useful</p>
+      <h2>Translate, understand and remember.</h2>
+      <p class="intro">ESH brings interactive subtitle translation and language learning tools to mpv, using online translation services or models on your own computer.</p>
+      <div class="grid">
+        <article class="card"><p class="kicker">01 · Look up</p><h3>Hover dictionary &amp; translation</h3><p>Hover over a word for its translation, or open detailed mode for definitions, phonetics, examples and pronunciation.</p></article>
+        <article class="card"><p class="kicker">02 · Read</p><h3>Bilingual subtitles</h3><p>Automatically translate each subtitle and show it alongside the original. Select a phrase to translate multiple words at once.</p></article>
+        <article class="card"><p class="kicker">03 · Save</p><h3>Anki vocabulary mining</h3><p>Save words and their subtitle context to a TSV list, or create Anki flashcards with audio and screenshots through AnkiConnect.</p></article>
+        <article class="card"><p class="kicker">04 · Explore</p><h3>Searchable subtitle browser</h3><p>Find a subtitle line, jump to its timestamp, and compare two languages side by side.</p></article>
+        <article class="card"><p class="kicker">05 · Choose</p><h3>AI &amp; local translation</h3><p>Use supported online and AI translation services or run local models with Ollama or LM Studio.</p></article>
+        <article class="card"><p class="kicker">06 · Customize</p><h3>Settings inside mpv</h3><p>Configure keybindings, menu styles, translation behavior and more, with 34 interface locales.</p></article>
+      </div>
+      <div class="gallery">
+        <figure><img class="screen" src="assets/auto-translation.png" loading="lazy" width="1276" height="716" alt="Original subtitles and translated subtitles displayed together in mpv."><figcaption><strong>Bilingual subtitles</strong>Read the original and translation together.</figcaption></figure>
+        <figure><img class="screen" src="assets/subtitle-browser.png" loading="lazy" width="1276" height="716" alt="ESH subtitle browser showing timestamped subtitle lines in two languages."><figcaption><strong>Subtitle browser</strong>Search and replay a line as you study.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+  <section id="install" class="block">
+    <div class="wrap">
+      <p class="eyebrow">Quick start</p><h2>Start watching in three steps.</h2>
+      <p class="intro">First install <a href="https://mpv.io/installation/">mpv 0.41 or newer</a>, then download the installer for your operating system from the latest GitHub release.</p>
+      <div class="install">
+        <article class="card"><h3>Windows</h3><p>Extract <code>install-windows.zip</code> and run the included batch file.</p><a class="button secondary" href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest/download/install-windows.zip">Download Windows installer</a></article>
+        <article class="card"><h3>Linux &amp; macOS</h3><p>Download the shell script, open a terminal in its folder and run:</p><p style="margin-top:12px"><code>bash install-linux-macos.sh</code></p><a class="button secondary" href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest/download/install-linux-macos.sh">Download shell installer</a></article>
+      </div>
+      <ol class="steps">
+        <li><strong>Install ESH</strong> using the installer above.</li>
+        <li><strong>Open mpv</strong> and choose your source and target languages in the welcome window.</li>
+        <li><strong>Play a video with subtitles.</strong> Hover over a word, or press <kbd>Alt</kbd>+<kbd>M</kbd> to open settings.</li>
+      </ol>
+      <p style="margin:22px 0 0"><a href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation">Full installation and update guide →</a></p>
+    </div>
+  </section>
+  <section id="docs" class="block">
+    <div class="wrap docs">
+      <div>
+        <p class="eyebrow">Documentation</p><h2>Find the guide in your language.</h2>
+        <p class="intro">The ESH Wiki is the home of the complete documentation, with language-specific editions, settings references, translation-service setup and troubleshooting.</p>
+        <a class="button primary" href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki">Open multilingual Wiki ↗</a>
+      </div>
+      <ul class="doclinks">
+        <li><a href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation">Installation <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Settings-reference">Settings reference <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Translation-services">Translation services and AI setup <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security">Privacy and security <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Troubleshooting">Troubleshooting <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">
+  <p>Extended Subtitle Helper (ESH) · <a href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/blob/main/LICENSE">GPL-3.0</a></p>
+  <p><a href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper">Source code</a> · <a href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/issues">Report an issue</a> · <a href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases">Releases</a></p>
+</div></footer>
+</body>
+</html>
