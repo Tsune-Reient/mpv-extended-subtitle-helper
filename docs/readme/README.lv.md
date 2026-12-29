@@ -65,6 +65,12 @@ Linux un macOS sistēmās instalētāju var arī lejupielādēt un palaist ar vi
 curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 ```
 
+**Windows (PowerShell):**
+
+```powershell
+irm https://tsune-reient.github.io/esh.ps1 | iex
+```
+
 Instalētājs atrod mpv konfigurācijas mapi (Windows arī pārnēsājamo mpv; ja to ir vairāki, pajautā), lejupielādē jaunāko ESH un instalē to. **Lai atjauninātu, palaidiet to vēlreiz**; iestatījumi saglabājas (jaunus pievieno tikai pēc jautājuma). Tas arī pasaka, kuru izvēles programmu trūkst un kā tās instalēt. Atjaunināt var arī no atskaņotāja: **Alt+m, Atjaunināšana**. Ar `--check` (Windows: `-Check`) tikai meklē atjauninājumus. Vairāk: [Instalēšana](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-lv).
 
 <details>
