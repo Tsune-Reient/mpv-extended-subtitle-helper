@@ -71,7 +71,7 @@ curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 irm https://tsune-reient.github.io/esh.ps1 | iex
 ```
 
-El instalador encuentra tu carpeta de configuración de mpv (en Windows también un mpv portátil; si hay varios, pregunta), descarga el ESH más reciente y lo instala. **Ejecútalo de nuevo para actualizar**; tus ajustes se conservan (los nuevos solo se añaden tras preguntar). Se muestra en el idioma de tu sistema (admite todos los idiomas del menú) e indica qué programas opcionales faltan y cómo instalarlos. Puedes actualizar desde el reproductor: **Alt+m, Actualización**. Con `--check` (Windows: `-Check`) solo busca actualizaciones. Más en [Instalación](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-es).
+El instalador encuentra tu carpeta de configuración de mpv (en Windows también un mpv portátil; si hay varios, pregunta), descarga el ESH más reciente y lo instala. **Ejecútalo de nuevo para actualizar**; el instalador actualiza esh.conf conservando los valores de tus ajustes. Antes de reconstruir el archivo ofrece una copia de seguridad, ya que se eliminan los comentarios personalizados y los ajustes obsoletos. Se muestra en el idioma de tu sistema (admite todos los idiomas del menú) e indica qué programas opcionales faltan y cómo instalarlos. Puedes actualizar desde el reproductor: **Alt+m, Actualización**. Con `--check` (Windows: `-Check`) solo busca actualizaciones. Más en [Instalación](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-es).
 
 <details>
 <summary><b>Instalar a mano</b></summary>

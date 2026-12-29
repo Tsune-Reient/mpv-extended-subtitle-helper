@@ -72,7 +72,7 @@ curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 irm https://tsune-reient.github.io/esh.ps1 | iex
 ```
 
-Installationsprogrammet finder din mpv-konfigurationsmappe (på Windows også en portabel udgave af mpv; er der flere, bliver du bedt om at vælge), henter den nyeste version af ESH og installerer den. **Kør det igen for at opdatere**; dine indstillinger bevares (nye tilføjes kun efter at have spurgt). Installationsprogrammet bruger systemets sprog (alle menusprog understøttes) og fortæller, hvilke valgfrie programmer der mangler, og hvordan de installeres. Du kan også opdatere fra afspilleren: **Alt+m, Opdatering**. Med `--check` (Windows: `-Check`) søges kun efter opdateringer. Mere i [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-da).
+Installationsprogrammet finder din mpv-konfigurationsmappe (på Windows også en portabel udgave af mpv; er der flere, bliver du bedt om at vælge), henter den nyeste version af ESH og installerer den. **Kør det igen for at opdatere**; installationsprogrammet opdaterer esh.conf og bevarer dine eksisterende indstillingsværdier. Det tilbyder en sikkerhedskopi, før filen genopbygges, da egne kommentarer og forældede indstillinger fjernes. Installationsprogrammet bruger systemets sprog (alle menusprog understøttes) og fortæller, hvilke valgfrie programmer der mangler, og hvordan de installeres. Du kan også opdatere fra afspilleren: **Alt+m, Opdatering**. Med `--check` (Windows: `-Check`) søges kun efter opdateringer. Mere i [Installation](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-da).
 
 <details>
 <summary><b>Manuel installation</b></summary>

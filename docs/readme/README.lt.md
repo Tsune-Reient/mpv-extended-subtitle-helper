@@ -69,7 +69,7 @@ curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 irm https://tsune-reient.github.io/esh.ps1 | iex
 ```
 
-Diegimo programa randa mpv nustatymų aplanką (Windows sistemoje ir nešiojamąjį mpv; jei jų keli, paklausia), atsisiunčia naujausią ESH ir įdiegia. **Norėdami atnaujinti, paleiskite ją dar kartą**; nustatymai išlieka (nauji pridedami tik paklausus). Diegimo programa naudoja jūsų sistemos kalbą (palaikomos visos meniu kalbos) ir praneša, kurių pasirenkamų programų trūksta ir kaip jas įdiegti. Atnaujinti galima ir iš grotuvo: **Alt+m, Atnaujinimas**. Su `--check` (Windows: `-Check`) tik tikrinami atnaujinimai. Daugiau: [Diegimas](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-lt).
+Diegimo programa randa mpv nustatymų aplanką (Windows sistemoje ir nešiojamąjį mpv; jei jų keli, paklausia), atsisiunčia naujausią ESH ir įdiegia. **Norėdami atnaujinti, paleiskite ją dar kartą**; diegimo programa atnaujina esh.conf išsaugodama esamas nustatymų reikšmes. Prieš iš naujo sukurdama failą ji pasiūlo padaryti atsarginę kopiją, nes jūsų komentarai ir pasenę nustatymai pašalinami. Diegimo programa naudoja jūsų sistemos kalbą (palaikomos visos meniu kalbos) ir praneša, kurių pasirenkamų programų trūksta ir kaip jas įdiegti. Atnaujinti galima ir iš grotuvo: **Alt+m, Atnaujinimas**. Su `--check` (Windows: `-Check`) tik tikrinami atnaujinimai. Daugiau: [Diegimas](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-lt).
 
 <details>
 <summary><b>Diegimas rankiniu būdu</b></summary>

@@ -5,10 +5,9 @@
 #   Only check:         ./install-linux-macos.sh --check
 #
 # It lists the mpv config folders it finds, lets you choose one, downloads the newest ESH from the repository
-# and copies it there. It asks before every step that changes, replaces or creates something of yours.
-# Run it again at any time to update. Your settings (script-opts/esh.conf) are never overwritten
-# unless you ask for it with --overwrite-config. When an update changes the settings file, it offers to
-# rebuild your esh.conf in the new layout, keeping your values.
+# and copies it there. Run it again at any time to update. It asks before replacing scripts or creating
+# a new config. An existing esh.conf is brought up to date automatically, keeping your values and offering
+# a backup before rebuilding it; --overwrite-config resets it to the defaults.
 #
 # Options:
 #   --path DIR          install into this mpv config folder (skips the detection)
@@ -29,7 +28,7 @@ REF="${ESH_REF:-}"
 [ "$REF" != release ] || REF=""    # ("release": the latest release, as with no --ref)
 TRACK=""                            # what .esh-version follows: "release", or the --ref
 
-TARGET_ARG=""; CHECK=""; YES=""; FORCE=""; OVERWRITE_CONF=""; NO_GIT=""; NO_BACKUP=""; DEPS_ONLY=""; UI_LANG=""
+TARGET_ARG=""; CHECK=""; YES=""; FORCE=""; OVERWRITE_CONF=""; NO_GIT=""; NO_MERGE=""; NO_BACKUP=""; DEPS_ONLY=""; UI_LANG=""
 
 if [ -t 1 ]; then
     BOLD=$'\033[1m'; GREEN=$'\033[32m'; YELLOW=$'\033[33m'; RED=$'\033[31m'; DIM=$'\033[2m'; RESET=$'\033[0m'
@@ -58,6 +57,7 @@ while [ $# -gt 0 ]; do
         --force)            FORCE=1; shift ;;
         --overwrite-config) OVERWRITE_CONF=1; shift ;;
         --no-git)           NO_GIT=1; shift ;;
+        --no-merge-config)  NO_MERGE=1; shift ;; # legacy Update menu: leave the old config untouched
         --no-backup)        NO_BACKUP=1; shift ;;
         --deps)             DEPS_ONLY=1; shift ;;
         -h|--help)          usage; exit 0 ;;
@@ -660,6 +660,7 @@ names_of() {                         # names_of KIND REPORT -> COUNT and SHOWN (
 merge_config() {                     # merge_config SHIPPED_CONF USER_CONF
     local shipped="$1" conf="$2" renames="$SRC/installer/renamed-settings.txt" new="$TMP/esh.conf.new"
     local report="$TMP/esh.conf.report" backup="" eol
+    if [ -n "$NO_MERGE" ]; then say "${DIM}$(t "Your settings in %s were kept." "$conf")${RESET}"; return 0; fi
     [ -f "$renames" ] || renames=/dev/null
     eol=$'\n'; if grep -q $'\r' "$conf" 2>/dev/null; then eol=$'\r\n'; fi
     : > "$report"

@@ -192,17 +192,16 @@ function update.check(done, quiet)
     state.installed = info
     state.message, state.bad = nil, false
     if not info or not info.repo or info.repo == "" then done(); return end
-    state.busy = "check"
+    state.busy, state.quiet = "check", quiet
     local released = info.ref == "release"
     local function finish(commit, err)
         if commit then state.latest = commit
         elseif not quiet then state.message, state.bad = err or tr("Could not ask the repository."), true end
         local function complete()
-            state.busy = nil
-            done()
             -- (the Update page was opened while the check at start was still running)
             local redraw = state.redraw
-            state.redraw = nil
+            state.busy, state.quiet, state.redraw = nil, nil, nil
+            done()
             if redraw then redraw() end
         end
         if quiet then complete() else check_programs(info, complete) end
@@ -325,7 +324,7 @@ function update.rows(reopen, alive)
         elseif state.message and not runtime.menu_open then mp.osd_message(state.message, 8) end
     end
     if not state.finished then state.installed = read_installed() end
-    if state.busy == "check" then state.redraw = function() refresh("update_check") end end
+    if state.busy == "check" and state.quiet then state.redraw = function() refresh("update_check") end end
     local info = state.installed
 
     if not info then

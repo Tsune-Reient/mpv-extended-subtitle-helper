@@ -72,7 +72,7 @@ curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 irm https://tsune-reient.github.io/esh.ps1 | iex
 ```
 
-Trình cài đặt tìm thư mục cấu hình mpv (kể cả bản portable trên Windows, và hỏi bạn nếu tìm thấy nhiều thư mục), tải phiên bản ESH mới nhất rồi cài đặt. **Bạn có thể chạy lại bất cứ lúc nào để cập nhật**; các cài đặt hiện tại được giữ nguyên (mục cài đặt mới chỉ được thêm sau khi hỏi). Trình cài đặt sử dụng ngôn ngữ hệ thống của bạn (hỗ trợ tất cả ngôn ngữ trong menu), đồng thời cho biết các chương trình tùy chọn còn thiếu và cách cài đặt. Bạn cũng có thể cập nhật từ trình phát: **Alt+m, Cập nhật**. Thêm `--check` (Windows: `-Check`) để chỉ kiểm tra cập nhật. Xem thêm tại [Cài đặt](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-vi).
+Trình cài đặt tìm thư mục cấu hình mpv (kể cả bản portable trên Windows, và hỏi bạn nếu tìm thấy nhiều thư mục), tải phiên bản ESH mới nhất rồi cài đặt. **Bạn có thể chạy lại bất cứ lúc nào để cập nhật**; trình cài đặt cập nhật cấu trúc esh.conf nhưng vẫn giữ các giá trị cài đặt hiện có. Vì chú thích tự viết và cài đặt lỗi thời sẽ bị xóa, trình cài đặt sẽ hỏi có muốn sao lưu trước khi tạo lại tệp hay không. Trình cài đặt sử dụng ngôn ngữ hệ thống của bạn (hỗ trợ tất cả ngôn ngữ trong menu), đồng thời cho biết các chương trình tùy chọn còn thiếu và cách cài đặt. Bạn cũng có thể cập nhật từ trình phát: **Alt+m, Cập nhật**. Thêm `--check` (Windows: `-Check`) để chỉ kiểm tra cập nhật. Xem thêm tại [Cài đặt](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-vi).
 
 <details>
 <summary><b>Cài thủ công</b></summary>

@@ -71,7 +71,7 @@ curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 irm https://tsune-reient.github.io/esh.ps1 | iex
 ```
 
-Instalátor najde konfigurační složku mpv (ve Windows i přenosné mpv; je-li jich víc, zeptá se), stáhne nejnovější verzi ESH a nainstaluje ji. **Chcete-li ESH aktualizovat, kdykoli znovu spusťte instalátor**; nastavení zůstanou (nová se přidají až po dotazu). Používá jazyk vašeho systému (podporuje všechny jazyky nabídky), oznámí, které volitelné programy chybí, a poradí, jak je nainstalovat. Aktualizovat lze i z přehrávače: **Alt+m, Aktualizace**. S `--check` (Windows: `-Check`) instalátor jen zkontroluje aktualizace. Více v návodu [Instalace](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-cs).
+Instalátor najde konfigurační složku mpv (ve Windows i přenosné mpv; je-li jich víc, zeptá se), stáhne nejnovější verzi ESH a nainstaluje ji. **Chcete-li ESH aktualizovat, kdykoli znovu spusťte instalátor**; instalátor aktualizuje strukturu esh.conf a zachová stávající hodnoty nastavení. Před vytvořením souboru znovu nabídne zálohu, protože vlastní komentáře a zastaralá nastavení se odstraní. Používá jazyk vašeho systému (podporuje všechny jazyky nabídky), oznámí, které volitelné programy chybí, a poradí, jak je nainstalovat. Aktualizovat lze i z přehrávače: **Alt+m, Aktualizace**. S `--check` (Windows: `-Check`) instalátor jen zkontroluje aktualizace. Více v návodu [Instalace](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-cs).
 
 <details>
 <summary><b>Ruční instalace</b></summary>

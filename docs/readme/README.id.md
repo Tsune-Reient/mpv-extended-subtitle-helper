@@ -72,7 +72,7 @@ curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 irm https://tsune-reient.github.io/esh.ps1 | iex
 ```
 
-Penginstal mencari folder konfigurasi mpv (termasuk mpv portabel di Windows, dan menanyakan pilihan Anda jika ada beberapa folder), mengunduh ESH terbaru, lalu memasangnya. **Jalankan lagi kapan saja untuk memperbarui**; pengaturan Anda tetap dipertahankan (pengaturan baru hanya ditambahkan setelah meminta persetujuan). Penginstal menggunakan bahasa sistem Anda (semua bahasa menu didukung), memberi tahu program opsional yang belum tersedia dan cara memasangnya. Bisa juga memperbarui dari pemutar: **Alt+m, Pembaruan**. Dengan `--check` (Windows: `-Check`) hanya memeriksa pembaruan. Selengkapnya di [Instalasi](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-id).
+Penginstal mencari folder konfigurasi mpv (termasuk mpv portabel di Windows, dan menanyakan pilihan Anda jika ada beberapa folder), mengunduh ESH terbaru, lalu memasangnya. **Jalankan lagi kapan saja untuk memperbarui**; penginstal menyesuaikan esh.conf dengan versi terbaru sambil mempertahankan nilai pengaturan Anda yang sudah ada. Sebelum membuat ulang berkas, penginstal menawarkan cadangan karena komentar buatan Anda dan pengaturan usang akan dihapus. Penginstal menggunakan bahasa sistem Anda (semua bahasa menu didukung), memberi tahu program opsional yang belum tersedia dan cara memasangnya. Bisa juga memperbarui dari pemutar: **Alt+m, Pembaruan**. Dengan `--check` (Windows: `-Check`) hanya memeriksa pembaruan. Selengkapnya di [Instalasi](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-id).
 
 <details>
 <summary><b>Pasang manual</b></summary>

@@ -71,7 +71,7 @@ curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 irm https://tsune-reient.github.io/esh.ps1 | iex
 ```
 
-Asennusohjelma löytää mpv:n asetuskansion (Windowsissa myös siirrettävän mpv:n; jos niitä on useita, se kysyy), lataa uusimman ESH-version ja asentaa sen. **Päivitä suorittamalla asennusohjelma uudelleen milloin tahansa**; asetuksesi säilyvät (uudet asetukset lisätään vasta kysymisen jälkeen). Asennusohjelma käyttää järjestelmäsi kieltä (se tukee kaikkia valikon kieliä) ja kertoo, mitä valinnaisia ohjelmia puuttuu ja miten ne asennetaan. Päivittää voi myös soittimesta: **Alt+m, Päivitys**. Valitsimella `--check` (Windows: `-Check`) vain tarkistetaan päivitykset. Lisää: [Asennus](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-fi).
+Asennusohjelma löytää mpv:n asetuskansion (Windowsissa myös siirrettävän mpv:n; jos niitä on useita, se kysyy), lataa uusimman ESH-version ja asentaa sen. **Päivitä suorittamalla asennusohjelma uudelleen milloin tahansa**; asennusohjelma päivittää esh.conf-tiedoston ja säilyttää nykyiset asetusarvosi. Se tarjoaa varmuuskopiota ennen tiedoston uudelleenrakentamista, koska omat kommentit ja vanhentuneet asetukset poistetaan. Asennusohjelma käyttää järjestelmäsi kieltä (se tukee kaikkia valikon kieliä) ja kertoo, mitä valinnaisia ohjelmia puuttuu ja miten ne asennetaan. Päivittää voi myös soittimesta: **Alt+m, Päivitys**. Valitsimella `--check` (Windows: `-Check`) vain tarkistetaan päivitykset. Lisää: [Asennus](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-fi).
 
 <details>
 <summary><b>Asennus käsin</b></summary>

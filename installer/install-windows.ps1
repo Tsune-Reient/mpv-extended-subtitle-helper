@@ -5,10 +5,10 @@
 .DESCRIPTION
   Lists the mpv config folders it finds (the standard one in %APPDATA%, and a portable_config folder next
   to mpv.exe) and lets you choose one, or name your portable mpv.exe yourself. Then it downloads the newest
-  ESH from the repository and copies it there. It asks before every step that changes, replaces or creates
-  something of yours (-Yes: never). Run it again at any time to update. Your settings (script-opts\esh.conf) are never overwritten unless you use -OverwriteConfig.
-  When an update changes the settings file, it offers to rebuild your esh.conf in the new layout,
-  keeping your values.
+  ESH from the repository and copies it there. Run it again at any time to update. It asks before
+  replacing scripts or creating a new config (-Yes: never). An existing esh.conf is brought up to date
+  automatically, keeping your values and offering a backup before rebuilding it; -OverwriteConfig resets
+  it to the defaults.
 
   Easiest: double-click install-windows.bat (it starts this file).
 
@@ -42,6 +42,7 @@ param(
     [switch]$Yes,
     [switch]$Force,
     [switch]$OverwriteConfig,
+    [Parameter(DontShow = $true)][switch]$NoMergeConfig, # legacy Update menu: leave the old config untouched
     [switch]$NoBackup,
     [string]$Lang,
     [switch]$Deps,
@@ -740,6 +741,7 @@ function Show-Settings([string]$message, $names) {
 }
 
 function Merge-Config([string]$shipped, [string]$conf) {
+    if ($NoMergeConfig) { Write-Host (T 'Your settings in %s were kept.' $conf) -ForegroundColor DarkGray; return }
     $r = Get-UpdatedSettings $conf $shipped (Join-All @($script:Src, 'installer', 'renamed-settings.txt'))
     if (-not $r.Changed) { Write-Host (T 'Your settings in %s were kept.' $conf) -ForegroundColor DarkGray; return }
     Say ''

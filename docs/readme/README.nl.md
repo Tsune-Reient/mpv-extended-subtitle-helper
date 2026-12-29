@@ -72,7 +72,7 @@ curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 irm https://tsune-reient.github.io/esh.ps1 | iex
 ```
 
-Het installatieprogramma vindt je mpv-configuratiemap (op Windows ook een portable versie van mpv; als er meerdere zijn, vraagt het welke je wilt gebruiken), downloadt de nieuwste ESH en installeert die. **Voer het opnieuw uit om bij te werken**; je instellingen blijven behouden (nieuwe worden pas na een vraag toegevoegd). Het gebruikt de taal van je systeem (alle menutalen) en meldt welke optionele programma’s ontbreken en hoe je ze installeert. Bijwerken kan ook vanuit de speler: **Alt+m, Bijwerken**. Met `--check` (Windows: `-Check`) wordt alleen op updates gecontroleerd. Meer in [Installatie](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-nl).
+Het installatieprogramma vindt je mpv-configuratiemap (op Windows ook een portable versie van mpv; als er meerdere zijn, vraagt het welke je wilt gebruiken), downloadt de nieuwste ESH en installeert die. **Voer het opnieuw uit om bij te werken**; het installatieprogramma brengt esh.conf up-to-date en behoudt je bestaande instellingswaarden. Voordat het bestand opnieuw wordt opgebouwd, biedt het een reservekopie aan, omdat eigen opmerkingen en verouderde instellingen worden verwijderd. Het gebruikt de taal van je systeem (alle menutalen) en meldt welke optionele programma’s ontbreken en hoe je ze installeert. Bijwerken kan ook vanuit de speler: **Alt+m, Bijwerken**. Met `--check` (Windows: `-Check`) wordt alleen op updates gecontroleerd. Meer in [Installatie](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-nl).
 
 <details>
 <summary><b>Handmatig installeren</b></summary>

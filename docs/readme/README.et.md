@@ -72,7 +72,7 @@ curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 irm https://tsune-reient.github.io/esh.ps1 | iex
 ```
 
-Paigaldaja leiab mpv seadete kausta (Windowsis ka portatiivse mpv seadete kausta; mitme korral küsib, millist kasutada), laadib alla ESH-i uusima versiooni ja paigaldab selle. **Uuendamiseks käivita see uuesti**; seaded jäävad alles (uued lisatakse alles pärast küsimist). Paigaldaja kasutab sinu süsteemi keelt (toetatud on kõik menüü keeled) ja teatab, millised valikulised programmid puuduvad ning kuidas neid paigaldada. Uuendada saab ka pleierist: **Alt+m, Uuendamine**. Võtmega `--check` (Windows: `-Check`) otsitakse ainult uuendusi. Lähemalt: [Paigaldamine](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-et).
+Paigaldaja leiab mpv seadete kausta (Windowsis ka portatiivse mpv seadete kausta; mitme korral küsib, millist kasutada), laadib alla ESH-i uusima versiooni ja paigaldab selle. **Uuendamiseks käivita see uuesti**; paigaldaja ajakohastab esh.conf-faili ja säilitab olemasolevate seadete väärtused. Enne faili uuesti koostamist pakub see varukoopia salvestamist, sest enda lisatud kommentaarid ja vananenud seaded eemaldatakse. Paigaldaja kasutab sinu süsteemi keelt (toetatud on kõik menüü keeled) ja teatab, millised valikulised programmid puuduvad ning kuidas neid paigaldada. Uuendada saab ka pleierist: **Alt+m, Uuendamine**. Võtmega `--check` (Windows: `-Check`) otsitakse ainult uuendusi. Lähemalt: [Paigaldamine](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-et).
 
 <details>
 <summary><b>Käsitsi paigaldamine</b></summary>

@@ -108,6 +108,21 @@ class InstallTests:
         self.assertEqual(len(backups), 1)
         self.assertEqual([f for f in os.listdir(self.mpv) if f.startswith(".esh-")], [])
 
+    def test_legacy_update_keeps_entire_config(self):
+        self.assertEqual(self.run_installer("yes", "path")[0], 0)
+        mine = read(self.conf) + "# my custom comment\n"
+        with open(self.conf, "w", encoding="utf-8") as f:
+            f.write(mine)
+        with open(os.path.join(self.repo, "scripts", "esh", "new.txt"), "w") as f:
+            f.write("new version")
+        self.commit()
+        self.git("tag", "v1.0.10")
+        code, out = self.run_installer("yes", "path", "legacy_keep")
+        self.assertEqual(code, 0, out)
+        self.assertEqual(read(self.conf), mine)
+        self.assertEqual(read(os.path.join(self.mpv, "scripts", "esh", "new.txt")), "new version")
+        self.assertFalse(any(".bak." in name for name in os.listdir(os.path.dirname(self.conf))))
+
     def test_renamed_obsolete_and_extra_settings(self):
         self.assertEqual(self.run_installer("yes", "path")[0], 0)
         shipped = read(self.conf)
@@ -176,7 +191,7 @@ class InstallTests:
 class BashTests(InstallTests, unittest.TestCase):
     def command(self, *args):
         options = {"check": ["--check"], "yes": ["--yes"], "path": ["--path", self.mpv], "ja": ["--lang", "ja"],
-                   "force": ["--force"], "deps": ["--deps"], "overwrite": ["--overwrite-config"]}
+                   "force": ["--force"], "deps": ["--deps"], "overwrite": ["--overwrite-config"], "legacy_keep": ["--no-merge-config"]}
         return ["bash", BASH] + [x for a in args for x in options[a]]
 
     @unittest.skipUnless(os.uname().sysname == "Linux", "uses a pretend pacman")
@@ -221,7 +236,7 @@ class BashTests(InstallTests, unittest.TestCase):
 class PowerShellTests(InstallTests, unittest.TestCase):
     def command(self, *args):
         options = {"check": ["-Check"], "yes": ["-Yes"], "path": ["-Path", self.mpv], "ja": ["-Lang", "ja"],
-                   "force": ["-Force"], "overwrite": ["-OverwriteConfig"]}
+                   "force": ["-Force"], "overwrite": ["-OverwriteConfig"], "legacy_keep": ["-NoMergeConfig"]}
         return ["pwsh", "-NoProfile", "-File", PWSH] + [x for a in args for x in options[a]]
 
     def answer(self, answers, *args):
@@ -298,6 +313,63 @@ for _, r in ipairs(rows()) do print(r.text) end
 run("update_programs_install")
 for _, r in ipairs(rows()) do if r.id == "update_status" then print(r.text) end end
 """
+
+    def test_startup_and_manual_update_focus(self):
+        lua = r"""
+local root = arg[1]
+local old, new = string.rep("a", 40), string.rep("b", 40)
+local function fixture(menu_open)
+    local calls, notices, focus = {}, {}, {}
+    local shared = {state = {menu_open = menu_open}, options = {ui_language = "en"},
+        feature = {tr = function(s) return s end, trf = string.format},
+        sys = {windows = false, process = function(args) return args end},
+        trim = function(s) return s:match("^%s*(.-)%s*$") end, curl_failure = function() return "failed" end,
+        read = function() return "repo=https://github.com/o/r\ncommit=" .. old .. "\nref=release\nversion=v1.3.0\n" end,
+        mp = {command_native_async = function(args, done) calls[#calls+1] = {args, done} end,
+              osd_message = function(s) notices[#notices+1] = s end}}
+    assert(loadfile(root .. "/scripts/esh/modules/update.lua"))(shared)
+    local update = shared.feature.update
+    local function reopen(id)
+        focus[#focus+1] = id
+        update.rows(reopen, function() return true end)
+    end
+    local function answer(commit)
+        calls[1][2](true, {status=0, stdout="\n200 https://github.com/o/r/releases/tag/v1.3.1"})
+        calls[2][2](true, {status=0, stdout=commit .. "\n200 https://api.github.com/"})
+    end
+    return update, calls, notices, focus, reopen, answer
+end
+-- Quiet startup check does not launch the installer or show an error/current-version notice.
+local u, calls, notices, focus, reopen, answer = fixture(false)
+u.check_at_start(); answer(new)
+assert(#calls == 2 and #notices == 1 and notices[1]:find("v1.3.1", 1, true))
+u, calls, notices, focus, reopen, answer = fixture(false)
+u.check_at_start(); answer(old); assert(#calls == 2 and #notices == 0)
+u, calls, notices, focus, reopen, answer = fixture(false)
+u.check_at_start(); calls[1][2](false, nil); assert(#calls == 1 and #notices == 0)
+-- A page opened during the startup check redraws when its answer arrives.
+u, calls, notices, focus, reopen, answer = fixture(true)
+u.check_at_start(); u.rows(reopen, function() return true end); answer(new)
+assert(#focus == 1 and #notices == 0 and #calls == 2)
+local found = false
+for _, row in ipairs(u.rows(reopen, function() return true end)) do if row.id == "update_apply" then found = true end end
+assert(found)
+-- A normal check already owns the redraw; do not jump back after focusing Update ESH.
+u, calls, notices, focus, reopen, answer = fixture(true)
+for _, row in ipairs(u.rows(reopen, function() return true end)) do
+    if row.id == "update_check" then row.run() end
+end
+answer(new)
+assert(#calls == 3)
+calls[3][2](true, {status=0, stdout=""})
+assert(table.concat(focus, ",") == "update_check,update_apply", table.concat(focus, ","))
+"""
+        with tempfile.TemporaryDirectory() as folder:
+            script = os.path.join(folder, "check.lua")
+            with open(script, "w", encoding="utf-8") as f:
+                f.write(lua)
+            result = subprocess.run([shutil.which("lua"), script, ROOT], capture_output=True, text=True, timeout=30)
+            self.assertEqual(result.returncode, 0, result.stderr)
 
     def test_missing_programs(self):
         with tempfile.TemporaryDirectory() as folder:
