@@ -56,6 +56,14 @@ class WikiReviewTests(unittest.TestCase):
             with self.subTest(bad=bad), self.assertRaises(ValueError):
                 wt.validate(self.src, bad, "ru")
 
+    def test_existing_anchor_and_display_examples(self):
+        src = '# Example\n\n`c (Cyrillic)`, Shift+letter, Ctrl+wheel. `https://example.test/a`\n'
+        tr = '<a name="example"></a>\n\n# Пример\n\n`c (кириллица)`, Shift+буква, Ctrl+колёсико. `https://example.test/a`:\n'
+        wt.validate(src, tr, "ru")
+        self.assertEqual(wt.with_anchors(tr, src).count('<a name="example"></a>'), 1)
+        with self.assertRaises(ValueError):
+            wt.validate(src, tr.replace("Shift+буква", "Shift+Alt"), "ru")
+
     def test_menu_tree_localization(self):
         src = "# Menu\n\n```\nTranslation settings\n├─ General\n└─ Save\n```\n"
         tr = "# Меню\n\n```\nНастройки перевода\n├─ Общие\n└─ Сохранить\n```\n"
