@@ -1,32 +1,93 @@
 name: Wiki translations
 on:
+  gollum:
+  workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/wiki-translations.yml']
-  workflow_dispatch:
+    paths: ['.github/workflows/wiki-translations.yml', 'tools/wiki_translate.py']
 permissions:
   contents: read
+concurrency:
+  group: wiki-translations
+  cancel-in-progress: false
+
 jobs:
-  test:
+  plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    outputs:
+      locales: ${{ steps.plan.outputs.locales }}
+      source: ${{ steps.plan.outputs.source }}
     steps:
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
         with:
-          python-version: '3.12'
-      - name: Check public wiki and translation model
+          persist-credentials: false
+      - id: plan
         run: |
           git clone --depth 1 "https://github.com/$GITHUB_REPOSITORY.wiki.git" wiki
-          ls wiki
+          echo "source=$(git -C wiki rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          echo "locales=$(python3 tools/wiki_translate.py plan)" >> "$GITHUB_OUTPUT"
+
+  translate:
+    needs: plan
+    if: needs.plan.outputs.locales != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        lang: ${{ fromJSON(needs.plan.outputs.locales) }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Fetch public wiki and verified M2M100 weights
+        run: |
+          git clone --depth 1 "https://github.com/$GITHUB_REPOSITORY.wiki.git" wiki
+          test "$(git -C wiki rev-parse HEAD)" = "${{ needs.plan.outputs.source }}"
+          mkdir model
+          cd model
           pip install -q 'ctranslate2>=4.6,<5' sentencepiece opencc-python-reimplemented
           for file in config.json shared_vocabulary.json sentencepiece.bpe.model model.bin; do
             curl -fsSL --retry 3 "https://huggingface.co/mydubber-org/m2m100-418M-ct2-int8/resolve/71ff251591f41fa743595db5577a144460d77296/$file" -o "$file"
           done
           echo "590e9c7e229e84de8affe7b15487660a286d3d76e44a4ca10e33099b198d9a76  model.bin" | sha256sum -c
-          python - <<'PY'
-          import ctranslate2, sentencepiece
-          sp=sentencepiece.SentencePieceProcessor(model_file="sentencepiece.bpe.model")
-          tr=ctranslate2.Translator(".",device="cpu",compute_type="int8")
-          t=["__en__",*sp.encode("Translate subtitles while watching a video.",out_type=str),"</s>"]
-          print(sp.decode(tr.translate_batch([t],target_prefix=[["__ru__"]])[0].hypotheses[0][1:]))
-          PY
+      - name: Translate changed guides and check Markdown
+        run: python tools/wiki_translate.py "${{ matrix.lang }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wiki-${{ matrix.lang }}
+          path: generated/*.md
+          if-no-files-found: error
+          retention-days: 2
+
+  publish:
+    needs: [plan, translate]
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: wiki-*
+          merge-multiple: true
+          path: generated
+      - name: Check revision and assemble translations
+        run: |
+          git clone --depth 1 "https://github.com/$GITHUB_REPOSITORY.wiki.git" wiki
+          test "$(git -C wiki rev-parse HEAD)" = "${{ needs.plan.outputs.source }}"
+          python3 tools/wiki_translate.py publish
+          cd wiki
+          git add -- '*.md'
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Sync ESH wiki translations with English guides'
+      - name: Publish without overwriting concurrent edits
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git -C wiki -c credential.helper='!gh auth git-credential' push origin HEAD
+
