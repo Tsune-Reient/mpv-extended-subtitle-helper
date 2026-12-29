@@ -27,7 +27,7 @@
 	"New settings that your esh.conf does not have yet: %s": "Uusia asetuksia, joita esh.conf-tiedostossasi ei vielä ole: %s",
 	"Renamed settings (your values are kept): %s": "Uudelleen nimetyt asetukset (arvosi säilyvät): %s",
 	"Obsolete settings that will be removed: %s": "Vanhentuneet asetukset, jotka poistetaan: %s",
-	"Update your esh.conf to match this version? Your values are kept, your own comments are not.": "Päivitetäänkö esh.conf tämän version mukaiseksi? Arvosi säilyvät, omat kommenttisi eivät.",
+	"Your values are kept, your own comments are not.": "Arvosi säilyvät, omat kommenttisi eivät.",
 	"esh.conf updated.": "esh.conf päivitettiin.",
 	"Save a backup copy of your esh.conf first?": "Tallennetaanko ensin varmuuskopio esh.conf-tiedostosta?",
 	"Backup saved: %s": "Varmuuskopio tallennettu: %s",

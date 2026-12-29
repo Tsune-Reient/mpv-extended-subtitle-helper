@@ -27,7 +27,7 @@
 	"New settings that your esh.conf does not have yet: %s": "การตั้งค่าใหม่ที่ esh.conf ของคุณยังไม่มี: %s",
 	"Renamed settings (your values are kept): %s": "การตั้งค่าที่เปลี่ยนชื่อ (ค่าของคุณยังอยู่): %s",
 	"Obsolete settings that will be removed: %s": "การตั้งค่าที่เลิกใช้และจะถูกลบ: %s",
-	"Update your esh.conf to match this version? Your values are kept, your own comments are not.": "อัปเดต esh.conf ของคุณให้ตรงกับเวอร์ชันนี้ไหม ค่าของคุณยังอยู่ แต่ความคิดเห็นที่คุณเขียนเองจะหายไป",
+	"Your values are kept, your own comments are not.": "ค่าของคุณยังอยู่ แต่ความคิดเห็นที่คุณเขียนเองจะหายไป",
 	"esh.conf updated.": "อัปเดต esh.conf แล้ว",
 	"Save a backup copy of your esh.conf first?": "บันทึกสำเนาสำรองของ esh.conf ก่อนหรือไม่?",
 	"Backup saved: %s": "บันทึกสำเนาสำรองแล้ว: %s",

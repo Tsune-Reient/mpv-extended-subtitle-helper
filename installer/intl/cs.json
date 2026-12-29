@@ -27,7 +27,7 @@
 	"New settings that your esh.conf does not have yet: %s": "Nová nastavení, která ve vašem esh.conf ještě nejsou: %s",
 	"Renamed settings (your values are kept): %s": "Přejmenovaná nastavení (vaše hodnoty zůstanou): %s",
 	"Obsolete settings that will be removed: %s": "Zastaralá nastavení, která budou odstraněna: %s",
-	"Update your esh.conf to match this version? Your values are kept, your own comments are not.": "Upravit váš esh.conf podle této verze? Vaše hodnoty zůstanou, vaše vlastní komentáře ne.",
+	"Your values are kept, your own comments are not.": "Vaše hodnoty zůstanou, vaše vlastní komentáře ne.",
 	"esh.conf updated.": "esh.conf byl aktualizován.",
 	"Save a backup copy of your esh.conf first?": "Uložit nejdřív zálohu esh.conf?",
 	"Backup saved: %s": "Záloha uložena: %s",

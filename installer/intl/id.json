@@ -27,7 +27,7 @@
 	"New settings that your esh.conf does not have yet: %s": "Pengaturan baru yang belum ada di esh.conf Anda: %s",
 	"Renamed settings (your values are kept): %s": "Pengaturan yang berganti nama (nilai Anda tetap): %s",
 	"Obsolete settings that will be removed: %s": "Pengaturan usang yang akan dihapus: %s",
-	"Update your esh.conf to match this version? Your values are kept, your own comments are not.": "Perbarui esh.conf Anda sesuai versi ini? Nilai Anda tetap, komentar Anda sendiri tidak.",
+	"Your values are kept, your own comments are not.": "Nilai Anda tetap, komentar Anda sendiri tidak.",
 	"esh.conf updated.": "esh.conf diperbarui.",
 	"Save a backup copy of your esh.conf first?": "Simpan dulu cadangan esh.conf Anda?",
 	"Backup saved: %s": "Cadangan disimpan: %s",

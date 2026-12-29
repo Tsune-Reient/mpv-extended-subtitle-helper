@@ -27,7 +27,7 @@
 	"New settings that your esh.conf does not have yet: %s": "Νέες ρυθμίσεις που δεν υπάρχουν ακόμη στο esh.conf σας: %s",
 	"Renamed settings (your values are kept): %s": "Ρυθμίσεις που μετονομάστηκαν (οι τιμές σας διατηρούνται): %s",
 	"Obsolete settings that will be removed: %s": "Παρωχημένες ρυθμίσεις που θα αφαιρεθούν: %s",
-	"Update your esh.conf to match this version? Your values are kept, your own comments are not.": "Να ενημερωθεί το esh.conf για αυτή την έκδοση; Οι τιμές σας διατηρούνται, τα δικά σας σχόλια όχι.",
+	"Your values are kept, your own comments are not.": "Οι τιμές σας διατηρούνται, τα δικά σας σχόλια όχι.",
 	"esh.conf updated.": "Το esh.conf ενημερώθηκε.",
 	"Save a backup copy of your esh.conf first?": "Να αποθηκευτεί πρώτα αντίγραφο ασφαλείας του esh.conf;",
 	"Backup saved: %s": "Το αντίγραφο ασφαλείας αποθηκεύτηκε: %s",
