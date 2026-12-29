@@ -184,8 +184,9 @@ local function install_programs(info, done)
 end
 
 -- Asks the repository for the newest release (or the newest commit of the --ref the installer was given).
--- done() is called once, on the main thread.
-function update.check(done)
+-- done() is called once, on the main thread. `quiet` (the check at start): only the version is asked for, the
+-- installer is not downloaded to look for programs, and a failure is not reported.
+function update.check(done, quiet)
     if state.busy then return end
     local info = read_installed()
     state.installed = info
@@ -195,8 +196,16 @@ function update.check(done)
     local released = info.ref == "release"
     local function finish(commit, err)
         if commit then state.latest = commit
-        else state.message, state.bad = err or tr("Could not ask the repository."), true end
-        check_programs(info, function() state.busy = nil; done() end)
+        elseif not quiet then state.message, state.bad = err or tr("Could not ask the repository."), true end
+        local function complete()
+            state.busy = nil
+            done()
+            -- (the Update page was opened while the check at start was still running)
+            local redraw = state.redraw
+            state.redraw = nil
+            if redraw then redraw() end
+        end
+        if quiet then complete() else check_programs(info, complete) end
     end
     local owner, name = github_parts(info.repo)
     if owner then
@@ -254,9 +263,19 @@ function update.check(done)
     end
 end
 
--- Runs the installer of the repository on this config folder, without asking anything. `merge`: bring
--- esh.conf up to date (the installer saves a backup first); otherwise esh.conf is left alone.
-function update.run(merge, done)
+-- The optional check when mpv starts: says so on screen when there is a newer version, and nothing otherwise.
+function update.check_at_start()
+    update.check(function()
+        local info = state.installed
+        if state.latest and info and state.latest ~= info.commit and not runtime.menu_open then
+            mp.osd_message(trf("ESH %s is available. Update it in the settings menu, under Update.", latest_label(info)), 8)
+        end
+    end, true)
+end
+
+-- Runs the installer of the repository on this config folder, without asking anything. The installer brings
+-- esh.conf up to date and saves a backup first.
+function update.run(done)
     if state.busy then return end
     local info = read_installed()
     if not github_parts(info and info.repo) then
@@ -268,12 +287,11 @@ function update.run(merge, done)
     local ref = info.ref ~= "release" and info.ref or nil
     local unix_options = {"--yes", "--path", config_dir, "--repo", info.repo, "--lang", options.ui_language}
     if ref then unix_options[#unix_options + 1] = "--ref"; unix_options[#unix_options + 1] = ref end
-    if not merge then unix_options[#unix_options + 1] = "--no-merge-config" end
     -- (the installer of the version being installed)
     local args = installer_args(installer_url(info, ref or state.tag or "HEAD"),
         "-Yes -Path " .. powershell_quote(config_dir) .. " -Repo " .. powershell_quote(info.repo)
             .. " -Lang " .. powershell_quote(options.ui_language)
-            .. (ref and (" -Ref " .. powershell_quote(ref)) or "") .. (merge and "" or " -NoMergeConfig"),
+            .. (ref and (" -Ref " .. powershell_quote(ref)) or ""),
         unix_options)
     state.busy, state.message, state.bad = "update", nil, false
     mp.command_native_async(sys.process(args), function(success, result)
@@ -307,6 +325,7 @@ function update.rows(reopen, alive)
         elseif state.message and not runtime.menu_open then mp.osd_message(state.message, 8) end
     end
     if not state.finished then state.installed = read_installed() end
+    if state.busy == "check" then state.redraw = function() refresh("update_check") end end
     local info = state.installed
 
     if not info then
@@ -343,10 +362,7 @@ function update.rows(reopen, alive)
         end}
         if available then
             rows[#rows + 1] = {id = "update_apply", text = tr("Update ESH"),
-                detail = tr("esh.conf is updated to match the new version; a backup is saved first"),
-                run = function() update.run(true, function() refresh("update_quit") end); reopen("update_status") end}
-            rows[#rows + 1] = {id = "update_keep", text = tr("Update ESH, leave esh.conf alone"),
-                run = function() update.run(false, function() refresh("update_quit") end); reopen("update_status") end}
+                run = function() update.run(function() refresh("update_quit") end); reopen("update_status") end}
         end
     end
     if #programs > 0 then

@@ -100,6 +100,7 @@ local options = {
     slide_deadzone = 0.5,
     mymemory_email = "",
     curl_ssl_no_revoke = false,
+    update_check_on_start = false, -- ask the repository for a newer release when mpv starts
     context = true,
     -- Preloading (LLM service, Auto-translation): translate this many lines ahead, this many requests at once
     auto_preload = 6,
@@ -4961,6 +4962,15 @@ for _, action in ipairs({"toggle", "open", "close"}) do
     mp.register_script_message("subtitle-browser-" .. action, function() feature.subtitle_browser(action) end)
 end
 if options.subtitle_browser_auto_open then mp.add_timeout(0.3, function() feature.subtitle_browser("open") end) end
+
+-- Optional: a moment after mpv starts, ask whether there is a newer version (modules/update.lua).
+if options.update_check_on_start then
+    mp.add_timeout(3, function()
+        if shared.restart_pending then return end
+        shared.need("update")
+        feature.update.check_at_start()
+    end)
+end
 
 -- First start: while the languages are not chosen, a welcome window asks for them. The video is paused
 -- at once, before anything is drawn, so nothing plays behind the window while it is being set up; it stays
