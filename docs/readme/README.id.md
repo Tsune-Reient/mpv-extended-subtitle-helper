@@ -65,6 +65,12 @@ Di Linux dan macOS, Anda juga dapat mengunduh dan menjalankan penginstal dengan 
 curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 ```
 
+**Windows (PowerShell):**
+
+```powershell
+irm https://tsune-reient.github.io/esh.ps1 | iex
+```
+
 Pemasang mencari folder konfigurasi mpv (di Windows juga mpv portabel; bertanya bila ada beberapa), mengunduh ESH terbaru, dan memasangnya. **Jalankan lagi untuk memperbarui**; pengaturan Anda dipertahankan (yang baru ditambahkan hanya setelah bertanya). Ia juga memberi tahu program opsional yang belum ada dan cara memasangnya. Bisa juga memperbarui dari pemutar: **Alt+m, Pembaruan**. Dengan `--check` (Windows: `-Check`) hanya memeriksa pembaruan. Selengkapnya di [Instalasi](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-id).
 
 <details>

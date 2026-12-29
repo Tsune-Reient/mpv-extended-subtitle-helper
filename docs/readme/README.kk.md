@@ -65,6 +65,12 @@ Linux және macOS жүйелерінде орнату бағдарламас�
 curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 ```
 
+**Windows (PowerShell):**
+
+```powershell
+irm https://tsune-reient.github.io/esh.ps1 | iex
+```
+
 Орнатқыш mpv баптау қалтасын табады (Windows-та портативті mpv-ді де; бірнешеу болса сұрайды), ең жаңа ESH-ті жүктеп орнатады. **Жаңарту үшін оны қайта іске қосыңыз**; баптауларыңыз сақталады (жаңалары сұрағаннан кейін ғана қосылады). Қай қосымша бағдарламалар жетіспейтінін және оларды қалай орнату керегін де айтады. Ойнатқыштан да жаңартуға болады: **Alt+m, Жаңарту**. `--check` (Windows: `-Check`) тек жаңартуды тексереді. Толығырақ: [Орнату](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-kk).
 
 <details>

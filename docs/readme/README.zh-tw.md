@@ -65,6 +65,12 @@
 curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 ```
 
+**Windows (PowerShell):**
+
+```powershell
+irm https://tsune-reient.github.io/esh.ps1 | iex
+```
+
 安裝程式會找到 mpv 設定資料夾（Windows 上包含可攜版 mpv；有多個時會詢問），下載最新的 ESH 並安裝。**再次執行即可更新**；你的設定會保留（新設定詢問後才加入）。它也會指出缺少哪些選用程式及安裝方法。也可在播放器中更新：**Alt+m，更新**。加上 `--check`（Windows：`-Check`）則只檢查更新。詳見 [安裝](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-zh-tw)。
 
 <details>

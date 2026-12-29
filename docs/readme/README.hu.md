@@ -65,6 +65,12 @@ Linuxon és macOS-en egyetlen terminálparanccsal is letöltheti és futtathatja
 curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 ```
 
+**Windows (PowerShell):**
+
+```powershell
+irm https://tsune-reient.github.io/esh.ps1 | iex
+```
+
 A telepítő megkeresi az mpv beállítómappáját (Windowson a hordozható mpv-t is; ha több van, megkérdezi), letölti a legújabb ESH-t és telepíti. **Frissítéshez futtasd újra**; a beállításaid megmaradnak (az újak csak kérdés után kerülnek be). Azt is megmondja, mely választható programok hiányoznak és hogyan telepíthetők. A lejátszóból is frissíthetsz: **Alt+m, Frissítés**. A `--check` (Windows: `-Check`) kapcsolóval csak frissítést keres. Bővebben: [Telepítés](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-hu).
 
 <details>

@@ -65,6 +65,12 @@
 curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 ```
 
+**Windows (PowerShell):**
+
+```powershell
+irm https://tsune-reient.github.io/esh.ps1 | iex
+```
+
 Το πρόγραμμα βρίσκει τον φάκελο ρυθμίσεων του mpv (στα Windows και φορητό mpv· αν είναι πολλοί, ρωτά), κατεβάζει το νεότερο ESH και το εγκαθιστά. **Εκτελέστε το ξανά για ενημέρωση**· οι ρυθμίσεις διατηρούνται (νέες προστίθενται μόνο αφού ρωτήσει). Λέει επίσης ποια προαιρετικά προγράμματα λείπουν και πώς εγκαθίστανται. Ενημέρωση γίνεται και από το mpv: **Alt+m, Ενημέρωση**. Με `--check` (Windows: `-Check`) μόνο ελέγχει. Περισσότερα στο [Εγκατάσταση](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-el).
 
 <details>

@@ -65,6 +65,12 @@
 curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 ```
 
+**Windows (PowerShell):**
+
+```powershell
+irm https://tsune-reient.github.io/esh.ps1 | iex
+```
+
 ตัวติดตั้งจะค้นหาโฟลเดอร์ตั้งค่า mpv (บน Windows รวมถึง mpv แบบพกพา หากมีหลายที่จะถาม) ดาวน์โหลด ESH ล่าสุดแล้วติดตั้ง **เรียกใช้อีกครั้งเพื่ออัปเดต** การตั้งค่าของคุณยังอยู่ (รายการใหม่จะเพิ่มหลังถามก่อนเท่านั้น) และยังบอกว่าโปรแกรมเสริมใดยังขาดและติดตั้งอย่างไร อัปเดตจากเครื่องเล่นได้ด้วย: **Alt+m, อัปเดต** เติม `--check` (Windows: `-Check`) เพื่อตรวจหาอัปเดตอย่างเดียว อ่านเพิ่มที่ [การติดตั้ง](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-th)
 
 <details>

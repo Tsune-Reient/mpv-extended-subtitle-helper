@@ -65,6 +65,12 @@
 curl -fsSL https://tsune-reient.github.io/esh.sh | bash
 ```
 
+**Windows (PowerShell):**
+
+```powershell
+irm https://tsune-reient.github.io/esh.ps1 | iex
+```
+
 Усталёўшчык знаходзіць папку налад mpv (у Windows таксама партатыўны mpv; калі іх некалькі, пытаецца), спампоўвае найноўшы ESH і ўсталёўвае яго. **Запусціце яго зноў, каб абнавіць**: налады захоўваюцца (новыя дадаюцца толькі пасля пытання). Ён таксама паведамляе, якіх неабавязковых праграм не хапае і як іх усталяваць. Абнавіцца можна і з плэера: **Alt+m, Абнаўленне**. З ключом `--check` (Windows: `-Check`) усталёўшчык толькі праверыць абнаўленні. Падрабязней у [Усталяванне](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-be).
 
 <details>
