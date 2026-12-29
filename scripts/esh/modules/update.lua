@@ -314,6 +314,74 @@ function update.run(done)
     end)
 end
 
+-- Find this standalone player, including portable Windows and bundled macOS installs. Never run
+-- the executable of a libmpv-based frontend as though it were the mpv command-line player.
+local function player_executable()
+    local utils = shared.utils
+    if sys.windows then
+        local path = sys.expand_path("~~exe_dir/mpv.exe")
+        local info = path and utils.file_info(path)
+        return info and info.is_file and path or nil
+    end
+    local pid = tostring(utils.getpid())
+    local result = sys.run(sys.macos and {"ps", "-p", pid, "-o", "comm="}
+        or {"readlink", "/proc/" .. pid .. "/exe"})
+    local path = result and trim(result.stdout or "") or ""
+    if path == "mpv" then return "mpv" end
+    if path:sub(1, 1) ~= "/" or path:match("[^/]+$") ~= "mpv" then return nil end
+    -- Launch the original AppImage instead of an executable on its temporary mount.
+    local image = os.getenv("APPIMAGE")
+    if not sys.macos and image and image:lower():match("/mpv[^/]*%.appimage$") then
+        local info = utils.file_info(image)
+        if info and info.is_file then return image end
+    end
+    return path
+end
+
+local function restart_player()
+    local executable = player_executable()
+    local config = sys.expand_path("~~/")
+    if not executable or not config then return false end
+    local args = {executable, "--config-dir=" .. config, "--terminal=no"}
+    local path = mp.get_property("path")
+    if path and path ~= "" then
+        -- stdin and file descriptors cannot be reopened by another process.
+        if path == "-" or path:match("^fd://") or path:match("^fdclose://") then return false end
+        local playlist = mp.get_property_native("playlist", {})
+        local pos = mp.get_property_number("playlist-playing-pos", mp.get_property_number("playlist-pos", -1))
+        local files = {}
+        if type(playlist) == "table" and playlist[pos + 1] then
+            for i, entry in ipairs(playlist) do
+                if type(entry.filename) ~= "string" or entry.filename == "" or entry.filename == "-"
+                    or entry.filename:match("^fd://") or entry.filename:match("^fdclose://") then
+                    files = {}; break
+                end
+                files[i] = entry.filename
+            end
+        end
+        if #files == 0 then files, pos = {path}, 0 else files[pos + 1] = path end
+        args[#args + 1] = "--playlist-start=" .. tostring(pos)
+        args[#args + 1] = "--shuffle=no" -- the playlist is already in its current order
+        args[#args + 1] = "--pause=" .. (mp.get_property_native("pause") and "yes" or "no")
+        args[#args + 1] = "--fullscreen=" .. (mp.get_property_native("fullscreen") and "yes" or "no")
+        -- mpv saves position and selected tracks before the replacement process opens the same file.
+        if mp.get_property_native("seekable") then
+            mp.command("write-watch-later-config")
+            args[#args + 1] = "--resume-playback=yes"
+        end
+        args[#args + 1] = "--" -- file names must never be treated as options, including names with spaces
+        for _, name in ipairs(files) do args[#args + 1] = name end
+    else
+        args[#args + 1] = "--idle=yes"
+        args[#args + 1] = "--force-window=yes"
+    end
+    -- Detach so the new player survives when this one closes. Keep the existing instance alive on failure.
+    local result = mp.command_native(sys.process(args, {detach = true, capture_stdout = false, capture_stderr = false}))
+    if not result or result.status ~= 0 then return false end
+    mp.command("quit")
+    return true
+end
+
 -- The rows of the page. reopen(id) redraws it; alive() tells
 -- whether the page is still the one on screen (an answer that arrives later must not bring the menu back).
 function update.rows(reopen, alive)
@@ -361,7 +429,7 @@ function update.rows(reopen, alive)
         end}
         if available then
             rows[#rows + 1] = {id = "update_apply", text = tr("Update ESH"),
-                run = function() update.run(function() refresh("update_quit") end); reopen("update_status") end}
+                run = function() update.run(function() refresh("update_restart") end); reopen("update_status") end}
         end
     end
     if #programs > 0 then
@@ -377,7 +445,12 @@ function update.rows(reopen, alive)
         end}
     end
     if state.finished then
-        rows[#rows + 1] = {id = "update_quit", text = tr("Quit mpv"), run = function() mp.command("quit") end}
+        rows[#rows + 1] = {id = "update_restart", text = tr("Restart mpv"), run = function()
+            if not restart_player() then
+                state.message, state.bad = tr("Could not restart mpv. Restart it manually."), true
+                reopen("update_restart")
+            end
+        end}
     end
     return rows
 end
