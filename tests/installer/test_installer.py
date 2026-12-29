@@ -371,6 +371,77 @@ assert(table.concat(focus, ",") == "update_check,update_apply", table.concat(foc
             result = subprocess.run([shutil.which("lua"), script, ROOT], capture_output=True, text=True, timeout=30)
             self.assertEqual(result.returncode, 0, result.stderr)
 
+    def test_restart_reopens_media_and_keeps_old_player_on_failure(self):
+        lua = r"""
+local root = arg[1]
+local old, new = string.rep("a", 40), string.rep("b", 40)
+local function fixture(path, entries, pos, platform, fails, missing)
+    local installed, calls, commands = old, {}, {}
+    local executable = platform == "windows" and "C:/My Player/mpv.exe"
+        or platform == "macos" and "/Applications/mpv.app/Contents/MacOS/mpv" or "/usr/bin/mpv"
+    local config = platform == "windows" and "C:/My Player/portable_config/" or "/tmp/config with spaces/"
+    local shared = {state = {}, options = {ui_language = "en"},
+        feature = {tr = function(s) return s end, trf = string.format},
+        trim = function(s) return s:match("^%s*(.-)%s*$") end, curl_failure = function() return "failed" end,
+        utils = {getpid = function() return 123 end, file_info = function() return not missing and {is_file=true} end},
+        sys = {windows = platform == "windows", macos = platform == "macos",
+            run = function(args) if not missing then return {stdout=executable .. "\n"} end end,
+            expand_path = function(p) if p == "~~exe_dir/mpv.exe" then return executable else return config end end,
+            process = function(args, extra) local request = extra or {}; request.args = args; request.name = "subprocess"; return request end},
+        read = function() return "repo=https://github.com/o/r\ncommit=" .. installed .. "\nref=release\n" end,
+        mp = {command_native_async = function(_, done) installed = new; done(true, {status=0, stdout="", stderr=""}) end,
+            command_native = function(command)
+                if command[1] == "expand-path" then return config end
+                calls[#calls+1] = command
+                return {status=fails and -1 or 0}
+            end,
+            get_property = function(k) if k == "path" then return path end end,
+            get_property_number = function(k) return pos end,
+            get_property_native = function(k)
+                if k == "playlist" then return entries elseif k == "pause" or k == "seekable" then return true end
+                return false
+            end,
+            command = function(cmd) commands[#commands+1] = cmd end}}
+    assert(loadfile(root .. "/scripts/esh/modules/update.lua"))(shared)
+    local update = shared.feature.update
+    update.run(function() end)
+    local function rows() return update.rows(function() end, function() return true end) end
+    assert(shared.restart_pending)
+    for _, row in ipairs(rows()) do if row.id == "update_restart" then assert(row.text == "Restart mpv"); row.run() end end
+    return calls, commands, rows, executable, config
+end
+local function has(args, value) for _, arg in ipairs(args) do if arg == value then return true end end return false end
+local file = "/tmp/日本語 video with spaces.mkv"
+local entries = {{filename="/tmp/previous.mkv"},{filename="different name.mkv"},{filename="--literal next.mkv"}}
+for _, platform in ipairs({"linux", "windows", "macos"}) do
+    local calls, commands, rows, executable, config = fixture(file, entries, 1, platform)
+    assert(#calls == 1 and calls[1].detach and not calls[1].capture_stdout and not calls[1].capture_stderr)
+    local args = calls[1].args
+    assert(args[1] == executable and has(args, "--config-dir=" .. config) and has(args,"--playlist-start=1"))
+    assert(has(args,"--resume-playback=yes") and has(args,"--pause=yes"))
+    assert(args[#args-3] == "--" and args[#args-2] == entries[1].filename and args[#args-1] == file and args[#args] == entries[3].filename)
+    assert(table.concat(commands, ",") == "write-watch-later-config,quit")
+end
+local calls, commands = fixture(nil, {}, -1, "linux")
+assert(#calls == 1 and has(calls[1].args,"--idle=yes") and has(calls[1].args,"--force-window=yes"))
+assert(#commands == 1 and commands[1] == "quit")
+local calls, commands, rows = fixture(file, entries, 1, "linux", true)
+assert(#calls == 1 and #commands == 1 and commands[1] == "write-watch-later-config")
+local error_shown = false
+for _, row in ipairs(rows()) do if row.id == "update_status" then error_shown = row.text:find("Could not restart mpv",1,true) ~= nil end end
+assert(error_shown)
+local calls, commands = fixture("-", {}, 0, "linux")
+assert(#calls == 0 and #commands == 0)
+local calls, commands = fixture(file, entries, 1, "linux", false, true)
+assert(#calls == 0 and #commands == 0)
+"""
+        with tempfile.TemporaryDirectory() as folder:
+            script = os.path.join(folder, "restart.lua")
+            with open(script, "w", encoding="utf-8") as f:
+                f.write(lua)
+            result = subprocess.run([shutil.which("lua"), script, ROOT], capture_output=True, text=True, timeout=30)
+            self.assertEqual(result.returncode, 0, result.stderr)
+
     def test_missing_programs(self):
         with tempfile.TemporaryDirectory() as folder:
             tools = os.path.join(folder, "bin")
