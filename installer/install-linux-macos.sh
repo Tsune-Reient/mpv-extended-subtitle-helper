@@ -138,10 +138,11 @@ lang_code() {
         pt-pt*)                           echo pt-pt ;;
         in|in-*)                          echo id ;;
         tl|tl-*)                          echo fil ;;
+        no|no-*)                          echo nb ;;
         *)
             l="${l%%-*}"
             case "$l" in
-                en|ar|be|bg|bn|cs|da|de|el|es|et|fa|fi|fil|fr|hi|hu|id|it|ja|kk|ko|lt|lv|ms|nl|pl|pt|ro|ru|sv|ta|th|tr|uk|ur|vi|zh) echo "$l" ;;
+                ar|be|bg|bn|cs|da|de|el|en|es|et|fa|fi|fil|fr|hi|hr|hu|hy|id|it|ja|ka|kk|ko|lt|lv|ms|nb|nl|pl|pt|ro|ru|sk|sl|sr|sv|ta|th|tr|uk|ur|uz|vi|zh) echo "$l" ;;
             esac ;;
     esac
 }
@@ -306,8 +307,8 @@ choose_target() {
 confirm_install() {                  # confirm_install TARGET   (asked before anything is downloaded or written)
     if [ -e "$1/scripts/esh" ]; then
         confirm "$(t "Replace %s with the new version? Changes you made to the files in it are lost." "$1/scripts/esh")"
-    elif [ -d "$1" ]; then confirm "$(t "Install ESH in this folder?")"
-    else confirm "$(t "Create this folder and install ESH in it?")"; fi
+    elif [ -d "$1" ]; then confirm "$(t "Install ESH in %s?" "${BOLD}$1${RESET}")"
+    else confirm "$(t "Create %s and install ESH there?" "${BOLD}$1${RESET}")"; fi
 }
 
 # ---- programs ESH can use ---------------------------------------------------------------------------
@@ -724,7 +725,7 @@ fi
 say "${BOLD}$(t "ESH installer")${RESET}"
 choose_target
 [ -n "$TARGET" ] || exit 1
-say "$(t "Installing into: %s" "${BOLD}$TARGET${RESET}")"
+[ -z "$YES" ] || say "$(t "Installing into: %s" "${BOLD}$TARGET${RESET}")"
 
 use_release
 remote="$(remote_commit)" || die "$(t "Could not reach the repository (%s). Check your internet connection." "$REPO_URL")"
@@ -732,7 +733,7 @@ local_c="$(esh_commit_in "$TARGET")"
 
 if [ -n "$local_c" ] && [ "$local_c" = "$remote" ] && [ -z "$FORCE" ] && [ -z "$OVERWRITE_CONF" ]; then
     shown="$(installed_label "$TARGET")"; [ "$TRACK" != release ] || shown="$REF"
-    ok "$(t "ESH is up to date (%s)." "$shown")"
+    ok "$TARGET: $(t "ESH is up to date (%s)." "$shown")"
     say ""
     report_dependencies
     offer_dependencies
@@ -752,5 +753,5 @@ say ""
 report_dependencies
 offer_dependencies
 say ""
-say "$(t "Start mpv. A welcome window asks for your languages the first time; %s opens the settings." "${BOLD}Alt+m${RESET}")"
-say "$(t "To update later, run this installer again.")"
+say "$(t "Start mpv. A welcome window asks for your languages the first time; %s opens the settings again." "${BOLD}Alt+m${RESET}")"
+say "$(t "To update later, use Update in the settings menu or run this installer again.")"

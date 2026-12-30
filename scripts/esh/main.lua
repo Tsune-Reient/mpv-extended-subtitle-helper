@@ -607,6 +607,7 @@ feature.interface_languages = {
     {"es", "Español"}, {"sv", "Svenska"}, {"th", "ไทย"}, {"tr", "Türkçe"}, {"uk", "Українська"},
     {"vi", "Tiếng Việt"},
     {"ar", "العربية"}, {"bn", "বাংলা"}, {"fa", "فارسی"}, {"fil", "Filipino"}, {"ms", "Bahasa Melayu"}, {"ta", "தமிழ்"}, {"ur", "اردو"},
+    {"nb", "Norsk bokmål"}, {"sk", "Slovenčina"}, {"hr", "Hrvatski"}, {"sr", "Српски"}, {"sl", "Slovenščina"}, {"uz", "Oʻzbekcha"}, {"hy", "Հայերեն"}, {"ka", "ქართული"},
 }
 -- English (en) and British English (en-gb, only a few spellings differ) read as English: the places that
 -- word things differently for another language (plurals, sorting) treat both as English.
@@ -632,6 +633,7 @@ function feature.locale_to_ui_language(tag)
     end
     if language == "in" then language = "id" end -- (the old code of Indonesian)
     if language == "tl" then language = "fil" end -- Tagalog locale alias for Filipino UI
+    if language == "no" then language = "nb" end -- legacy Norwegian locale alias for Bokmål
     if language == "en" then return has("gb", "ie", "au", "nz", "za", "in") and "en-gb" or "en" end
     if language == "zh" then
         if has("hans") then return "zh" end

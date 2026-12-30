@@ -6,7 +6,7 @@
 
 単語にマウスポインターを合わせると翻訳が表示されます。二言語字幕を有効にして、原文と訳文を同時に読むこともできます。字幕ブラウザでセリフを検索してもう一度再生し、音声やスクリーンショット付きの Anki 学習カードを作成できます。ESH はオンラインの翻訳サービス、AI 翻訳、ローカルの言語モデルに対応しています。
 
-[English](../../README.md) · [العربية](README.ar.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [বাংলা](README.bn.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [فارسی](README.fa.md) · [Suomi](README.fi.md) · [Filipino](README.fil.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · **日本語** · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
+[English](../../README.md) · [العربية](README.ar.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [বাংলা](README.bn.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [فارسی](README.fa.md) · [Suomi](README.fi.md) · [Filipino](README.fil.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Հայերեն](README.hy.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · **日本語** · [ქართული](README.ka.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Bahasa Melayu](README.ms.md) · [Norsk bokmål](README.nb.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Српски](README.sr.md) · [Svenska](README.sv.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [Oʻzbekcha](README.uz.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
 
 [![version](https://img.shields.io/github/v/release/Tsune-Reient/mpv-extended-subtitle-helper?label=version&color=blue)](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest)
 ![mpv](https://img.shields.io/badge/mpv-0.41%2B-8a2be2)
@@ -35,7 +35,7 @@
 | 🤖 **AI 翻訳** | ChatGPT、Claude、Gemini、DeepSeek などのモデルや、ローカル環境のモデル（Ollama、LM Studio）を使えます。 |
 | 🎞️ **字幕スライド** | 再生バーが出ると字幕が上がり、隠れると下がります。uosc、mpv 標準の OSC、ModernZ などで動作します。 |
 | 🗂️ **字幕ブラウザ** | 字幕トラックのすべての行を独立したウィンドウに表示します。再生位置に追従し、検索やダブルクリックでのシーク、別の言語の字幕を並べて表示できます。 |
-| 🎨 **設定メニュー** | プレーヤー内ですべて設定できます。複数のメニューテーマ、30 種類以上のカラーテーマ、41 種類の表示言語に対応しています。 |
+| 🎨 **設定メニュー** | プレーヤー内ですべて設定できます。複数のメニューテーマ、30 種類以上のカラーテーマ、49 種類の表示言語に対応しています。 |
 
 ホバー翻訳と自動翻訳はアカウントなしでプレーヤー内で動きます。既定のサービスである MyMemory は無料で、API キーも不要です。
 

@@ -6,7 +6,7 @@
 
 將滑鼠指標停在單字上即可查看譯文，或開啟雙語字幕，同時閱讀原文和譯文。你也能在字幕瀏覽器搜尋某行字幕、重播該行，並製作附有音訊與螢幕截圖的 Anki 記憶卡片。ESH 支援線上翻譯服務、AI 翻譯及本機語言模型。
 
-[English](../../README.md) · [العربية](README.ar.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [বাংলা](README.bn.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [فارسی](README.fa.md) · [Suomi](README.fi.md) · [Filipino](README.fil.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · **繁體中文**
+[English](../../README.md) · [العربية](README.ar.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [বাংলা](README.bn.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [فارسی](README.fa.md) · [Suomi](README.fi.md) · [Filipino](README.fil.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Հայերեն](README.hy.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [ქართული](README.ka.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Bahasa Melayu](README.ms.md) · [Norsk bokmål](README.nb.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Српски](README.sr.md) · [Svenska](README.sv.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [Oʻzbekcha](README.uz.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · **繁體中文**
 
 
 <sub>本文由 AI 翻譯，以英文版 README 為準。</sub>
@@ -38,7 +38,7 @@
 | 🤖 **AI 翻譯** | 使用 ChatGPT、Claude、Gemini、DeepSeek 等，或自己電腦上的模型（Ollama、LM Studio）。 |
 | 🎞️ **字幕滑動** | 播放控制列出現時字幕上移，隱藏時下移。支援 uosc、mpv 內建 OSC、ModernZ 等。 |
 | 🗂️ **字幕瀏覽器** | 獨立視窗列出字幕軌道的每一行：跟隨播放、搜尋、按兩下跳轉，並可並排顯示第二種語言的字幕。 |
-| 🎨 **設定選單** | 一切都在播放器內設定：多種選單主題、30 多種配色主題和 41 種介面語言。 |
+| 🎨 **設定選單** | 一切都在播放器內設定：多種選單主題、30 多種配色主題和 49 種介面語言。 |
 
 懸停翻譯及自動翻譯均在播放器內運作，無須帳號即可使用：預設服務（MyMemory）免費且不需金鑰。
 
