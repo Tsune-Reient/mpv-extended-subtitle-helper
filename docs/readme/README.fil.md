@@ -139,7 +139,7 @@ Bisitahin ang [Wiki ng ESH](https://github.com/Tsune-Reient/mpv-extended-subtitl
 
 ## 🤖 Pagsisiwalat tungkol sa AI
 
-Ang ESH ay isinulat gamit ang **Claude**, at ginamit ang **ChatGPT** para sa mga pagwawasto at pagpapahusay. **Sinubok ito ng mga tao**.
+Ang proyektong ito ay **buong isinulat ng AI**. Ang **Claude** ang namahala sa pagbuo, at ginamit ang **ChatGPT** para sa mga pagwawasto at pagpapahusay. **Sinubok ito ng mga tao**. Maaaring may ilang pagkukulang paminsan-minsan; mangyaring magbukas ng issue sa GitHub kung may mapansin ka.
 
 ## 🙏 Mga pagkilala
 

@@ -142,7 +142,7 @@ Consulte a [Wiki do ESH](https://github.com/Tsune-Reient/mpv-extended-subtitle-h
 
 ## 🤖 Declaração sobre IA
 
-O ESH foi escrito com **Claude**, tendo o **ChatGPT** sido utilizado para correções e melhorias. O projeto foi **testado por pessoas**.
+Este projeto foi **escrito inteiramente por IA** e **testado por pessoas**. O desenvolvimento é feito com o **Claude**, sendo o **ChatGPT** utilizado para correções e aperfeiçoamentos. Podem existir algumas imperfeições; abra uma issue no GitHub se encontrar um problema.
 
 ## 🙏 Agradecimentos
 

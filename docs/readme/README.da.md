@@ -142,7 +142,7 @@ Besøg [ESH-wikien](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper
 
 ## 🤖 Oplysning om AI
 
-ESH er skrevet med **Claude**, mens **ChatGPT** er brugt til rettelser og forbedringer. Det er **testet af mennesker**.
+Projektet er **skrevet udelukkende af AI** og **testet af mennesker**. Udviklingen foregår med **Claude**, mens **ChatGPT** bruges til rettelser og forbedringer. Forvent lejlighedsvise skønhedsfejl, og opret gerne en issue, hvis du finder en.
 
 ## 🙏 Tak til
 

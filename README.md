@@ -139,7 +139,7 @@ Visit the [ESH Wiki](https://github.com/Tsune-Reient/mpv-extended-subtitle-helpe
 
 ## 🤖 AI disclosure
 
-ESH was written using **Claude**, with **ChatGPT** used for corrections and refinement. It was **tested by humans**.
+This project was **written entirely by AI**, with **Claude** handling development and **ChatGPT** used for corrections and refinement. It was **tested by humans**. Expect the occasional rough edge, and please open an issue if you find one.
 
 ## 🙏 Credits
 

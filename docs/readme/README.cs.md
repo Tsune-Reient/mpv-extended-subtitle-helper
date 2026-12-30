@@ -141,7 +141,7 @@ Navštivte [wiki ESH](https://github.com/Tsune-Reient/mpv-extended-subtitle-help
 
 ## 🤖 O využití AI
 
-ESH byl napsán pomocí **Claude**, k opravám a vylepšením byl použit **ChatGPT**. Projekt byl **testován lidmi**.
+Tento projekt je **celý napsaný umělou inteligencí** a **testovaný lidmi**. Vývoj zajišťuje **Claude**, zatímco **ChatGPT** se používá k opravám a vylepšování. Občas můžete narazit na nedokonalost; pokud ji najdete, nahlaste ji v GitHub Issues.
 
 ## 🙏 Poděkování
 

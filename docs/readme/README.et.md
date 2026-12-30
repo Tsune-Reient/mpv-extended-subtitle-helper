@@ -142,7 +142,7 @@ Vaata [ESH-i vikit](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper
 
 ## 🤖 Tehisaru kasutamisest
 
-ESH kirjutati **Claude'i** abil ning parandusteks ja täiustusteks kasutati **ChatGPT-d**. Projekti **testisid inimesed**.
+Projekt on **täielikult tehisaru kirjutatud** ja **inimeste testitud**. Arenduseks kasutatakse **Claude’i** ning parandusteks ja täiustusteks **ChatGPT-d**. Mõni funktsioon võib veel vajada lihvimist. Kui leiad probleemi, teata sellest GitHubis.
 
 ## 🙏 Tänud
 

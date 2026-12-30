@@ -142,7 +142,7 @@ Truy cập [Wiki ESH](https://github.com/Tsune-Reient/mpv-extended-subtitle-help
 
 ## 🤖 Công bố về AI
 
-ESH được viết bằng **Claude**, còn **ChatGPT** được dùng để sửa lỗi và hoàn thiện. Dự án **được con người kiểm thử**.
+Dự án này được **viết hoàn toàn bằng AI** và **do con người kiểm thử**. Việc phát triển do **Claude** đảm nhiệm, còn **ChatGPT** được dùng để sửa lỗi và hoàn thiện. Một số chỗ có thể chưa hoàn thiện. Hãy tạo issue để báo cáo lỗi nếu bạn gặp phải.
 
 ## 🙏 Ghi công
 

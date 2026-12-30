@@ -141,7 +141,7 @@ Consultă [wiki-ul ESH](https://github.com/Tsune-Reient/mpv-extended-subtitle-he
 
 ## 🤖 Declarație privind IA
 
-ESH a fost scris cu **Claude**, iar **ChatGPT** a fost folosit pentru corecturi și îmbunătățiri. Proiectul a fost **testat de oameni**.
+Acest proiect a fost **scris integral de IA** și **testat de oameni**. Dezvoltarea este realizată cu **Claude**, iar **ChatGPT** este folosit pentru corecturi și îmbunătățiri. Pot apărea unele imperfecțiuni; dacă întâlnești o problemă, deschide un issue.
 
 ## 🙏 Mulțumiri
 
