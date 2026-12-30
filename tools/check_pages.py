@@ -3,6 +3,7 @@
 import argparse
 from functools import partial
 from html.parser import HTMLParser
+from html import escape
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 import json
 import os
@@ -15,7 +16,8 @@ import xml.etree.ElementTree as ET
 
 from generate import ROOT, BASE, WIKI, path, url, locale_wiki, PAGES
 
-CODES={'en','en-gb',*json.loads((ROOT/'locales/translations.json').read_text())}
+TRANSLATIONS=json.loads((ROOT/'locales/translations.json').read_text())
+CODES={'en','en-gb',*TRANSLATIONS}
 COMMANDS={'powershell-install':'irm https://tsune-reient.github.io/esh.ps1 | iex','curl-install':'curl -fsSL https://tsune-reient.github.io/esh.sh | bash'}
 
 class Page(HTMLParser):
@@ -70,6 +72,11 @@ def check():
                     assert target.exists(),(code,h)
         assert len(p.by('h1'))==1
         assert len(p.by('article'))==8
+        if code in TRANSLATIONS:
+            for i,key in enumerate(('look','read','save','explore','choose','customize'),1):
+                assert f'<p class="kicker">{i:02} · {escape(TRANSLATIONS[code][key])}</p>' in text,(code,key)
+        else:
+            assert '<p class="kicker">01 · Look up</p>' in text,code
         assert len([a for a in p.by('button') if a.get('data-command')])==2
         for a in p.by('img'): assert 'alt' in a
         if code not in ('en','en-gb'):
