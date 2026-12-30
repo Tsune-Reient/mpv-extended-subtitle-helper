@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de">
+<html lang="de" dir="ltr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,15 +9,19 @@
   <link rel="canonical" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/de/">
   <link rel="alternate" hreflang="en" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/">
   <link rel="alternate" hreflang="en-GB" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/en-gb/">
+  <link rel="alternate" hreflang="ar" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/ar/">
   <link rel="alternate" hreflang="be" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/be/">
   <link rel="alternate" hreflang="bg" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/bg/">
+  <link rel="alternate" hreflang="bn" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/bn/">
   <link rel="alternate" hreflang="cs" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/cs/">
   <link rel="alternate" hreflang="da" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/da/">
   <link rel="alternate" hreflang="de" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/de/">
   <link rel="alternate" hreflang="el" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/el/">
   <link rel="alternate" hreflang="es" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/es/">
   <link rel="alternate" hreflang="et" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/et/">
+  <link rel="alternate" hreflang="fa" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/fa/">
   <link rel="alternate" hreflang="fi" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/fi/">
+  <link rel="alternate" hreflang="fil" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/fil/">
   <link rel="alternate" hreflang="fr" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/fr/">
   <link rel="alternate" hreflang="hi" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/hi/">
   <link rel="alternate" hreflang="hu" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/hu/">
@@ -28,6 +32,7 @@
   <link rel="alternate" hreflang="ko" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/ko/">
   <link rel="alternate" hreflang="lt" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/lt/">
   <link rel="alternate" hreflang="lv" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/lv/">
+  <link rel="alternate" hreflang="ms" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/ms/">
   <link rel="alternate" hreflang="nl" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/nl/">
   <link rel="alternate" hreflang="pl" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/pl/">
   <link rel="alternate" hreflang="pt-BR" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/pt/">
@@ -35,9 +40,11 @@
   <link rel="alternate" hreflang="ro" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/ro/">
   <link rel="alternate" hreflang="ru" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/ru/">
   <link rel="alternate" hreflang="sv" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/sv/">
+  <link rel="alternate" hreflang="ta" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/ta/">
   <link rel="alternate" hreflang="th" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/th/">
   <link rel="alternate" hreflang="tr" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/tr/">
   <link rel="alternate" hreflang="uk" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/uk/">
+  <link rel="alternate" hreflang="ur" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/ur/">
   <link rel="alternate" hreflang="vi" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/vi/">
   <link rel="alternate" hreflang="zh-Hans" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/zh/">
   <link rel="alternate" hreflang="zh-Hant" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/zh-tw/">
@@ -80,7 +87,7 @@
     a:hover{color:#e1d8ff}
     a:focus-visible{outline:2px solid #fff;outline-offset:4px;border-radius:4px}
     .wrap{max-width:var(--width);margin:auto;padding-inline:clamp(20px,4vw,48px)}
-    .skip{position:absolute;left:1rem;top:-5rem;padding:10px;background:var(--button);color:var(--ink);z-index:5}
+    .skip{position:absolute;inset-inline-start:1rem;top:-5rem;padding:10px;background:var(--button);color:var(--ink);z-index:5}
     .skip:focus{top:1rem}
     header{border-bottom:1px solid var(--border)}
     .navbar{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:74px}
@@ -126,8 +133,8 @@
     .copy-command{cursor:pointer;font:inherit;font-weight:650}
     .manual-install{margin-top:18px!important}
     code,kbd{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.9em;color:#e3ddff;background:#262d45;border-radius:4px;padding:.13em .35em;overflow-wrap:anywhere}
-    ol.steps{padding-left:1.3em;margin:28px 0 0}
-    .steps li{padding-left:5px;margin:6px 0;color:var(--muted)}
+    ol.steps{padding-inline-start:1.3em;margin:28px 0 0}
+    .steps li{padding-inline-start:5px;margin:6px 0;color:var(--muted)}
     .steps strong{color:var(--text)}
     .docs{display:grid;grid-template-columns:1.15fr 1fr;align-items:start;gap:32px}
     .doclinks{list-style:none;padding:0;margin:0}
@@ -142,12 +149,13 @@
     .language-picker{position:relative;flex:0 0 auto;z-index:4;font-size:.92rem}
     .language-picker summary{cursor:pointer;color:var(--text);border:1px solid var(--border);background:var(--surface);padding:8px 12px;border-radius:8px}
     .language-picker summary:focus-visible,button:focus-visible{outline:2px solid #fff;outline-offset:4px}
-    .language-menu{position:absolute;right:0;top:calc(100% + 6px);list-style:none;padding:6px;margin:0;background:var(--surface);border:1px solid var(--border);border-radius:8px;width:min(250px,calc(100vw - 40px));max-height:min(65vh,460px);overflow:auto;box-shadow:0 14px 36px #080a1277}
+    .language-menu{position:absolute;inset-inline-end:0;top:calc(100% + 6px);list-style:none;padding:6px;margin:0;background:var(--surface);border:1px solid var(--border);border-radius:8px;width:min(250px,calc(100vw - 40px));max-height:min(65vh,460px);overflow:auto;box-shadow:0 14px 36px #080a1277}
     .language-menu a{display:block;color:var(--text);padding:6px 12px;border-radius:4px;text-decoration:none}
     .language-menu a:hover,.language-menu a:focus-visible,.language-menu a[aria-current="page"]{background:#30384f}
     .language-menu a[aria-current="page"]{font-weight:750;color:var(--accent)}
     .navbar{flex-wrap:wrap;padding-block:12px}
-    @media(max-width:560px){.language-menu{right:auto;left:0}}
+    @media(max-width:560px){.language-menu{inset-inline-end:auto;inset-inline-start:0}}
+      [dir="rtl"] pre,[dir="rtl"] code,[dir="rtl"] kbd,[dir="rtl"] .install-command{direction:ltr;unicode-bidi:isolate;text-align:left}
   </style>
 </head>
 <body>
@@ -163,40 +171,47 @@
     </nav>
     <details class="language-picker"><summary><span aria-hidden="true">🌐</span> Sprache · <span lang="de">Deutsch</span></summary>
       <ul class="language-menu">
-        <li><a href="../" lang="en" hreflang="en">English</a></li>
-        <li><a href="../en-gb/" lang="en-GB" hreflang="en-GB">English (UK)</a></li>
-        <li><a href="../be/" lang="be" hreflang="be">Беларуская</a></li>
-        <li><a href="../bg/" lang="bg" hreflang="bg">Български</a></li>
-        <li><a href="../cs/" lang="cs" hreflang="cs">Čeština</a></li>
-        <li><a href="../da/" lang="da" hreflang="da">Dansk</a></li>
-        <li><a href="../de/" lang="de" hreflang="de" aria-current="page">Deutsch</a></li>
-        <li><a href="../el/" lang="el" hreflang="el">Ελληνικά</a></li>
-        <li><a href="../es/" lang="es" hreflang="es">Español</a></li>
-        <li><a href="../et/" lang="et" hreflang="et">Eesti</a></li>
-        <li><a href="../fi/" lang="fi" hreflang="fi">Suomi</a></li>
-        <li><a href="../fr/" lang="fr" hreflang="fr">Français</a></li>
-        <li><a href="../hi/" lang="hi" hreflang="hi">हिन्दी</a></li>
-        <li><a href="../hu/" lang="hu" hreflang="hu">Magyar</a></li>
-        <li><a href="../id/" lang="id" hreflang="id">Bahasa Indonesia</a></li>
-        <li><a href="../it/" lang="it" hreflang="it">Italiano</a></li>
-        <li><a href="../ja/" lang="ja" hreflang="ja">日本語</a></li>
-        <li><a href="../kk/" lang="kk" hreflang="kk">Қазақша</a></li>
-        <li><a href="../ko/" lang="ko" hreflang="ko">한국어</a></li>
-        <li><a href="../lt/" lang="lt" hreflang="lt">Lietuvių</a></li>
-        <li><a href="../lv/" lang="lv" hreflang="lv">Latviešu</a></li>
-        <li><a href="../nl/" lang="nl" hreflang="nl">Nederlands</a></li>
-        <li><a href="../pl/" lang="pl" hreflang="pl">Polski</a></li>
-        <li><a href="../pt/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
-        <li><a href="../pt-pt/" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a></li>
-        <li><a href="../ro/" lang="ro" hreflang="ro">Română</a></li>
-        <li><a href="../ru/" lang="ru" hreflang="ru">Русский</a></li>
-        <li><a href="../sv/" lang="sv" hreflang="sv">Svenska</a></li>
-        <li><a href="../th/" lang="th" hreflang="th">ไทย</a></li>
-        <li><a href="../tr/" lang="tr" hreflang="tr">Türkçe</a></li>
-        <li><a href="../uk/" lang="uk" hreflang="uk">Українська</a></li>
-        <li><a href="../vi/" lang="vi" hreflang="vi">Tiếng Việt</a></li>
-        <li><a href="../zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li>
-        <li><a href="../zh-tw/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li>
+        <li><a href="../" lang="en" dir="auto" hreflang="en">English</a></li>
+        <li><a href="../en-gb/" lang="en-GB" dir="auto" hreflang="en-GB">English (UK)</a></li>
+        <li><a href="../ar/" lang="ar" dir="auto" hreflang="ar">العربية</a></li>
+        <li><a href="../be/" lang="be" dir="auto" hreflang="be">Беларуская</a></li>
+        <li><a href="../bg/" lang="bg" dir="auto" hreflang="bg">Български</a></li>
+        <li><a href="../bn/" lang="bn" dir="auto" hreflang="bn">বাংলা</a></li>
+        <li><a href="../cs/" lang="cs" dir="auto" hreflang="cs">Čeština</a></li>
+        <li><a href="../da/" lang="da" dir="auto" hreflang="da">Dansk</a></li>
+        <li><a href="../de/" lang="de" dir="auto" hreflang="de" aria-current="page">Deutsch</a></li>
+        <li><a href="../el/" lang="el" dir="auto" hreflang="el">Ελληνικά</a></li>
+        <li><a href="../es/" lang="es" dir="auto" hreflang="es">Español</a></li>
+        <li><a href="../et/" lang="et" dir="auto" hreflang="et">Eesti</a></li>
+        <li><a href="../fa/" lang="fa" dir="auto" hreflang="fa">فارسی</a></li>
+        <li><a href="../fi/" lang="fi" dir="auto" hreflang="fi">Suomi</a></li>
+        <li><a href="../fil/" lang="fil" dir="auto" hreflang="fil">Filipino</a></li>
+        <li><a href="../fr/" lang="fr" dir="auto" hreflang="fr">Français</a></li>
+        <li><a href="../hi/" lang="hi" dir="auto" hreflang="hi">हिन्दी</a></li>
+        <li><a href="../hu/" lang="hu" dir="auto" hreflang="hu">Magyar</a></li>
+        <li><a href="../id/" lang="id" dir="auto" hreflang="id">Bahasa Indonesia</a></li>
+        <li><a href="../it/" lang="it" dir="auto" hreflang="it">Italiano</a></li>
+        <li><a href="../ja/" lang="ja" dir="auto" hreflang="ja">日本語</a></li>
+        <li><a href="../kk/" lang="kk" dir="auto" hreflang="kk">Қазақша</a></li>
+        <li><a href="../ko/" lang="ko" dir="auto" hreflang="ko">한국어</a></li>
+        <li><a href="../lt/" lang="lt" dir="auto" hreflang="lt">Lietuvių</a></li>
+        <li><a href="../lv/" lang="lv" dir="auto" hreflang="lv">Latviešu</a></li>
+        <li><a href="../ms/" lang="ms" dir="auto" hreflang="ms">Bahasa Melayu</a></li>
+        <li><a href="../nl/" lang="nl" dir="auto" hreflang="nl">Nederlands</a></li>
+        <li><a href="../pl/" lang="pl" dir="auto" hreflang="pl">Polski</a></li>
+        <li><a href="../pt/" lang="pt-BR" dir="auto" hreflang="pt-BR">Português (Brasil)</a></li>
+        <li><a href="../pt-pt/" lang="pt-PT" dir="auto" hreflang="pt-PT">Português (Portugal)</a></li>
+        <li><a href="../ro/" lang="ro" dir="auto" hreflang="ro">Română</a></li>
+        <li><a href="../ru/" lang="ru" dir="auto" hreflang="ru">Русский</a></li>
+        <li><a href="../sv/" lang="sv" dir="auto" hreflang="sv">Svenska</a></li>
+        <li><a href="../ta/" lang="ta" dir="auto" hreflang="ta">தமிழ்</a></li>
+        <li><a href="../th/" lang="th" dir="auto" hreflang="th">ไทย</a></li>
+        <li><a href="../tr/" lang="tr" dir="auto" hreflang="tr">Türkçe</a></li>
+        <li><a href="../uk/" lang="uk" dir="auto" hreflang="uk">Українська</a></li>
+        <li><a href="../ur/" lang="ur" dir="auto" hreflang="ur">اردو</a></li>
+        <li><a href="../vi/" lang="vi" dir="auto" hreflang="vi">Tiếng Việt</a></li>
+        <li><a href="../zh/" lang="zh-Hans" dir="auto" hreflang="zh-Hans">简体中文</a></li>
+        <li><a href="../zh-tw/" lang="zh-Hant" dir="auto" hreflang="zh-Hant">繁體中文</a></li>
       </ul>
     </details>
   </div>
@@ -231,7 +246,7 @@
         <article class="card"><p class="kicker">03 · Speichern</p><h3>Wörter speichern · Anki</h3><p>Mit einem Klick speicherst du ein Wort samt Übersetzungen und Untertitelzeile in einer TSV-Liste und auf Wunsch als Anki-Karte mit Ton und Bildschirmfoto. (AnkiConnect)</p></article>
         <article class="card"><p class="kicker">04 · Entdecken</p><h3>Untertitel-Browser</h3><p>Ein eigenes Fenster mit allen Zeilen einer Spur: Es folgt der Wiedergabe, ermöglicht die Suche und den Sprung per Doppelklick und zeigt eine zweite Sprache daneben.</p></article>
         <article class="card"><p class="kicker">05 · Auswählen</p><h3>KI-Übersetzung</h3><p>ChatGPT, Claude, Gemini, DeepSeek und andere oder ein Modell auf dem eigenen Rechner (Ollama, LM Studio).</p></article>
-        <article class="card"><p class="kicker">06 · Anpassen</p><h3>Einstellungsmenü</h3><p>Alles wird direkt im Player eingestellt: mehrere Menüdesigns, über 30 Farbschemata und 34 Oberflächensprachen.</p></article>
+        <article class="card"><p class="kicker">06 · Anpassen</p><h3>Einstellungsmenü</h3><p>Alles wird direkt im Player eingestellt: mehrere Menüdesigns, über 30 Farbschemata und 41 Oberflächensprachen.</p></article>
       </div>
       <div class="gallery">
         <figure><img class="screen" src="../assets/auto-translation.png" loading="lazy" width="1276" height="716" alt="Zweisprachige Untertitel · Lies Original und Übersetzung gleichzeitig."><figcaption><strong>Zweisprachige Untertitel</strong>Lies Original und Übersetzung gleichzeitig.</figcaption></figure>

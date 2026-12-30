@@ -57,7 +57,7 @@
   "card_body5": "Use supported online and AI translation services or run local models with Ollama or LM Studio.",
   "customize": "Customize",
   "card_title6": "Settings inside mpv",
-  "card_body6": "Configure keybindings, menu styles, translation behavior and more, with 34 interface locales.",
+  "card_body6": "Configure keybindings, menu styles, translation behavior and more, with 41 interface locales.",
   "gallery1_alt": "Original subtitles and translated subtitles displayed together in mpv.",
   "gallery2_alt": "ESH subtitle browser showing timestamped subtitle lines in two languages.",
   "bilingual": "Bilingual subtitles",

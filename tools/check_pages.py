@@ -46,16 +46,16 @@ def check():
     for code in CODES:
         f=path(code); text=f.read_text(); p=Page(text)
         assert '@@' not in text and p.text==COMMANDS,code
-        assert p.by('html')[0]['lang'],code
+        assert p.by('html')[0]['lang'] and p.by('html')[0]['dir']==('rtl' if code in ('ar','fa','ur') else 'ltr'),code
         schema=json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>',text,re.S)[1])
         assert schema['url']==url(code) and schema['inLanguage']==p.by('html')[0]['lang'],code
         assert any(x.get('name')=='description' and x.get('content') for x in p.by('meta')),code
         links=p.by('link')
         assert [x['href'] for x in links if x.get('rel')=='canonical']==[url(code)],code
         alternates=[x for x in links if x.get('rel')=='alternate']
-        assert len(alternates)==35,code
+        assert len(alternates)==len(CODES)+1,code
         assert {x['href'] for x in alternates}=={url(x) for x in CODES},code
-        assert len([a for a in p.by('a') if a.get('hreflang')])==34,code
+        assert len([a for a in p.by('a') if a.get('hreflang')])==len(CODES),code
         current=[a for a in p.by('a') if a.get('aria-current')=='page']
         assert len(current)==1, code
         assert current[0]['lang']==p.by('html')[0]['lang'], code
@@ -83,7 +83,7 @@ def check():
             assert 'Skip to content' not in text and 'Copy command' not in text and 'Find the guide in your language' not in text,code
     root=ET.parse(ROOT/'sitemap.xml').getroot()
     assert {x.text for x in root.iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')} == {url(x) for x in CODES}
-    print('Static checks passed: 34 pages, all canonical/alternate/selector links, Wiki paths, assets and byte-exact installers.')
+    print('Static checks passed: 41 pages, all canonical/alternate/selector links, Wiki paths, assets and byte-exact installers.')
 
 class QuietHandler(SimpleHTTPRequestHandler):
     def log_message(self,*_): pass
@@ -111,7 +111,7 @@ def browser_check():
                 assert page.locator('main h1').is_visible()
                 assert page.locator('header .language-picker summary').is_visible()
                 page.locator('header .language-picker summary').click()
-                assert page.locator('.language-menu a').count()==34
+                assert page.locator('.language-menu a').count()==len(CODES)
                 box=page.locator('.language-menu').bounding_box()
                 assert box['x']>=-1 and box['x']+box['width']<=width+1,(code,width,box)
                 assert page.locator('.language-menu [aria-current=page]').count()==1
@@ -150,7 +150,7 @@ def browser_check():
             page.screenshot(path=f'/tmp/esh-{code}-{width}.png', full_page=True)
         context.close(); browser.close()
     server.shutdown()
-    print('Browser checks passed: all 34 locales at mobile and desktop sizes, loaded assets, keyboard language switch, English return, both copy buttons, manual clipboard fallback.')
+    print('Browser checks passed: all 41 locales at mobile and desktop sizes, loaded assets, keyboard language switch, English return, both copy buttons, manual clipboard fallback.')
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser()

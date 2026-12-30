@@ -29,6 +29,7 @@ def add_common(data):
     en = data['en']
     for code,loc in data.items():
         loc['canonical']=url(code)
+        loc['direction']='rtl' if code in ('ar','fa','ur') else 'ltr'
         loc['prefix']='' if code=='en' else '../'
         loc['alternates']='\n  '.join('<link rel="alternate" hreflang="'+x['tag']+'" href="'+url(c)+'">' for c,x in data.items())+'\n  <link rel="alternate" hreflang="x-default" href="'+BASE+'">'
         language_links=[]
@@ -36,7 +37,7 @@ def add_common(data):
             href=loc['prefix']+('./' if c=='en' and not loc['prefix'] else '' if c=='en' else c+'/')
             if c=='en' and loc['prefix']: href='../'
             active=' aria-current="page"' if c==code else ''
-            language_links.append(f'<li><a href="{href}" lang="{x["tag"]}" hreflang="{x["tag"]}"{active}>{html.escape(x["name"])}</a></li>')
+            language_links.append(f'<li><a href="{href}" lang="{x["tag"]}" dir="auto" hreflang="{x["tag"]}"{active}>{html.escape(x["name"])}</a></li>')
         loc['language_picker']='<details class="language-picker"><summary><span aria-hidden="true">🌐</span> '+html.escape(loc['language'])+' · <span lang="'+loc['tag']+'">'+html.escape(loc['name'])+'</span></summary>\n      <ul class="language-menu">\n        '+'\n        '.join(language_links)+'\n      </ul>\n    </details>'
         for page in PAGES:
             loc['wiki_href_'+page]=locale_wiki(code,page)
@@ -73,7 +74,7 @@ def make_pages():
             gb[k]=v.replace('behavior','behaviour').replace('Customize','Customise')
     gb.update(name='English (UK)',tag='en-GB')
     data={'en':en,'en-gb':gb,**json.loads((ROOT/'locales/translations.json').read_text())}
-    assert len(data)==34
+    assert len(data)==41
     add_common(data)
     template=(ROOT/'tools/page-template.html').read_text()
     out={}

@@ -16,6 +16,7 @@ WIKI_SRC = Path(sys.argv[2])
 WIKI = 'https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki'
 KEYS = """language skip navigation home eyebrow download read_wiki features_eyebrow features_title look read save explore choose customize bilingual install_title powershell terminal copy copied selected windows_manual linux_manual download_win download_shell install_step installation_guide docs_title docs_intro open_wiki source report releases gallery1 gallery2""".split()
 AUTONYMS = {'en':'English','en-gb':'English (UK)','be':'Беларуская','bg':'Български','cs':'Čeština','da':'Dansk','de':'Deutsch','el':'Ελληνικά','es':'Español','et':'Eesti','fi':'Suomi','fr':'Français','hi':'हिन्दी','hu':'Magyar','id':'Bahasa Indonesia','it':'Italiano','ja':'日本語','kk':'Қазақша','ko':'한국어','lt':'Lietuvių','lv':'Latviešu','nl':'Nederlands','pl':'Polski','pt':'Português (Brasil)','pt-pt':'Português (Portugal)','ro':'Română','ru':'Русский','sv':'Svenska','th':'ไทย','tr':'Türkçe','uk':'Українська','vi':'Tiếng Việt','zh':'简体中文','zh-tw':'繁體中文'}
+AUTONYMS.update({'ar': 'العربية', 'bn': 'বাংলা', 'fa': 'فارسی', 'fil': 'Filipino', 'ms': 'Bahasa Melayu', 'ta': 'தமிழ்', 'ur': 'اردو'})
 TAGS = {'en-gb':'en-GB','pt':'pt-BR','pt-pt':'pt-PT','zh':'zh-Hans','zh-tw':'zh-Hant'}
 
 def render_md(s):
