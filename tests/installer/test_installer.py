@@ -146,6 +146,22 @@ class InstallTests:
         self.assertNotEqual(self.run_installer("path")[0], 0)
         self.assertFalse(os.path.exists(self.mpv))
 
+    def test_confirmation_names_destination_and_post_install_hints(self):
+        out = self.answer("n", "path")
+        self.assertIn(f"Create {self.mpv} and install ESH there?", out)
+        self.assertNotIn("Installing into:", out)
+        self.assertFalse(os.path.exists(self.mpv))
+        os.makedirs(self.mpv)
+        out = self.answer("n", "path")
+        self.assertIn(f"Install ESH in {self.mpv}?", out)
+        self.assertNotIn("Installing into:", out)
+        self.assertEqual(os.listdir(self.mpv), [])
+        code, out = self.run_installer("yes", "path")
+        self.assertEqual(code, 0, out)
+        self.assertIn("Installing into:", out)
+        self.assertIn("Alt+m opens the settings again.", out)
+        self.assertIn("To update later, use Update in the settings menu or run this installer again.", out)
+
     def test_questions_before_changes(self):
         out = self.answer("n", "path")
         self.assertIn("Nothing was changed.", out)
@@ -177,7 +193,7 @@ class InstallTests:
     def test_language(self):
         title = "ESH installer"
         for lang, code in (("de_DE.UTF-8", "de"), ("pt_PT.UTF-8", "pt-pt"), ("pt_BR.UTF-8", "pt"),
-                           ("zh_TW.UTF-8", "zh-tw"), ("zh_CN.UTF-8", "zh"), ("ru_RU.UTF-8", "ru")):
+                           ("zh_TW.UTF-8", "zh-tw"), ("zh_CN.UTF-8", "zh"), ("ru_RU.UTF-8", "ru"), ("nb_NO.UTF-8", "nb"), ("no_NO.UTF-8", "nb"), ("hy_AM.UTF-8", "hy"), ("ka_GE.UTF-8", "ka")):
             with self.subTest(lang):
                 code_, out = self.run_installer("yes", "path", lang=lang)
                 self.assertEqual(code_, 0, out)

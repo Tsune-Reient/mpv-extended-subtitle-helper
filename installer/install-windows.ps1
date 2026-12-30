@@ -115,7 +115,8 @@ function Get-LangCode([string]$name) {
     $l = ($l -split '-')[0]
     if ($l -eq 'in') { return 'id' }
     if ($l -eq 'tl') { return 'fil' }
-    if ('ar be bg bn cs da de el es et fa fi fil fr hi hu id it ja kk ko lt lv ms nl pl pt ro ru sv ta th tr uk ur vi zh'.Split(' ') -contains $l) { return $l }
+    if ($l -eq 'no') { return 'nb' }
+    if ('ar be bg bn cs da de el es et fa fi fil fr hi hr hu hy id it ja ka kk ko lt lv ms nb nl pl pt ro ru sk sl sr sv ta th tr uk ur uz vi zh'.Split(' ') -contains $l) { return $l }
     return 'en'
 }
 
@@ -376,12 +377,12 @@ function Confirm-Install([string]$target) {
     if (Test-Path -LiteralPath $live) {
         return (Confirm-Yes (T 'Replace %s with the new version? Changes you made to the files in it are lost.' $live))
     }
-    if (Is-Dir $target) { return (Confirm-Yes (T 'Install ESH in this folder?')) }
+    if (Is-Dir $target) { return (Confirm-Yes (T 'Install ESH in %s?' $target)) }
     $standard = if ($env:APPDATA) { Join-Path $env:APPDATA 'mpv' } else { '' }
     if ((Split-Path -Leaf $target) -eq 'portable_config' -and (Is-Dir $standard)) {
         Warn (T 'Once this folder exists, mpv reads only it and ignores your settings in %s.' $standard)
     }
-    return (Confirm-Yes (T 'Create this folder and install ESH in it?'))
+    return (Confirm-Yes (T 'Create %s and install ESH there?' $target))
 }
 
 $script:MissingRequired = 0
@@ -803,7 +804,7 @@ try {
     Choose-Target
     if (-not $script:Target) { exit 1 }
     $target = $script:Target
-    Say (T 'Installing into: %s' $target)
+    if ($Yes) { Say (T 'Installing into: %s' $target) }
 
     Use-Release
     $remote = Get-RemoteCommit
@@ -812,7 +813,7 @@ try {
 
     if ($localCommit -and $localCommit -eq $remote -and -not $Force -and -not $OverwriteConfig) {
         $shown = if ($script:Track -eq 'release') { $Ref } else { Get-InstalledLabel $target }
-        Ok (T 'ESH is up to date (%s).' $shown)
+        Ok ("${target}: " + (T 'ESH is up to date (%s).' $shown))
         Say ''
         Report-Dependencies
         Offer-Dependencies
@@ -832,8 +833,8 @@ try {
     Report-Dependencies
     Offer-Dependencies
     Say ''
-    Say (T 'Start mpv. A welcome window asks for your languages the first time; %s opens the settings.' 'Alt+m')
-    Say (T 'To update later, run this installer again.')
+    Say (T 'Start mpv. A welcome window asks for your languages the first time; %s opens the settings again.' 'Alt+m')
+    Say (T 'To update later, use Update in the settings menu or run this installer again.')
 } finally {
     if (Test-Path -LiteralPath $TmpDir) { Remove-Item -Recurse -Force -LiteralPath $TmpDir -ErrorAction SilentlyContinue }
 }
