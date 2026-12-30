@@ -6,7 +6,7 @@ Az **ESH** feliratfordító bővítmény az [mpv](https://mpv.io) lejátszóhoz 
 
 Tartsd az egérmutatót egy szón, hogy lásd a fordítását, vagy kapcsold be a kétnyelvű feliratot az eredeti és a fordítás együttes olvasásához. Keress egy feliratsort a feliratböngészőben, játszd le újra, és készíts hozzá Anki-kártyát hanggal és képernyőképpel. Az ESH támogatja az online fordítószolgáltatásokat, az MI-alapú fordítást és a helyi nyelvi modelleket.
 
-[English](../../README.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · **Magyar** · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
+[English](../../README.md) · [العربية](README.ar.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [বাংলা](README.bn.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [فارسی](README.fa.md) · [Suomi](README.fi.md) · [Filipino](README.fil.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · **Magyar** · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
 
 <sub>MI fordította; az angol README az irányadó.</sub>
 
@@ -37,7 +37,7 @@ Tartsd az egérmutatót egy szón, hogy lásd a fordítását, vagy kapcsold be 
 | 🤖 **MI-fordítás** | Használd a ChatGPT-t, a Claude-ot, a Geminit, a DeepSeeket vagy más szolgáltatót, illetve a saját gépeden futó modellt (Ollama, LM Studio). |
 | 🎞️ **Feliratcsúsztatás** | A felirat felemelkedik, amikor megjelenik a lejátszósáv, és leereszkedik, amikor eltűnik. Működik az uosc, az mpv saját OSC-je, a ModernZ és mások mellett. |
 | 🗂️ **Feliratböngésző** | Külön ablak a sáv összes sorával: követi a lejátszást, keres, dupla kattintásra odaugrik, és egy második nyelvet is mutat mellette. |
-| 🎨 **Beállítások menü** | Minden a lejátszóban állítható: több menütéma, 30-nál több színtéma és 34 felületnyelv. |
+| 🎨 **Beállítások menü** | Minden a lejátszóban állítható: több menütéma, 30-nál több színtéma és 41 felületnyelv. |
 
 A rámutatásos és az automatikus fordítás közvetlenül a lejátszóban, fiók nélkül működik: az alapértelmezett szolgáltatás (MyMemory) ingyenes, kulcs nem kell.
 
@@ -141,13 +141,13 @@ Az [ESH wikijében](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper
 
 ## 🤖 MI-nyilatkozat
 
-A projektet **teljes egészében MI írta**, és **emberek tesztelték**. 2024-ben indult egy ingyenes ChatGPT-modellel, 2026-ban ChatGPT-vel (Sol 5.6) újraírták, azóta Claude-dal (Sonnet 5.5, Opus 5.5 és Fable 5.2) fejlődik. Előfordulhatnak hibák; ha találsz, nyiss issue-t.
+Az ESH **Claude-dal** készült, a javításokhoz és finomításhoz pedig **ChatGPT-t** használtak. A projektet **emberek tesztelték**.
 
 ## 🙏 Köszönet
 
 - [**interSubs**](https://github.com/oltodosel/interSubs) (oltodosel): a részletes mód ihletője (görgethető, többszótáras ablak, kiejtés, offline szótárak és mentett szavak).
 - [**Anki**](https://apps.ankiweb.net/), [**AnkiConnect**](https://github.com/FooSoft/anki-connect): tanulókártyák és a kiegészítő, amelyen át az ESH a mentett szavakat küldi.
-- [**PotPlayer**](https://potplayer.daum.net/): a feliratcsúsztatás és a feliratböngésző ihletője.
+- [**PotPlayer**](https://potplayer.tv/): a feliratcsúsztatás és a feliratböngésző ihletője.
 - [**uosc**](https://github.com/tomasklaen/uosc) (tomasklaen): a menük kinézete és csúszása ennek mintájára készült.
 - [**rootBrz**](https://github.com/rootBrz), [**mdawec**](https://github.com/mdawec): ötletek, visszajelzés és tesztelés.
 

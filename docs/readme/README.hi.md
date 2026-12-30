@@ -6,7 +6,7 @@
 
 किसी शब्द पर पॉइंटर रखें और उसका अनुवाद देखें, या मूल टेक्स्ट और अनुवाद साथ पढ़ने के लिए द्विभाषी सबटाइटल चालू करें। सबटाइटल ब्राउज़र में किसी पंक्ति को खोजें, उसे दोबारा चलाएँ और ऑडियो व स्क्रीनशॉट सहित Anki फ़्लैशकार्ड बनाएँ। ESH ऑनलाइन अनुवाद सेवाओं, AI आधारित अनुवाद और आपके कंप्यूटर पर चलने वाले स्थानीय भाषा मॉडलों का समर्थन करता है।
 
-[English](../../README.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Français](README.fr.md) · **हिन्दी** · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
+[English](../../README.md) · [العربية](README.ar.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [বাংলা](README.bn.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [فارسی](README.fa.md) · [Suomi](README.fi.md) · [Filipino](README.fil.md) · [Français](README.fr.md) · **हिन्दी** · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
 
 [![version](https://img.shields.io/github/v/release/Tsune-Reient/mpv-extended-subtitle-helper?label=version&color=blue)](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest)
 ![mpv](https://img.shields.io/badge/mpv-0.41%2B-8a2be2)
@@ -35,7 +35,7 @@
 | 🤖 **AI अनुवाद** | ChatGPT, Claude, Gemini, DeepSeek और अन्य मॉडलों का इस्तेमाल करें, या अपने कंप्यूटर पर चलने वाले मॉडल (Ollama, LM Studio) का उपयोग करें। |
 | 🎞️ **सबटाइटल स्लाइड** | प्लेबैक पट्टी दिखाई देने पर सबटाइटल ऊपर उठते हैं और पट्टी छिपने पर नीचे आते हैं। यह uosc, mpv के अपने OSC, ModernZ आदि के साथ काम करता है। |
 | 🗂️ **सबटाइटल ब्राउज़र** | एक अलग विंडो में ट्रैक की हर पंक्ति देखें। यह प्लेबैक के साथ चलती है, खोज की सुविधा देती है, डबल-क्लिक पर उस पंक्ति पर ले जाती है और साथ में दूसरी भाषा के सबटाइटल दिखाती है। |
-| 🎨 **सेटिंग मेनू** | सब कुछ प्लेयर के अंदर कॉन्फ़िगर करें: कई मेनू थीम, 30 से अधिक रंग थीम और 34 इंटरफ़ेस भाषाएँ। |
+| 🎨 **सेटिंग मेनू** | सब कुछ प्लेयर के अंदर कॉन्फ़िगर करें: कई मेनू थीम, 30 से अधिक रंग थीम और 41 इंटरफ़ेस भाषाएँ। |
 
 होवर अनुवाद और स्वचालित अनुवाद किसी खाते के बिना सीधे प्लेयर में काम करते हैं। डिफ़ॉल्ट सेवा (MyMemory) मुफ़्त है और उसके लिए API कुंजी नहीं चाहिए।
 
@@ -139,13 +139,13 @@ ESH अनुवाद सेवाओं तक पहुँचने के �
 
 ## 🤖 AI प्रकटीकरण
 
-यह प्रोजेक्ट **पूरी तरह AI ने लिखा** है और **लोगों ने इसका परीक्षण किया** है। यह 2024 में एक मुफ़्त ChatGPT मॉडल से शुरू हुआ, 2026 में ChatGPT (Sol 5.6) से दोबारा लिखा गया और तब से Claude (Sonnet 5.5, Opus 5.5 और Fable 5.2) के साथ विकसित हो रहा है। कहीं-कहीं खामियाँ हो सकती हैं; मिलें तो issue खोलें।
+ESH को **Claude** का उपयोग करके लिखा गया है; सुधार और परिष्करण के लिए **ChatGPT** का उपयोग किया गया है। इसका **परीक्षण लोगों ने किया** है।
 
 ## 🙏 आभार
 
 - [**interSubs**](https://github.com/oltodosel/interSubs) (oltodosel): विस्तृत मोड की प्रेरणा (कई शब्दकोशों वाला स्क्रॉल पॉपअप, उच्चारण, ऑफ़लाइन शब्दकोश और सहेजे गए शब्द)।
 - [**Anki**](https://apps.ankiweb.net/), [**AnkiConnect**](https://github.com/FooSoft/anki-connect): फ़्लैशकार्ड, और वह ऐड-ऑन जिससे ESH सहेजे शब्द भेजता है।
-- [**PotPlayer**](https://potplayer.daum.net/): सबटाइटल स्लाइड और सबटाइटल ब्राउज़र की प्रेरणा।
+- [**PotPlayer**](https://potplayer.tv/): सबटाइटल स्लाइड और सबटाइटल ब्राउज़र की प्रेरणा।
 - [**uosc**](https://github.com/tomasklaen/uosc) (tomasklaen): मेनू का रूप और सरकना इसी पर आधारित है।
 - [**rootBrz**](https://github.com/rootBrz), [**mdawec**](https://github.com/mdawec): विचार, प्रतिक्रिया और परीक्षण।
 

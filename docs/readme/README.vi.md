@@ -6,7 +6,7 @@
 
 Đặt con trỏ lên một từ để xem bản dịch, hoặc bật phụ đề song ngữ để đọc bản gốc và bản dịch cạnh nhau. Bạn có thể tìm một dòng phụ đề trong trình duyệt phụ đề, phát lại đoạn đó và tạo thẻ ghi nhớ Anki kèm âm thanh và ảnh chụp màn hình. ESH hỗ trợ các dịch vụ dịch thuật trực tuyến, dịch bằng AI và mô hình ngôn ngữ chạy trên máy.
 
-[English](../../README.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · **Tiếng Việt** · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
+[English](../../README.md) · [العربية](README.ar.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [বাংলা](README.bn.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [فارسی](README.fa.md) · [Suomi](README.fi.md) · [Filipino](README.fil.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · **Tiếng Việt** · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
 
 
 <sub>Do AI dịch; bản README tiếng Anh là chuẩn.</sub>
@@ -38,7 +38,7 @@
 | 🤖 **Dịch bằng AI** | Dùng ChatGPT, Claude, Gemini, DeepSeek và các dịch vụ khác, hoặc mô hình chạy trên máy của bạn (Ollama, LM Studio). |
 | 🎞️ **Trượt phụ đề** | Phụ đề nâng lên khi thanh điều khiển phát hiện ra và hạ xuống khi thanh ẩn. Hoạt động với uosc, OSC của mpv, ModernZ và các giao diện khác. |
 | 🗂️ **Trình duyệt phụ đề** | Cửa sổ riêng liệt kê mọi dòng của một luồng phụ đề: theo dõi tiến trình phát, tìm kiếm, nhấp đúp để tua đến dòng đó và hiển thị phụ đề bằng ngôn ngữ thứ hai bên cạnh. |
-| 🎨 **Menu cài đặt** | Mọi thứ được cấu hình ngay trong trình phát: nhiều chủ đề menu, hơn 30 chủ đề màu và 34 ngôn ngữ giao diện. |
+| 🎨 **Menu cài đặt** | Mọi thứ được cấu hình ngay trong trình phát: nhiều chủ đề menu, hơn 30 chủ đề màu và 41 ngôn ngữ giao diện. |
 
 Dịch khi trỏ vào từ và dịch tự động chạy trong trình phát, không cần tài khoản: dịch vụ mặc định (MyMemory) miễn phí và không cần khóa.
 
@@ -142,13 +142,13 @@ Truy cập [Wiki ESH](https://github.com/Tsune-Reient/mpv-extended-subtitle-help
 
 ## 🤖 Công bố về AI
 
-Dự án này được **viết hoàn toàn bằng AI** và **do con người kiểm thử**. Bắt đầu năm 2024 với một mô hình ChatGPT miễn phí, viết lại năm 2026 bằng ChatGPT (Sol 5.6), và từ đó phát triển cùng Claude (Sonnet 5.5, Opus 5.5 và Fable 5.2). Một số chỗ có thể chưa hoàn thiện. Hãy tạo issue để báo cáo lỗi nếu bạn gặp phải.
+ESH được viết bằng **Claude**, còn **ChatGPT** được dùng để sửa lỗi và hoàn thiện. Dự án **được con người kiểm thử**.
 
 ## 🙏 Ghi công
 
 - [**interSubs**](https://github.com/oltodosel/interSubs) (oltodosel): nguồn cảm hứng cho chế độ chi tiết (cửa sổ bật lên có thể cuộn, tích hợp nhiều từ điển, phát âm, từ điển ngoại tuyến và lưu từ).
 - [**Anki**](https://apps.ankiweb.net/), [**AnkiConnect**](https://github.com/FooSoft/anki-connect): thẻ ghi nhớ, và tiện ích mà ESH dùng để gửi từ đã lưu.
-- [**PotPlayer**](https://potplayer.daum.net/): nguồn cảm hứng cho phụ đề trượt và trình duyệt phụ đề.
+- [**PotPlayer**](https://potplayer.tv/): nguồn cảm hứng cho phụ đề trượt và trình duyệt phụ đề.
 - [**uosc**](https://github.com/tomasklaen/uosc) (tomasklaen): giao diện và hiệu ứng trượt của menu mô phỏng theo nó.
 - [**rootBrz**](https://github.com/rootBrz), [**mdawec**](https://github.com/mdawec): ý tưởng, góp ý và kiểm thử.
 

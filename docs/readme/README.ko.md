@@ -6,7 +6,7 @@
 
 단어 위에 마우스 포인터를 올려 번역문을 확인하거나, 이중 자막을 켜 원문과 번역문을 함께 읽을 수 있습니다. 자막 브라우저에서 원하는 자막을 검색해 다시 재생하고, 오디오와 스크린샷이 포함된 Anki 암기 카드를 만들 수도 있습니다. 온라인 번역 서비스, AI 번역 및 로컬 언어 모델을 지원합니다.
 
-[English](../../README.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · **한국어** · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
+[English](../../README.md) · [العربية](README.ar.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [বাংলা](README.bn.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [فارسی](README.fa.md) · [Suomi](README.fi.md) · [Filipino](README.fil.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · **한국어** · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
 
 
 <sub>AI가 번역했습니다. 영어 README가 원문입니다.</sub>
@@ -38,7 +38,7 @@
 | 🤖 **AI 번역** | ChatGPT, Claude, Gemini, DeepSeek 등이나 컴퓨터에서 직접 실행하는 로컬 모델(Ollama, LM Studio)을 사용합니다. |
 | 🎞️ **자막 슬라이드** | 재생 바가 나타나면 자막이 올라가고 사라지면 내려옵니다. uosc, mpv 기본 OSC, ModernZ 등과 작동합니다. |
 | 🗂️ **자막 브라우저** | 별도 창에 자막 트랙의 모든 줄을 표시합니다. 재생 위치 따라가기, 검색, 더블 클릭으로 해당 시점 이동, 다른 언어의 자막 나란히 보기를 지원합니다. |
-| 🎨 **설정 메뉴** | 플레이어에서 모든 기능을 설정할 수 있습니다. 다양한 메뉴 테마, 30개 이상의 색상 테마, 34개 UI 언어를 지원합니다. |
+| 🎨 **설정 메뉴** | 플레이어에서 모든 기능을 설정할 수 있습니다. 다양한 메뉴 테마, 30개 이상의 색상 테마, 41개 UI 언어를 지원합니다. |
 
 마우스 오버 번역과 자동 번역은 플레이어 안에서 작동하며 계정이 필요 없습니다. 기본 서비스(MyMemory)는 무료이며 키가 필요 없습니다.
 
@@ -142,13 +142,13 @@ ESH는 번역 서비스에 `curl`로 접속합니다(Windows 10/11과 macOS에 �
 
 ## 🤖 AI 사용 고지
 
-이 프로젝트는 **전부 AI가 작성**했고 **사람이 테스트**했습니다. 2024년 무료 ChatGPT 모델로 시작해 2026년 ChatGPT(Sol 5.6)로 다시 작성했고, 이후 Claude(Sonnet 5.5, Opus 5.5, Fable 5.2)로 개발하고 있습니다. 아직 다듬어지지 않은 부분이 있을 수 있습니다. 문제가 있다면 이슈를 등록해 주세요.
+ESH는 **Claude**로 작성되었으며, 수정과 개선에는 **ChatGPT**를 사용했습니다. 프로젝트는 **사람이 테스트했습니다**.
 
 ## 🙏 감사의 말
 
 - [**interSubs**](https://github.com/oltodosel/interSubs) (oltodosel): 상세 모드의 영감(여러 사전이 있는 스크롤 팝업, 발음, 오프라인 사전, 저장한 단어).
 - [**Anki**](https://apps.ankiweb.net/), [**AnkiConnect**](https://github.com/FooSoft/anki-connect): 암기 카드와, ESH가 저장한 단어를 보내는 부가 기능.
-- [**PotPlayer**](https://potplayer.daum.net/): 자막 슬라이드와 자막 브라우저의 영감.
+- [**PotPlayer**](https://potplayer.tv/): 자막 슬라이드와 자막 브라우저의 영감.
 - [**uosc**](https://github.com/tomasklaen/uosc) (tomasklaen): 메뉴의 디자인과 슬라이드 전환 효과를 참고했습니다.
 - [**rootBrz**](https://github.com/rootBrz), [**mdawec**](https://github.com/mdawec): 아이디어, 의견, 테스트.
 

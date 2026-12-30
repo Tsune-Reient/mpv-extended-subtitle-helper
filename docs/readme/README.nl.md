@@ -6,7 +6,7 @@
 
 Wijs een woord aan om de vertaling te zien of schakel tweetalige ondertitels in om het origineel en de vertaling tegelijk te lezen. Zoek een regel op in de ondertitelbrowser, speel die opnieuw af en maak een Anki-kaart met geluid en een schermafbeelding. ESH ondersteunt online vertaaldiensten, AI-vertaling en lokale taalmodellen.
 
-[English](../../README.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · **Nederlands** · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
+[English](../../README.md) · [العربية](README.ar.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [বাংলা](README.bn.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [فارسی](README.fa.md) · [Suomi](README.fi.md) · [Filipino](README.fil.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Bahasa Melayu](README.ms.md) · **Nederlands** · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
 
 
 <sub>Vertaald door AI; de Engelse README is leidend.</sub>
@@ -38,7 +38,7 @@ Wijs een woord aan om de vertaling te zien of schakel tweetalige ondertitels in 
 | 🤖 **AI-vertaling** | ChatGPT, Claude, Gemini, DeepSeek en anderen, of een model op je eigen computer (Ollama, LM Studio). |
 | 🎞️ **Ondertitelverschuiving** | Ondertitels schuiven omhoog als de afspeelbalk verschijnt en omlaag als die verdwijnt. Werkt met uosc, de eigen OSC van mpv, ModernZ en meer. |
 | 🗂️ **Ondertitelbrowser** | Een apart venster met alle regels van een ondertitelspoor: volgt de weergave, laat je zoeken en met een dubbelklik naar een regel springen, en toont een tweede taal ernaast. |
-| 🎨 **Instellingenmenu** | Alles stel je in de speler in: meerdere menuthema’s, meer dan 30 kleurthema’s en 34 interfacetalen. |
+| 🎨 **Instellingenmenu** | Alles stel je in de speler in: meerdere menuthema’s, meer dan 30 kleurthema’s en 41 interfacetalen. |
 
 Vertaling bij aanwijzen en automatische vertaling werken in de speler zonder account: de standaarddienst (MyMemory) is gratis en zonder sleutel.
 
@@ -142,13 +142,13 @@ Bekijk de [ESH-wiki](https://github.com/Tsune-Reient/mpv-extended-subtitle-helpe
 
 ## 🤖 Over AI
 
-Dit project is **volledig door AI geschreven** en **door mensen getest**. Het begon in 2024 met een gratis ChatGPT-model, werd in 2026 herschreven met ChatGPT (Sol 5.6) en sindsdien ontwikkeld met Claude (Sonnet 5.5, Opus 5.5 en Fable 5.2). Er kunnen nog onvolkomenheden zijn; open een issue als je er een tegenkomt.
+ESH is geschreven met **Claude**. **ChatGPT** is gebruikt voor correcties en verbeteringen. Het project is **door mensen getest**.
 
 ## 🙏 Met dank aan
 
 - [**interSubs**](https://github.com/oltodosel/interSubs) (oltodosel): de inspiratie voor de gedetailleerde modus (de scrollbare pop-up met meerdere woordenboeken, uitspraak, offlinewoordenboeken en opgeslagen woorden).
 - [**Anki**](https://apps.ankiweb.net/), [**AnkiConnect**](https://github.com/FooSoft/anki-connect): flashcards en de add-on waarmee ESH opgeslagen woorden verstuurt.
-- [**PotPlayer**](https://potplayer.daum.net/): de inspiratie voor het schuiven van ondertitels en de ondertitelbrowser.
+- [**PotPlayer**](https://potplayer.tv/): de inspiratie voor het schuiven van ondertitels en de ondertitelbrowser.
 - [**uosc**](https://github.com/tomasklaen/uosc) (tomasklaen): het uiterlijk en schuiven van de menu’s is hierop gebaseerd.
 - [**rootBrz**](https://github.com/rootBrz), [**mdawec**](https://github.com/mdawec): ideeën, feedback en testen.
 

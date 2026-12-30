@@ -6,7 +6,7 @@
 
 Uzvirziet kursoru uz vārda, lai redzētu tā tulkojumu, vai ieslēdziet divvalodu subtitrus, lai vienlaikus lasītu oriģinālu un tulkojumu. Atrodiet vajadzīgo rindu subtitru pārlūkā, atskaņojiet to vēlreiz un izveidojiet Anki kartīti ar skaņu un ekrānuzņēmumu. ESH atbalsta tiešsaistes tulkošanas pakalpojumus, tulkošanu ar mākslīgo intelektu un lokālus valodas modeļus.
 
-[English](../../README.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · **Latviešu** · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
+[English](../../README.md) · [العربية](README.ar.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [বাংলা](README.bn.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [فارسی](README.fa.md) · [Suomi](README.fi.md) · [Filipino](README.fil.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · **Latviešu** · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
 
 [![version](https://img.shields.io/github/v/release/Tsune-Reient/mpv-extended-subtitle-helper?label=version&color=blue)](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest)
 ![mpv](https://img.shields.io/badge/mpv-0.41%2B-8a2be2)
@@ -35,7 +35,7 @@ Uzvirziet kursoru uz vārda, lai redzētu tā tulkojumu, vai ieslēdziet divvalo
 | 🤖 **MI tulkošana** | ChatGPT, Claude, Gemini, DeepSeek un citi vai modelis jūsu datorā (Ollama, LM Studio). |
 | 🎞️ **Subtitru pacelšana** | Subtitri paceļas, kad parādās atskaņošanas josla, un nolaižas, kad tā paslēpjas. Darbojas ar uosc, paša mpv OSC, ModernZ u.c. |
 | 🗂️ **Subtitru pārlūks** | Atsevišķs logs ar visām celiņa rindām: seko atskaņošanai, ļauj meklēt un ar dubultklikšķi pāriet uz vajadzīgo rindu un blakus rāda otru valodu. |
-| 🎨 **Iestatījumu izvēlne** | Viss iestatāms atskaņotājā: vairākas izvēlnes tēmas, vairāk nekā 30 krāsu tēmas un 34 saskarnes valodas. |
+| 🎨 **Iestatījumu izvēlne** | Viss iestatāms atskaņotājā: vairākas izvēlnes tēmas, vairāk nekā 30 krāsu tēmas un 41 saskarnes valoda. |
 
 Tulkošana, uzvirzot kursoru, un automātiskā tulkošana darbojas bez konta: noklusētais pakalpojums (MyMemory) ir bezmaksas un neprasa atslēgu.
 
@@ -139,13 +139,13 @@ Subtitru teksts un vārdi zem kursora tiek sūtīti izvēlētajam tulkošanas pa
 
 ## 🤖 Par MI izmantošanu
 
-Šo projektu **pilnībā uzrakstījis MI**, un **cilvēki to pārbaudījuši**. Tas sākās 2024. gadā ar bezmaksas ChatGPT modeli, 2026. gadā tika pārrakstīts ar ChatGPT (Sol 5.6) un kopš tā laika tiek attīstīts ar Claude (Sonnet 5.5, Opus 5.5 un Fable 5.2). Iespējamas nepilnības. Ja tās pamanāt, ziņojiet sadaļā Issues.
+ESH ir izstrādāts, izmantojot **Claude**, bet labojumiem un uzlabojumiem izmantots **ChatGPT**. Projektu **testēja cilvēki**.
 
 ## 🙏 Pateicības
 
 - [**interSubs**](https://github.com/oltodosel/interSubs) (oltodosel): detalizētā režīma iedvesma (ritināms logs ar vairākām vārdnīcām, izruna, bezsaistes vārdnīcas un saglabātie vārdi).
 - [**Anki**](https://apps.ankiweb.net/), [**AnkiConnect**](https://github.com/FooSoft/anki-connect): mācību kartītes un papildinājums, caur kuru ESH sūta saglabātos vārdus.
-- [**PotPlayer**](https://potplayer.daum.net/): subtitru pacelšanas un subtitru pārlūka iedvesma.
+- [**PotPlayer**](https://potplayer.tv/): subtitru pacelšanas un subtitru pārlūka iedvesma.
 - [**uosc**](https://github.com/tomasklaen/uosc) (tomasklaen): izvēlņu izskats un slīdēšana veidoti pēc tā parauga.
 - [**rootBrz**](https://github.com/rootBrz), [**mdawec**](https://github.com/mdawec): idejas, atsauksmes un testēšana.
 

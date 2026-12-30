@@ -6,7 +6,7 @@
 
 Najeďte ukazatelem na slovo a zobrazí se jeho překlad, nebo zapněte dvojjazyčné titulky a čtěte originál i překlad současně. Najděte repliku v prohlížeči titulků, přehrajte ji znovu a vytvořte si kartičku v Anki se zvukem a snímkem obrazovky. ESH podporuje online překladatelské služby, překlad pomocí AI a místní jazykové modely.
 
-[English](../../README.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · **Čeština** · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
+[English](../../README.md) · [العربية](README.ar.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [বাংলা](README.bn.md) · **Čeština** · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [فارسی](README.fa.md) · [Suomi](README.fi.md) · [Filipino](README.fil.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
 
 <sub>Přeloženo umělou inteligencí; rozhodující je anglické README.</sub>
 
@@ -37,7 +37,7 @@ Najeďte ukazatelem na slovo a zobrazí se jeho překlad, nebo zapněte dvojjazy
 | 🤖 **Překlad pomocí AI** | ChatGPT, Claude, Gemini, DeepSeek a další, nebo model ve vašem počítači (Ollama, LM Studio). |
 | 🎞️ **Posun titulků** | Titulky se zvednou, když se objeví panel přehrávání, a klesnou, když zmizí. Funguje s uosc, vlastním OSC přehrávače mpv, ModernZ a dalšími. |
 | 🗂️ **Prohlížeč titulků** | Samostatné okno se všemi řádky stopy: sleduje přehrávání, umožňuje vyhledávat a dvojklikem přecházet na čas repliky a zobrazuje druhý jazyk vedle prvního. |
-| 🎨 **Nabídka nastavení** | Vše se nastavuje přímo v přehrávači: několik motivů nabídky, přes 30 barevných motivů a 34 jazyků rozhraní. |
+| 🎨 **Nabídka nastavení** | Vše se nastavuje přímo v přehrávači: několik motivů nabídky, přes 30 barevných motivů a 41 jazyků rozhraní. |
 
 Překlad při najetí a automatický překlad fungují v přehrávači bez účtu: výchozí služba (MyMemory) je zdarma a nevyžaduje klíč.
 
@@ -141,13 +141,13 @@ Navštivte [wiki ESH](https://github.com/Tsune-Reient/mpv-extended-subtitle-help
 
 ## 🤖 O využití AI
 
-Tento projekt je **celý napsaný umělou inteligencí** a **testovaný lidmi**. Začal v roce 2024 s bezplatným modelem ChatGPT, v roce 2026 byl přepsán s ChatGPT (Sol 5.6) a od té doby se vyvíjí s Claude (Sonnet 5.5, Opus 5.5 a Fable 5.2). Občas můžete narazit na nedokonalost; pokud ji najdete, nahlaste ji v GitHub Issues.
+ESH byl napsán pomocí **Claude**, k opravám a vylepšením byl použit **ChatGPT**. Projekt byl **testován lidmi**.
 
 ## 🙏 Poděkování
 
 - [**interSubs**](https://github.com/oltodosel/interSubs) (oltodosel): inspirace pro podrobný režim (posuvné okno s více slovníky, výslovnost, offline slovníky a uložená slova).
 - [**Anki**](https://apps.ankiweb.net/), [**AnkiConnect**](https://github.com/FooSoft/anki-connect): kartičky na učení a doplněk, přes který ESH posílá uložená slova.
-- [**PotPlayer**](https://potplayer.daum.net/): inspirace pro posouvání titulků a prohlížeč titulků.
+- [**PotPlayer**](https://potplayer.tv/): inspirace pro posouvání titulků a prohlížeč titulků.
 - [**uosc**](https://github.com/tomasklaen/uosc) (tomasklaen): podle něj vypadají a vysouvají se nabídky.
 - [**rootBrz**](https://github.com/rootBrz), [**mdawec**](https://github.com/mdawec): nápady, zpětná vazba a testování.
 

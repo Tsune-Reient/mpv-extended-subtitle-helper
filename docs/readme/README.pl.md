@@ -6,7 +6,7 @@
 
 Najedź na słowo, aby zobaczyć jego tłumaczenie, lub włącz dwujęzyczne napisy, by czytać jednocześnie oryginał i tłumaczenie. Znajdź kwestię w przeglądarce napisów, odtwórz ją ponownie i utwórz fiszkę Anki z dźwiękiem i zrzutem ekranu. ESH obsługuje internetowe usługi tłumaczeniowe, tłumaczenie z pomocą AI i lokalne modele językowe.
 
-[English](../../README.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Nederlands](README.nl.md) · **Polski** · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
+[English](../../README.md) · [العربية](README.ar.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [বাংলা](README.bn.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [فارسی](README.fa.md) · [Suomi](README.fi.md) · [Filipino](README.fil.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · **Polski** · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
 
 <sub>Przetłumaczono za pomocą AI; rozstrzygająca jest angielska wersja README.</sub>
 
@@ -37,7 +37,7 @@ Najedź na słowo, aby zobaczyć jego tłumaczenie, lub włącz dwujęzyczne nap
 | 🤖 **Tłumaczenie AI** | ChatGPT, Claude, Gemini, DeepSeek i inne albo model na własnym komputerze (Ollama, LM Studio). |
 | 🎞️ **Przesuwanie napisów** | Napisy unoszą się, gdy pojawia się pasek odtwarzania, i opadają, gdy znika. Działa z uosc, własnym OSC mpv, ModernZ i innymi. |
 | 🗂️ **Przeglądarka napisów** | Osobne okno ze wszystkimi wierszami ścieżki: śledzi odtwarzanie, umożliwia wyszukiwanie i przechodzenie do kwestii dwukrotnym kliknięciem oraz wyświetla obok drugi język. |
-| 🎨 **Menu ustawień** | Wszystko ustawisz w odtwarzaczu: kilka motywów menu, ponad 30 motywów kolorów i 34 języki interfejsu. |
+| 🎨 **Menu ustawień** | Wszystko ustawisz w odtwarzaczu: kilka motywów menu, ponad 30 motywów kolorów i 41 języków interfejsu. |
 
 Tłumaczenie po najechaniu i automatyczne działają w odtwarzaczu bez konta: domyślna usługa (MyMemory) jest bezpłatna i nie wymaga klucza.
 
@@ -141,13 +141,13 @@ Odwiedź [wiki ESH](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper
 
 ## 🤖 O użyciu AI
 
-Ten projekt został **w całości napisany przez AI** i **przetestowany przez ludzi**. Zaczął się w 2024 r. od darmowego modelu ChatGPT, w 2026 r. przepisano go z ChatGPT (Sol 5.6), a od tego czasu powstaje z Claude (Sonnet 5.5, Opus 5.5 i Fable 5.2). Mogą zdarzyć się niedociągnięcia; jeśli je znajdziesz, zgłoś problem w GitHub Issues.
+ESH został napisany przy użyciu **Claude**, a **ChatGPT** wykorzystano do poprawek i udoskonaleń. Projekt został **przetestowany przez ludzi**.
 
 ## 🙏 Podziękowania
 
 - [**interSubs**](https://github.com/oltodosel/interSubs) (oltodosel): inspiracja dla trybu szczegółowego (przewijane okienko z wieloma słownikami, wymowa, słowniki offline i zapisane słowa).
 - [**Anki**](https://apps.ankiweb.net/), [**AnkiConnect**](https://github.com/FooSoft/anki-connect): fiszki oraz dodatek, przez który ESH wysyła zapisane słowa.
-- [**PotPlayer**](https://potplayer.daum.net/): inspiracja dla przesuwania napisów i przeglądarki napisów.
+- [**PotPlayer**](https://potplayer.tv/): inspiracja dla przesuwania napisów i przeglądarki napisów.
 - [**uosc**](https://github.com/tomasklaen/uosc) (tomasklaen): wzór wyglądu i przesuwania menu.
 - [**rootBrz**](https://github.com/rootBrz), [**mdawec**](https://github.com/mdawec): pomysły, opinie i testy.
 

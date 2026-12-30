@@ -6,7 +6,7 @@
 
 Посочете дума с курсора, за да видите превода ѝ, или включете двуезични субтитри, за да четете оригинала и превода едновременно. Намерете реплика в браузъра на субтитри, възпроизведете я отново и създайте карта в Anki със звук и екранна снимка. ESH поддържа онлайн услуги за превод, превод с изкуствен интелект и локални езикови модели.
 
-[English](../../README.md) · [Беларуская](README.be.md) · **Български** · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
+[English](../../README.md) · [العربية](README.ar.md) · [Беларуская](README.be.md) · **Български** · [বাংলা](README.bn.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [فارسی](README.fa.md) · [Suomi](README.fi.md) · [Filipino](README.fil.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
 
 [![version](https://img.shields.io/github/v/release/Tsune-Reient/mpv-extended-subtitle-helper?label=version&color=blue)](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest)
 ![mpv](https://img.shields.io/badge/mpv-0.41%2B-8a2be2)
@@ -35,7 +35,7 @@
 | 🤖 **Превод с ИИ** | ChatGPT, Claude, Gemini, DeepSeek и други, или модел на вашия компютър (Ollama, LM Studio). |
 | 🎞️ **Повдигане на субтитрите** | Субтитрите се вдигат, когато се появи лентата за възпроизвеждане, и слизат, когато се скрие. Работи с uosc, вградения OSC на mpv, ModernZ и други. |
 | 🗂️ **Браузър на субтитри** | Отделен прозорец с всички реплики от пистата: следва възпроизвеждането, позволява търсене и преминаване към реплика с двойно щракване и показва втори език редом. |
-| 🎨 **Меню с настройки** | Всичко се настройва в самия плейър: няколко стила на менюто, над 30 цветови теми и 34 езика на интерфейса. |
+| 🎨 **Меню с настройки** | Всичко се настройва в самия плейър: няколко стила на менюто, над 30 цветови теми и 41 езика на интерфейса. |
 
 Преводът при посочване и автоматичният превод работят в плейъра без регистрация: услугата по подразбиране (MyMemory) е безплатна и не изисква ключ.
 
@@ -139,13 +139,13 @@ ESH се свързва с услугите за превод чрез `curl` (�
 
 ## 🤖 Относно ИИ
 
-Този проект е **изцяло написан от ИИ** и **тестван от хора**. Започна през 2024 г. с безплатен модел на ChatGPT, беше пренаписан през 2026 г. с ChatGPT (Sol 5.6) и оттогава се развива с Claude (Sonnet 5.5, Opus 5.5 и Fable 5.2). Възможно е да има недостатъци. Ако забележите такива, подайте сигнал в раздела Issues.
+ESH е написан с помощта на **Claude**, а **ChatGPT** е използван за корекции и подобрения. Проектът е **тестван от хора**.
 
 ## 🙏 Благодарности
 
 - [**interSubs**](https://github.com/oltodosel/interSubs) (oltodosel): вдъхновение за подробния режим (превъртащ се прозорец с няколко речника, произношение, офлайн речници и запазени думи).
 - [**Anki**](https://apps.ankiweb.net/), [**AnkiConnect**](https://github.com/FooSoft/anki-connect): флашкарти и добавката, чрез която ESH изпраща запазените думи.
-- [**PotPlayer**](https://potplayer.daum.net/): вдъхновение за вдигането на субтитрите и браузъра на субтитри.
+- [**PotPlayer**](https://potplayer.tv/): вдъхновение за вдигането на субтитрите и браузъра на субтитри.
 - [**uosc**](https://github.com/tomasklaen/uosc) (tomasklaen): видът и плъзгането на менютата са по негов модел.
 - [**rootBrz**](https://github.com/rootBrz), [**mdawec**](https://github.com/mdawec): идеи, отзиви и тестване.
 

@@ -6,7 +6,7 @@
 
 Ține cursorul deasupra unui cuvânt pentru a-i vedea traducerea sau activează subtitrările bilingve pentru a citi originalul și traducerea în paralel. Caută o replică în browserul de subtitrări, redă din nou fragmentul și creează un card Anki cu sunet și captură de ecran. ESH acceptă servicii de traducere online, traduceri cu IA și modele lingvistice locale.
 
-[English](../../README.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · **Română** · [Русский](README.ru.md) · [Svenska](README.sv.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
+[English](../../README.md) · [العربية](README.ar.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [বাংলা](README.bn.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [فارسی](README.fa.md) · [Suomi](README.fi.md) · [Filipino](README.fil.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · **Română** · [Русский](README.ru.md) · [Svenska](README.sv.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
 
 <sub>Tradus de IA; README-ul în engleză este cel de referință.</sub>
 
@@ -37,7 +37,7 @@
 | 🤖 **Traducere cu IA** | Folosește ChatGPT, Claude, Gemini, DeepSeek și altele sau un model pe calculatorul tău (Ollama, LM Studio). |
 | 🎞️ **Glisarea subtitrărilor** | Subtitrările urcă atunci când apare bara de redare și coboară când se ascunde. Funcționează cu uosc, OSC-ul mpv, ModernZ și altele. |
 | 🗂️ **Browser de subtitrări** | O fereastră separată cu toate replicile unei piste: urmărește redarea, caută, sare la replica aleasă prin dublu clic și arată alături a doua limbă. |
-| 🎨 **Meniul de setări** | Totul se configurează în player: mai multe teme de meniu, peste 30 de teme de culori și 34 de limbi de interfață. |
+| 🎨 **Meniul de setări** | Totul se configurează în player: mai multe teme de meniu, peste 30 de teme de culori și 41 de limbi de interfață. |
 
 Traducerea la trecerea cursorului și cea automată funcționează direct în player, fără cont: serviciul implicit (MyMemory) este gratuit și nu cere cheie.
 
@@ -141,13 +141,13 @@ Consultă [wiki-ul ESH](https://github.com/Tsune-Reient/mpv-extended-subtitle-he
 
 ## 🤖 Declarație privind IA
 
-Acest proiect a fost **scris integral de IA** și **testat de oameni**. A început în 2024 cu un model ChatGPT gratuit, a fost rescris în 2026 cu ChatGPT (Sol 5.6) și de atunci este dezvoltat cu Claude (Sonnet 5.5, Opus 5.5 și Fable 5.2). Pot apărea unele imperfecțiuni; dacă întâlnești o problemă, deschide un issue.
+ESH a fost scris cu **Claude**, iar **ChatGPT** a fost folosit pentru corecturi și îmbunătățiri. Proiectul a fost **testat de oameni**.
 
 ## 🙏 Mulțumiri
 
 - [**interSubs**](https://github.com/oltodosel/interSubs) (oltodosel): inspirația pentru modul detaliat (fereastra derulabilă cu mai multe dicționare, pronunție, dicționare offline și cuvinte salvate).
 - [**Anki**](https://apps.ankiweb.net/), [**AnkiConnect**](https://github.com/FooSoft/anki-connect): cartonașe de învățare și extensia prin care ESH trimite cuvintele salvate.
-- [**PotPlayer**](https://potplayer.daum.net/): inspirația pentru glisarea subtitrărilor și browserul de subtitrări.
+- [**PotPlayer**](https://potplayer.tv/): inspirația pentru glisarea subtitrărilor și browserul de subtitrări.
 - [**uosc**](https://github.com/tomasklaen/uosc) (tomasklaen): aspectul și glisarea meniurilor îl au ca model.
 - [**rootBrz**](https://github.com/rootBrz), [**mdawec**](https://github.com/mdawec): idei, păreri și testare.
 

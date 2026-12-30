@@ -6,7 +6,7 @@
 
 単語にマウスポインターを合わせると翻訳が表示されます。二言語字幕を有効にして、原文と訳文を同時に読むこともできます。字幕ブラウザでセリフを検索してもう一度再生し、音声やスクリーンショット付きの Anki 学習カードを作成できます。ESH はオンラインの翻訳サービス、AI 翻訳、ローカルの言語モデルに対応しています。
 
-[English](../../README.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · **日本語** · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
+[English](../../README.md) · [العربية](README.ar.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [বাংলা](README.bn.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [فارسی](README.fa.md) · [Suomi](README.fi.md) · [Filipino](README.fil.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · **日本語** · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
 
 [![version](https://img.shields.io/github/v/release/Tsune-Reient/mpv-extended-subtitle-helper?label=version&color=blue)](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest)
 ![mpv](https://img.shields.io/badge/mpv-0.41%2B-8a2be2)
@@ -35,7 +35,7 @@
 | 🤖 **AI 翻訳** | ChatGPT、Claude、Gemini、DeepSeek などのモデルや、ローカル環境のモデル（Ollama、LM Studio）を使えます。 |
 | 🎞️ **字幕スライド** | 再生バーが出ると字幕が上がり、隠れると下がります。uosc、mpv 標準の OSC、ModernZ などで動作します。 |
 | 🗂️ **字幕ブラウザ** | 字幕トラックのすべての行を独立したウィンドウに表示します。再生位置に追従し、検索やダブルクリックでのシーク、別の言語の字幕を並べて表示できます。 |
-| 🎨 **設定メニュー** | プレーヤー内ですべて設定できます。複数のメニューテーマ、30 種類以上のカラーテーマ、34 種類の表示言語に対応しています。 |
+| 🎨 **設定メニュー** | プレーヤー内ですべて設定できます。複数のメニューテーマ、30 種類以上のカラーテーマ、41 種類の表示言語に対応しています。 |
 
 ホバー翻訳と自動翻訳はアカウントなしでプレーヤー内で動きます。既定のサービスである MyMemory は無料で、API キーも不要です。
 
@@ -139,13 +139,13 @@ ESH は翻訳サービスへの接続に `curl` を使います（Windows 10/11 
 
 ## 🤖 AI の利用について
 
-このプロジェクトのコードは **すべて AI が記述** し、**人間がテスト** しています。2024 年に無料の ChatGPT モデルで開発を始め、2026 年に ChatGPT（Sol 5.6）で全面的に書き直し、それ以降は Claude（Sonnet 5.5、Opus 5.5、Fable 5.2）を使って開発を続けています。不完全な点が残っている可能性があります。問題を見つけたら、Issue を作成してください。
+ESH は **Claude** で作成し、修正や改善には **ChatGPT** を使用しました。**人間によるテスト**も行っています。
 
 ## 🙏 謝辞
 
 - [**interSubs**](https://github.com/oltodosel/interSubs) (oltodosel): 詳細モードの着想元（複数の辞書を利用できるスクロール式のポップアップ、発音、オフライン辞書、単語の保存）。
 - [**Anki**](https://apps.ankiweb.net/), [**AnkiConnect**](https://github.com/FooSoft/anki-connect): 暗記カードと、ESH が保存した単語を送るアドオン。
-- [**PotPlayer**](https://potplayer.daum.net/): 字幕スライドと字幕ブラウザの着想元。
+- [**PotPlayer**](https://potplayer.tv/): 字幕スライドと字幕ブラウザの着想元。
 - [**uosc**](https://github.com/tomasklaen/uosc) (tomasklaen): メニューの外観とスライドの手本。
 - [**rootBrz**](https://github.com/rootBrz), [**mdawec**](https://github.com/mdawec): アイデア、意見、テスト。
 

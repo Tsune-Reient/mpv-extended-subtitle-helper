@@ -6,7 +6,7 @@
 
 Letakkan kursor di atas kata untuk melihat terjemahannya, atau aktifkan subtitel dwibahasa agar teks asli dan terjemahannya dapat dibaca berdampingan. Cari baris tertentu di penjelajah subtitel, putar kembali bagian tersebut, lalu buat kartu hafalan Anki dengan audio dan tangkapan layar. ESH mendukung layanan terjemahan daring, terjemahan berbasis AI, dan model bahasa lokal.
 
-[English](../../README.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · **Bahasa Indonesia** · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
+[English](../../README.md) · [العربية](README.ar.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [বাংলা](README.bn.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [فارسی](README.fa.md) · [Suomi](README.fi.md) · [Filipino](README.fil.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · **Bahasa Indonesia** · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
 
 
 <sub>Diterjemahkan oleh AI; README bahasa Inggris adalah acuannya.</sub>
@@ -38,7 +38,7 @@ Letakkan kursor di atas kata untuk melihat terjemahannya, atau aktifkan subtitel
 | 🤖 **Terjemahan AI** | Gunakan ChatGPT, Claude, Gemini, DeepSeek, dan lainnya, atau model yang dijalankan di komputer Anda (Ollama, LM Studio). |
 | 🎞️ **Geser subtitel** | Subtitel naik saat bilah pemutaran muncul dan turun saat tersembunyi. Bekerja dengan uosc, OSC bawaan mpv, ModernZ, dan lainnya. |
 | 🗂️ **Penjelajah subtitel** | Jendela terpisah yang menampilkan semua baris dalam satu trek subtitel. Daftar mengikuti posisi pemutaran, dapat dicari, mendukung klik ganda untuk melompat ke waktu tertentu, dan dapat menampilkan subtitel dalam bahasa kedua di sampingnya. |
-| 🎨 **Menu pengaturan** | Semua diatur di dalam pemutar: beberapa tema menu, lebih dari 30 tema warna, dan 34 bahasa antarmuka. |
+| 🎨 **Menu pengaturan** | Semua diatur di dalam pemutar: beberapa tema menu, lebih dari 30 tema warna, dan 41 bahasa antarmuka. |
 
 Terjemahan saat kursor di atas kata dan terjemahan otomatis berjalan di pemutar tanpa akun: layanan bawaan (MyMemory) gratis dan tanpa kunci.
 
@@ -142,13 +142,13 @@ Kunjungi [Wiki ESH](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper
 
 ## 🤖 Pengungkapan AI
 
-Proyek ini **ditulis sepenuhnya oleh AI** dan **diuji oleh manusia**. Dimulai 2024 dengan model ChatGPT gratis, ditulis ulang 2026 dengan ChatGPT (Sol 5.6), dan sejak itu dikembangkan dengan Claude (Sonnet 5.5, Opus 5.5, dan Fable 5.2). Sesekali mungkin ada kekurangan; buka issue bila menemukannya.
+ESH ditulis menggunakan **Claude**, dengan **ChatGPT** digunakan untuk koreksi dan penyempurnaan. Proyek ini **diuji oleh manusia**.
 
 ## 🙏 Penghargaan
 
 - [**interSubs**](https://github.com/oltodosel/interSubs) (oltodosel): inspirasi mode detail (pop-up dengan beberapa kamus yang dapat digulir, pelafalan, kamus luring, dan kata tersimpan).
 - [**Anki**](https://apps.ankiweb.net/), [**AnkiConnect**](https://github.com/FooSoft/anki-connect): kartu hafalan, serta add-on yang dipakai ESH untuk mengirim kata.
-- [**PotPlayer**](https://potplayer.daum.net/): inspirasi geser subtitel dan penjelajah subtitel.
+- [**PotPlayer**](https://potplayer.tv/): inspirasi geser subtitel dan penjelajah subtitel.
 - [**uosc**](https://github.com/tomasklaen/uosc) (tomasklaen): tampilan dan animasi pergeseran menu terinspirasi darinya.
 - [**rootBrz**](https://github.com/rootBrz), [**mdawec**](https://github.com/mdawec): ide, masukan, dan pengujian.
 

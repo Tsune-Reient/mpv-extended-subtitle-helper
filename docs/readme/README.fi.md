@@ -6,7 +6,7 @@
 
 Vie osoitin sanan päälle nähdäksesi sen käännöksen tai ota kaksikieliset tekstitykset käyttöön ja lue alkuperäistä tekstiä ja käännöstä rinnakkain. Etsi repliikki tekstitysselaimesta, toista se uudelleen ja luo Anki-muistikortti, johon sisältyvät ääni ja kuvakaappaus. ESH tukee verkossa toimivia käännöspalveluita, tekoälykäännöksiä ja paikallisia kielimalleja.
 
-[English](../../README.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · **Suomi** · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
+[English](../../README.md) · [العربية](README.ar.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [বাংলা](README.bn.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [فارسی](README.fa.md) · **Suomi** · [Filipino](README.fil.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
 
 <sub>Tekoälyn kääntämä; englanninkielinen README on ensisijainen.</sub>
 
@@ -37,7 +37,7 @@ Vie osoitin sanan päälle nähdäksesi sen käännöksen tai ota kaksikieliset 
 | 🤖 **Tekoälykäännös** | ChatGPT, Claude, Gemini, DeepSeek ym. tai malli omalla koneellasi (Ollama, LM Studio). |
 | 🎞️ **Tekstityksen liu'utus** | Tekstitykset nousevat, kun toistopalkki tulee näkyviin, ja laskevat, kun se piiloutuu. Toimii uoscin, mpv:n oman OSC:n, ModernZ:n ym. kanssa. |
 | 🗂️ **Tekstitysselain** | Erillinen ikkuna, jossa raidan kaikki rivit: seuraa toistoa, mahdollistaa haun ja siirtymisen haluttuun kohtaan kaksoisnapsautuksella sekä näyttää toisen kielen rinnalla. |
-| 🎨 **Asetusvalikko** | Kaikki säädetään soittimessa: useita valikkoteemoja, yli 30 väriteemaa ja 34 käyttöliittymän kieltä. |
+| 🎨 **Asetusvalikko** | Kaikki säädetään soittimessa: useita valikkoteemoja, yli 30 väriteemaa ja 41 käyttöliittymän kieltä. |
 
 Osoitinkäännös ja automaattinen käännös toimivat soittimessa ilman tiliä: oletuspalvelu (MyMemory) on maksuton eikä vaadi avainta.
 
@@ -141,13 +141,13 @@ Tutustu [ESH-wikiin](https://github.com/Tsune-Reient/mpv-extended-subtitle-helpe
 
 ## 🤖 Tietoa tekoälyn käytöstä
 
-Projekti on **kokonaan tekoälyn kirjoittama** ja **ihmisten testaama**. Se alkoi 2024 ilmaisella ChatGPT-mallilla, kirjoitettiin uudelleen 2026 ChatGPT:llä (Sol 5.6) ja sitä on sen jälkeen kehitetty Claudella (Sonnet 5.5, Opus 5.5 ja Fable 5.2). Puutteita voi esiintyä. Jos huomaat sellaisen, ilmoita siitä GitHub Issues -osiossa.
+ESH on kirjoitettu **Claudella**, ja **ChatGPT:tä** on käytetty korjauksiin ja viimeistelyyn. Projekti on **ihmisten testaama**.
 
 ## 🙏 Kiitokset
 
 - [**interSubs**](https://github.com/oltodosel/interSubs) (oltodosel): yksityiskohtaisen tilan innoittaja (vieritettävä monisanakirjaikkuna, ääntäminen, offline-sanakirjat ja tallennetut sanat).
 - [**Anki**](https://apps.ankiweb.net/), [**AnkiConnect**](https://github.com/FooSoft/anki-connect): muistikortit ja lisäosa, jonka kautta ESH lähettää tallennetut sanat.
-- [**PotPlayer**](https://potplayer.daum.net/): tekstitysten liu'utuksen ja tekstitysselaimen innoittaja.
+- [**PotPlayer**](https://potplayer.tv/): tekstitysten liu'utuksen ja tekstitysselaimen innoittaja.
 - [**uosc**](https://github.com/tomasklaen/uosc) (tomasklaen): valikoiden ulkoasu ja liike on tehty sen mallin mukaan.
 - [**rootBrz**](https://github.com/rootBrz), [**mdawec**](https://github.com/mdawec): ideat, palaute ja testaus.
 

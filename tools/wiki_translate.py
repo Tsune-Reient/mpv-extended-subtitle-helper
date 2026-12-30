@@ -15,6 +15,7 @@ LANGS = dict(zip(
     "en be bg cs da de el es et fi fr hi hu id it ja kk ko lt lv nl pl pt pt-pt ro ru sv th tr uk vi zh zh-tw".split(),
     "English|Беларуская|Български|Čeština|Dansk|Deutsch|Ελληνικά|Español|Eesti|Suomi|Français|हिन्दी|Magyar|Bahasa Indonesia|Italiano|日本語|Қазақша|한국어|Lietuvių|Latviešu|Nederlands|Polski|Português (Brasil)|Português (Portugal)|Română|Русский|Svenska|ไทย|Türkçe|Українська|Tiếng Việt|简体中文|繁體中文".split("|"),
     strict=True))
+LANGS = dict(sorted({**LANGS, **{'ar': 'العربية', 'bn': 'বাংলা', 'fa': 'فارسی', 'fil': 'Filipino', 'ms': 'Bahasa Melayu', 'ta': 'தமிழ்', 'ur': 'اردو'}}.items(), key=lambda item: (item[0] != "en", item[0])))
 MARK = "<!-- esh-languages -->"
 HEADER = re.compile(r"<!-- esh-mt (\w+) (\w+) -->\n")
 REVIEW = re.compile(r"<!-- esh-reviewed (\{[^\n]*\}) -->\n")
