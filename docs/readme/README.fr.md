@@ -141,7 +141,7 @@ Consultez le [Wiki d’ESH](https://github.com/Tsune-Reient/mpv-extended-subtitl
 
 ## 🤖 Transparence sur l’IA
 
-ESH a été écrit avec **Claude**, et **ChatGPT** a servi aux corrections et aux améliorations. Le projet a été **testé par des humains**.
+Ce projet a été **entièrement écrit par IA** et **testé par des humains**. Le développement est assuré par **Claude**, et **ChatGPT** est utilisé pour les corrections et les améliorations. Il peut rester quelques imperfections ; merci de signaler tout problème.
 
 ## 🙏 Remerciements
 

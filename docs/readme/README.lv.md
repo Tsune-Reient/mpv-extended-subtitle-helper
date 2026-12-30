@@ -139,7 +139,7 @@ Subtitru teksts un vārdi zem kursora tiek sūtīti izvēlētajam tulkošanas pa
 
 ## 🤖 Par MI izmantošanu
 
-ESH ir izstrādāts, izmantojot **Claude**, bet labojumiem un uzlabojumiem izmantots **ChatGPT**. Projektu **testēja cilvēki**.
+Šo projektu **pilnībā uzrakstījis MI**, un **cilvēki to pārbaudījuši**. Izstrādē tiek izmantots **Claude**, bet labojumiem un pilnveidošanai – **ChatGPT**. Iespējamas nepilnības. Ja tās pamanāt, ziņojiet sadaļā Issues.
 
 ## 🙏 Pateicības
 

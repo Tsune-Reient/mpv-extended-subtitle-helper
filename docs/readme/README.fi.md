@@ -141,7 +141,7 @@ Tutustu [ESH-wikiin](https://github.com/Tsune-Reient/mpv-extended-subtitle-helpe
 
 ## 🤖 Tietoa tekoälyn käytöstä
 
-ESH on kirjoitettu **Claudella**, ja **ChatGPT:tä** on käytetty korjauksiin ja viimeistelyyn. Projekti on **ihmisten testaama**.
+Projekti on **kokonaan tekoälyn kirjoittama** ja **ihmisten testaama**. Kehityksestä vastaa **Claude**, ja **ChatGPT:tä** käytetään korjauksiin ja viimeistelyyn. Puutteita voi esiintyä. Jos huomaat sellaisen, ilmoita siitä GitHub Issues -osiossa.
 
 ## 🙏 Kiitokset
 

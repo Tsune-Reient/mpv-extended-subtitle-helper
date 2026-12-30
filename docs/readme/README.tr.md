@@ -141,7 +141,7 @@ Altyazı metni ve gösterilen sözcükler seçtiğiniz çeviri hizmetine gönder
 
 ## 🤖 Yapay zekâ bildirimi
 
-ESH, **Claude** kullanılarak yazıldı; düzeltmeler ve iyileştirmeler için **ChatGPT** kullanıldı. Proje **insanlar tarafından test edildi**.
+Bu proje **tamamen yapay zekâ tarafından yazıldı** ve **insanlarca sınandı**. Geliştirme **Claude** ile yürütülür; düzeltmeler ve iyileştirmeler için **ChatGPT** kullanılır. Zaman zaman sorunlarla karşılaşabilirsiniz; bir sorun bulursanız lütfen bir issue açın.
 
 ## 🙏 Teşekkürler
 

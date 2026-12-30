@@ -141,7 +141,7 @@ Lawati [Wiki ESH](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/w
 
 ## 🤖 Pendedahan AI
 
-ESH ditulis menggunakan **Claude**, manakala **ChatGPT** digunakan untuk pembetulan dan penambahbaikan. Projek ini **diuji oleh manusia**.
+Projek ini **ditulis sepenuhnya oleh AI**, dengan **Claude** mengendalikan pembangunan dan **ChatGPT** digunakan untuk pembetulan dan penambahbaikan. Projek ini **diuji oleh manusia**. Mungkin terdapat kekurangan sekali-sekala; sila buka isu di GitHub jika anda menemukannya.
 
 ## 🙏 Penghargaan
 

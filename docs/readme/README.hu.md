@@ -141,7 +141,7 @@ Az [ESH wikijében](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper
 
 ## 🤖 MI-nyilatkozat
 
-Az ESH **Claude-dal** készült, a javításokhoz és finomításhoz pedig **ChatGPT-t** használtak. A projektet **emberek tesztelték**.
+A projektet **teljes egészében MI írta**, és **emberek tesztelték**. A fejlesztést **Claude** végzi, a javításokhoz és finomításhoz pedig **ChatGPT-t** használnak. Előfordulhatnak hibák; ha találsz, nyiss issue-t.
 
 ## 🙏 Köszönet
 

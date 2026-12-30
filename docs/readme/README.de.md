@@ -139,7 +139,7 @@ Im [ESH-Wiki](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/
 
 ## 🤖 Hinweis zur KI
 
-ESH wurde mit **Claude** geschrieben. **ChatGPT** wurde für Korrekturen und Verbesserungen verwendet. Das Projekt wurde **von Menschen getestet**.
+Dieses Projekt wurde **vollständig von KI geschrieben** und **von Menschen getestet**. Die Entwicklung erfolgt mit **Claude**, während **ChatGPT** für Korrekturen und Verbesserungen eingesetzt wird. Mit gelegentlichen Unzulänglichkeiten ist zu rechnen. Wenn dir eine auffällt, eröffne bitte ein Issue.
 
 ## 🙏 Danksagungen
 

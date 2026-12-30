@@ -139,7 +139,7 @@ Subtitrų tekstas ir žodžiai, ant kurių užvestas žymeklis, siunčiami pasir
 
 ## 🤖 Apie DI naudojimą
 
-ESH sukurtas naudojant **Claude**, o taisymams ir tobulinimui naudotas **ChatGPT**. Projektą **išbandė žmonės**.
+Projektą **visiškai parašė DI**, o **išbandė žmonės**. Kuriant projektą naudojamas **Claude**, o taisymams ir tobulinimui – **ChatGPT**. Gali pasitaikyti trūkumų. Pastebėję juos, praneškite skiltyje Issues.
 
 ## 🙏 Padėkos
 
