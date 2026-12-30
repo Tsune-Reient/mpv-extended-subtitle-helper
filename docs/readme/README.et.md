@@ -6,7 +6,7 @@
 
 Osuta kursoriga sõnale, et näha selle tõlget, või lülita sisse kakskeelsed subtiitrid, et lugeda korraga originaali ja tõlget. Otsi subtiitribrauserist repliik, esita see uuesti ning loo heli ja kuvatõmmisega Anki õppekaart. ESH toetab veebipõhiseid tõlketeenuseid, tehisaru abil tõlkimist ja kohalikke keelemudeleid.
 
-[English](../../README.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · **Eesti** · [Suomi](README.fi.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
+[English](../../README.md) · [العربية](README.ar.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [বাংলা](README.bn.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · **Eesti** · [فارسی](README.fa.md) · [Suomi](README.fi.md) · [Filipino](README.fil.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
 
 
 <sub>Tõlkinud tehisaru; aluseks on ingliskeelne README.</sub>
@@ -38,7 +38,7 @@ Osuta kursoriga sõnale, et näha selle tõlget, või lülita sisse kakskeelsed 
 | 🤖 **Tehisarutõlge** | ChatGPT, Claude, Gemini, DeepSeek jt või mudel sinu enda arvutis (Ollama, LM Studio). |
 | 🎞️ **Subtiitrite libisemine** | Subtiitrid tõusevad, kui ilmub esitusriba, ja laskuvad, kui see peidetakse. Töötab uosc-i, mpv enda OSC, ModernZ jt-ga. |
 | 🗂️ **Subtiitribrauser** | Eraldi aken subtiitriraja kõigi ridadega: jälgib esitust, võimaldab otsida ja topeltklõpsuga soovitud reale hüpata ning kuvab kõrval teises keeles subtiitreid. |
-| 🎨 **Seadete menüü** | Kõike seadistatakse pleieris: mitu menüüteemat, üle 30 värviteema ja 34 liidese keelt. |
+| 🎨 **Seadete menüü** | Kõike seadistatakse pleieris: mitu menüüteemat, üle 30 värviteema ja 41 liidese keelt. |
 
 Tõlge osutamisel ja automaattõlge töötavad pleieris ilma kontota: vaikimisi teenus (MyMemory) on tasuta ja võtmeta.
 
@@ -142,13 +142,13 @@ Vaata [ESH-i vikit](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper
 
 ## 🤖 Tehisaru kasutamisest
 
-Projekt on **täielikult tehisaru kirjutatud** ja **inimeste testitud**. See algas 2024. aastal tasuta ChatGPT mudeliga, kirjutati 2026. aastal ChatGPT-ga (Sol 5.6) ümber ja seda on sealt alates arendatud Claude'iga (Sonnet 5.5, Opus 5.5 ja Fable 5.2). Mõni funktsioon võib veel vajada lihvimist. Kui leiad probleemi, teata sellest GitHubis.
+ESH kirjutati **Claude'i** abil ning parandusteks ja täiustusteks kasutati **ChatGPT-d**. Projekti **testisid inimesed**.
 
 ## 🙏 Tänud
 
 - [**interSubs**](https://github.com/oltodosel/interSubs) (oltodosel): üksikasjaliku režiimi eeskuju (keritav mitme sõnastikuga aken, hääldus, võrguühenduseta sõnastikud ja salvestatud sõnad).
 - [**Anki**](https://apps.ankiweb.net/), [**AnkiConnect**](https://github.com/FooSoft/anki-connect): õppekaardid ja lisa, mille kaudu ESH saadab salvestatud sõnad.
-- [**PotPlayer**](https://potplayer.daum.net/): subtiitrite libisemise ja subtiitribrauseri eeskuju.
+- [**PotPlayer**](https://potplayer.tv/): subtiitrite libisemise ja subtiitribrauseri eeskuju.
 - [**uosc**](https://github.com/tomasklaen/uosc) (tomasklaen): menüüde välimus ja liikumine on tehtud selle järgi.
 - [**rootBrz**](https://github.com/rootBrz), [**mdawec**](https://github.com/mdawec): ideed, tagasiside ja testimine.
 

@@ -137,10 +137,11 @@ lang_code() {
         zh*hant*|zh-tw*|zh-hk*|zh-mo*)    echo zh-tw ;;
         pt-pt*)                           echo pt-pt ;;
         in|in-*)                          echo id ;;
+        tl|tl-*)                          echo fil ;;
         *)
             l="${l%%-*}"
             case "$l" in
-                en|be|bg|cs|da|de|el|es|et|fi|fr|hi|hu|id|it|ja|kk|ko|lt|lv|nl|pl|pt|ro|ru|sv|th|tr|uk|vi|zh) echo "$l" ;;
+                en|ar|be|bg|bn|cs|da|de|el|es|et|fa|fi|fil|fr|hi|hu|id|it|ja|kk|ko|lt|lv|ms|nl|pl|pt|ro|ru|sv|ta|th|tr|uk|ur|vi|zh) echo "$l" ;;
             esac ;;
     esac
 }

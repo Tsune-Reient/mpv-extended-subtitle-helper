@@ -6,7 +6,7 @@
 
 Užveskite žymeklį ant žodžio, kad pamatytumėte jo vertimą, arba įjunkite dvikalbius subtitrus, kad kartu skaitytumėte originalą ir vertimą. Subtitrų naršyklėje raskite norimą eilutę, atkurkite ją dar kartą ir sukurkite Anki kortelę su garsu ir ekrano kopija. ESH palaiko internetines vertimo paslaugas, vertimą naudojant dirbtinį intelektą ir vietinius kalbos modelius.
 
-[English](../../README.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · **Lietuvių** · [Latviešu](README.lv.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
+[English](../../README.md) · [العربية](README.ar.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [বাংলা](README.bn.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [فارسی](README.fa.md) · [Suomi](README.fi.md) · [Filipino](README.fil.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · **Lietuvių** · [Latviešu](README.lv.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
 
 [![version](https://img.shields.io/github/v/release/Tsune-Reient/mpv-extended-subtitle-helper?label=version&color=blue)](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest)
 ![mpv](https://img.shields.io/badge/mpv-0.41%2B-8a2be2)
@@ -35,7 +35,7 @@ Užveskite žymeklį ant žodžio, kad pamatytumėte jo vertimą, arba įjunkite
 | 🤖 **DI vertimas** | ChatGPT, Claude, Gemini, DeepSeek ir kiti arba modelis jūsų kompiuteryje (Ollama, LM Studio). |
 | 🎞️ **Subtitrų pakėlimas** | Subtitrai pakyla, kai atsiranda atkūrimo juosta, ir nusileidžia, kai ji pasislepia. Veikia su uosc, paties mpv OSC, ModernZ ir kt. |
 | 🗂️ **Subtitrų naršyklė** | Atskiras langas su visomis takelio eilutėmis: seka atkūrimą, leidžia ieškoti ir dukart spustelėjus pereiti prie pasirinktos eilutės ir šalia rodo antrą kalbą. |
-| 🎨 **Nustatymų meniu** | Viskas nustatoma grotuve: kelios meniu temos, daugiau kaip 30 spalvų temų ir 34 sąsajos kalbos. |
+| 🎨 **Nustatymų meniu** | Viskas nustatoma grotuve: kelios meniu temos, daugiau kaip 30 spalvų temų ir 41 sąsajos kalba. |
 
 Vertimas užvedus ir automatinis vertimas veikia be paskyros: numatytoji paslauga (MyMemory) nemokama ir nereikalauja rakto.
 
@@ -139,13 +139,13 @@ Subtitrų tekstas ir žodžiai, ant kurių užvestas žymeklis, siunčiami pasir
 
 ## 🤖 Apie DI naudojimą
 
-Projektą **visiškai parašė DI**, o **išbandė žmonės**. Jis pradėtas 2024 m. su nemokamu ChatGPT modeliu, 2026 m. perrašytas su ChatGPT (Sol 5.6) ir nuo tada kuriamas su Claude (Sonnet 5.5, Opus 5.5 ir Fable 5.2). Gali pasitaikyti trūkumų. Pastebėję juos, praneškite skiltyje Issues.
+ESH sukurtas naudojant **Claude**, o taisymams ir tobulinimui naudotas **ChatGPT**. Projektą **išbandė žmonės**.
 
 ## 🙏 Padėkos
 
 - [**interSubs**](https://github.com/oltodosel/interSubs) (oltodosel): įkvėpė išsamųjį režimą (slenkamas langelis su keliais žodynais, tarimas, žodynai neprisijungus ir išsaugoti žodžiai).
 - [**Anki**](https://apps.ankiweb.net/), [**AnkiConnect**](https://github.com/FooSoft/anki-connect): mokymosi kortelės ir priedas, per kurį ESH siunčia išsaugotus žodžius.
-- [**PotPlayer**](https://potplayer.daum.net/): įkvėpė subtitrų slinkimą ir subtitrų naršyklę.
+- [**PotPlayer**](https://potplayer.tv/): įkvėpė subtitrų slinkimą ir subtitrų naršyklę.
 - [**uosc**](https://github.com/tomasklaen/uosc) (tomasklaen): pagal jį sukurta meniu išvaizda ir slinkimas.
 - [**rootBrz**](https://github.com/rootBrz), [**mdawec**](https://github.com/mdawec): idėjos, atsiliepimai ir testavimas.
 

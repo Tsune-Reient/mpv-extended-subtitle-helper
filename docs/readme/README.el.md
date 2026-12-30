@@ -6,7 +6,7 @@
 
 Αφήστε τον δείκτη πάνω σε μια λέξη για να δείτε τη μετάφρασή της ή ενεργοποιήστε διπλούς υπότιτλους για να διαβάζετε μαζί το πρωτότυπο και τη μετάφραση. Αναζητήστε μια γραμμή στο πρόγραμμα περιήγησης υποτίτλων, αναπαραγάγετε το απόσπασμα ξανά και δημιουργήστε μια κάρτα Anki με ήχο και στιγμιότυπο οθόνης. Το ESH υποστηρίζει διαδικτυακές υπηρεσίες μετάφρασης, μετάφραση με ΤΝ και τοπικά γλωσσικά μοντέλα.
 
-[English](../../README.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · **Ελληνικά** · [Español](README.es.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
+[English](../../README.md) · [العربية](README.ar.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [বাংলা](README.bn.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · **Ελληνικά** · [Español](README.es.md) · [Eesti](README.et.md) · [فارسی](README.fa.md) · [Suomi](README.fi.md) · [Filipino](README.fil.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
 
 <sub>Μεταφρασμένο από ΤΝ· ισχύει το αγγλικό README.</sub>
 
@@ -37,7 +37,7 @@
 | 🤖 **Μετάφραση με ΤΝ** | Χρησιμοποιήστε ChatGPT, Claude, Gemini, DeepSeek και άλλα, ή μοντέλο στον υπολογιστή σας (Ollama, LM Studio). |
 | 🎞️ **Ολίσθηση υποτίτλων** | Οι υπότιτλοι ανεβαίνουν όταν εμφανίζεται η γραμμή αναπαραγωγής και κατεβαίνουν όταν κρύβεται. Δουλεύει με uosc, το OSC του mpv, ModernZ κ.ά. |
 | 🗂️ **Πρόγραμμα περιήγησης υποτίτλων** | Ξεχωριστό παράθυρο με όλες τις γραμμές ενός κομματιού: ακολουθεί την αναπαραγωγή, αναζητά, μεταβαίνει με διπλό κλικ και δείχνει δεύτερη γλώσσα δίπλα. |
-| 🎨 **Μενού ρυθμίσεων** | Όλα ρυθμίζονται μέσα στο πρόγραμμα αναπαραγωγής: θέματα μενού, πάνω από 30 χρωματικά θέματα και 34 γλώσσες. |
+| 🎨 **Μενού ρυθμίσεων** | Όλα ρυθμίζονται μέσα στο πρόγραμμα αναπαραγωγής: θέματα μενού, πάνω από 30 χρωματικά θέματα και 41 γλώσσες. |
 
 Η μετάφραση με τον δείκτη και η αυτόματη μετάφραση λειτουργούν μέσα στο πρόγραμμα αναπαραγωγής χωρίς λογαριασμό: η προεπιλεγμένη υπηρεσία (MyMemory) είναι δωρεάν και χωρίς κλειδί.
 
@@ -141,13 +141,13 @@ irm https://tsune-reient.github.io/esh.ps1 | iex
 
 ## 🤖 Δήλωση χρήσης ΤΝ
 
-Το έργο **γράφτηκε εξ ολοκλήρου από ΤΝ** και **δοκιμάστηκε από ανθρώπους**. Ξεκίνησε το 2024 με δωρεάν μοντέλο ChatGPT, ξαναγράφτηκε το 2026 με ChatGPT (Sol 5.6) και έκτοτε αναπτύσσεται με Claude (Sonnet 5.5, Opus 5.5 και Fable 5.2). Είναι πιθανό να συναντήσετε κάποιες ατέλειες· αν εντοπίσετε πρόβλημα, ανοίξτε ένα issue.
+Το ESH γράφτηκε με το **Claude**, ενώ το **ChatGPT** χρησιμοποιήθηκε για διορθώσεις και βελτιώσεις. Το έργο **δοκιμάστηκε από ανθρώπους**.
 
 ## 🙏 Ευχαριστίες
 
 - [**interSubs**](https://github.com/oltodosel/interSubs) (oltodosel): η έμπνευση για τη λεπτομερή λειτουργία (κυλιόμενο αναδυόμενο με πολλά λεξικά, προφορά, λεξικά εκτός σύνδεσης και αποθηκευμένες λέξεις).
 - [**Anki**](https://apps.ankiweb.net/), [**AnkiConnect**](https://github.com/FooSoft/anki-connect): κάρτες μνήμης και το πρόσθετο μέσω του οποίου το ESH στέλνει τις λέξεις.
-- [**PotPlayer**](https://potplayer.daum.net/): η έμπνευση για την ολίσθηση και το πρόγραμμα περιήγησης υποτίτλων.
+- [**PotPlayer**](https://potplayer.tv/): η έμπνευση για την ολίσθηση και το πρόγραμμα περιήγησης υποτίτλων.
 - [**uosc**](https://github.com/tomasklaen/uosc) (tomasklaen): πρότυπο για την όψη και την κίνηση των μενού.
 - [**rootBrz**](https://github.com/rootBrz), [**mdawec**](https://github.com/mdawec): ιδέες, σχόλια και δοκιμές.
 

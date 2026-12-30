@@ -6,7 +6,7 @@
 
 Deja el puntero sobre una palabra para ver su traducción, o activa los subtítulos dobles para leer el original y la traducción a la vez. Busca una línea en el explorador de subtítulos, reprodúcela de nuevo y crea una tarjeta de Anki con audio y una captura de pantalla. ESH admite servicios de traducción en línea, traducción con IA y modelos de lenguaje locales.
 
-[English](../../README.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · **Español** · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
+[English](../../README.md) · [العربية](README.ar.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [বাংলা](README.bn.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · **Español** · [Eesti](README.et.md) · [فارسی](README.fa.md) · [Suomi](README.fi.md) · [Filipino](README.fil.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
 
 <sub>Traducido por IA; la referencia es el README en inglés.</sub>
 
@@ -37,7 +37,7 @@ Deja el puntero sobre una palabra para ver su traducción, o activa los subtítu
 | 🤖 **Traducción con IA** | Usa ChatGPT, Claude, Gemini, DeepSeek y otros, o un modelo en tu ordenador (Ollama, LM Studio). |
 | 🎞️ **Deslizamiento de subtítulos** | Los subtítulos suben cuando aparece la barra de reproducción y bajan cuando se oculta. Funciona con uosc, el OSC de mpv, ModernZ y más. |
 | 🗂️ **Explorador de subtítulos** | Una ventana aparte con todas las líneas de una pista: sigue la reproducción, busca, va a la línea con doble clic y muestra un segundo idioma al lado. |
-| 🎨 **Menú de ajustes** | Todo se configura dentro del reproductor: varios temas de menú, más de 30 temas de color y 34 idiomas de interfaz. |
+| 🎨 **Menú de ajustes** | Todo se configura dentro del reproductor: varios temas de menú, más de 30 temas de color y 41 idiomas de interfaz. |
 
 La traducción al pasar el puntero y la traducción automática funcionan dentro del reproductor y sin cuenta: el servicio por defecto (MyMemory) es gratuito y no pide clave.
 
@@ -141,13 +141,13 @@ Visita la [wiki de ESH](https://github.com/Tsune-Reient/mpv-extended-subtitle-he
 
 ## 🤖 Aviso sobre IA
 
-Este proyecto fue **escrito íntegramente por IA** y **probado por personas**. Empezó en 2024 con un modelo gratuito de ChatGPT, se reescribió en 2026 con ChatGPT (Sol 5.6) y desde entonces se desarrolla con Claude (Sonnet 5.5, Opus 5.5 y Fable 5.2). Puede haber algún fallo; abre una incidencia si encuentras alguno.
+ESH se escribió con **Claude** y se utilizó **ChatGPT** para las correcciones y mejoras. El proyecto fue **probado por personas**.
 
 ## 🙏 Créditos
 
 - [**interSubs**](https://github.com/oltodosel/interSubs) (oltodosel): la inspiración del modo detallado (ventana desplazable con varios diccionarios, pronunciación, diccionarios sin conexión y palabras guardadas).
 - [**Anki**](https://apps.ankiweb.net/), [**AnkiConnect**](https://github.com/FooSoft/anki-connect): tarjetas de memoria y el complemento por el que ESH envía las palabras guardadas.
-- [**PotPlayer**](https://potplayer.daum.net/): la inspiración del deslizamiento y del explorador de subtítulos.
+- [**PotPlayer**](https://potplayer.tv/): la inspiración del deslizamiento y del explorador de subtítulos.
 - [**uosc**](https://github.com/tomasklaen/uosc) (tomasklaen): el aspecto y el deslizamiento de los menús se basan en él.
 - [**rootBrz**](https://github.com/rootBrz), [**mdawec**](https://github.com/mdawec): ideas, comentarios y pruebas.
 

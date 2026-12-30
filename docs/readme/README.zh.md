@@ -6,7 +6,7 @@
 
 将指针悬停在单词上即可查看译文，也可以开启双语字幕，同时阅读原文和译文。使用字幕浏览器搜索某行字幕、重播该行，并制作带音频和截图的 Anki 卡片。ESH 支持在线翻译服务、AI 翻译和本地语言模型。
 
-[English](../../README.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · **简体中文** · [繁體中文](README.zh-tw.md)
+[English](../../README.md) · [العربية](README.ar.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [বাংলা](README.bn.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [فارسی](README.fa.md) · [Suomi](README.fi.md) · [Filipino](README.fil.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [Tiếng Việt](README.vi.md) · **简体中文** · [繁體中文](README.zh-tw.md)
 
 
 <sub>本文由 AI 翻译，以英文版 README 为准。</sub>
@@ -38,7 +38,7 @@
 | 🤖 **AI 翻译** | 使用 ChatGPT、Claude、Gemini、DeepSeek 等，或自己电脑上的模型（Ollama、LM Studio）。 |
 | 🎞️ **字幕滑动** | 播放控制栏出现时字幕上移，隐藏时下移。支持 uosc、mpv 自带 OSC、ModernZ 等。 |
 | 🗂️ **字幕浏览器** | 独立窗口列出字幕轨道的每一行：跟随播放、搜索、双击跳转，并可并排显示第二种语言的字幕。 |
-| 🎨 **设置菜单** | 一切都在播放器内设置：多种菜单主题、30 多种配色主题和 34 种界面语言。 |
+| 🎨 **设置菜单** | 一切都在播放器内设置：多种菜单主题、30 多种配色主题和 41 种界面语言。 |
 
 悬停翻译和自动翻译均在播放器内运行，无需账户即可使用：默认服务（MyMemory）免费且无需密钥。
 
@@ -142,13 +142,13 @@ ESH 通过 `curl` 访问翻译服务（Windows 10/11 和 macOS 内置；Linux �
 
 ## 🤖 AI 使用声明
 
-本项目**完全由 AI 编写**，并**由真人测试**。始于 2024 年的免费 ChatGPT 模型，2026 年用 ChatGPT（Sol 5.6）重写，此后用 Claude（Sonnet 5.5、Opus 5.5 和 Fable 5.2）开发。偶尔可能有瑕疵，如有发现请提交 issue。
+ESH 使用 **Claude** 编写，并使用 **ChatGPT** 进行修正和改进。本项目**经人工测试**。
 
 ## 🙏 致谢
 
 - [**interSubs**](https://github.com/oltodosel/interSubs) (oltodosel): 详细模式的灵感来源（可滚动的多词典弹窗、发音、离线词典和单词保存）。
 - [**Anki**](https://apps.ankiweb.net/), [**AnkiConnect**](https://github.com/FooSoft/anki-connect): 闪卡，以及 ESH 发送单词所用的插件。
-- [**PotPlayer**](https://potplayer.daum.net/): 字幕滑动和字幕浏览器的灵感来源。
+- [**PotPlayer**](https://potplayer.tv/): 字幕滑动和字幕浏览器的灵感来源。
 - [**uosc**](https://github.com/tomasklaen/uosc) (tomasklaen): 菜单的外观和滑动以它为蓝本。
 - [**rootBrz**](https://github.com/rootBrz), [**mdawec**](https://github.com/mdawec): 点子、反馈和测试。
 

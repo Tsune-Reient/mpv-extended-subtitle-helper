@@ -6,7 +6,7 @@
 
 Hover over a word to see its translation, or turn on dual subtitles to read the original and translation together. Search the subtitle browser for a line, replay it and create an Anki flashcard with audio and a screenshot. ESH supports online translation services, AI-powered translation and local language models.
 
-**English** · [Беларуская](docs/readme/README.be.md) · [Български](docs/readme/README.bg.md) · [Čeština](docs/readme/README.cs.md) · [Dansk](docs/readme/README.da.md) · [Deutsch](docs/readme/README.de.md) · [Ελληνικά](docs/readme/README.el.md) · [Español](docs/readme/README.es.md) · [Eesti](docs/readme/README.et.md) · [Suomi](docs/readme/README.fi.md) · [Français](docs/readme/README.fr.md) · [हिन्दी](docs/readme/README.hi.md) · [Magyar](docs/readme/README.hu.md) · [Bahasa Indonesia](docs/readme/README.id.md) · [Italiano](docs/readme/README.it.md) · [日本語](docs/readme/README.ja.md) · [Қазақша](docs/readme/README.kk.md) · [한국어](docs/readme/README.ko.md) · [Lietuvių](docs/readme/README.lt.md) · [Latviešu](docs/readme/README.lv.md) · [Nederlands](docs/readme/README.nl.md) · [Polski](docs/readme/README.pl.md) · [Português (Brasil)](docs/readme/README.pt.md) · [Português (Portugal)](docs/readme/README.pt-pt.md) · [Română](docs/readme/README.ro.md) · [Русский](docs/readme/README.ru.md) · [Svenska](docs/readme/README.sv.md) · [ไทย](docs/readme/README.th.md) · [Türkçe](docs/readme/README.tr.md) · [Українська](docs/readme/README.uk.md) · [Tiếng Việt](docs/readme/README.vi.md) · [简体中文](docs/readme/README.zh.md) · [繁體中文](docs/readme/README.zh-tw.md)
+**English** · [العربية](docs/readme/README.ar.md) · [Беларуская](docs/readme/README.be.md) · [Български](docs/readme/README.bg.md) · [বাংলা](docs/readme/README.bn.md) · [Čeština](docs/readme/README.cs.md) · [Dansk](docs/readme/README.da.md) · [Deutsch](docs/readme/README.de.md) · [Ελληνικά](docs/readme/README.el.md) · [Español](docs/readme/README.es.md) · [Eesti](docs/readme/README.et.md) · [فارسی](docs/readme/README.fa.md) · [Suomi](docs/readme/README.fi.md) · [Filipino](docs/readme/README.fil.md) · [Français](docs/readme/README.fr.md) · [हिन्दी](docs/readme/README.hi.md) · [Magyar](docs/readme/README.hu.md) · [Bahasa Indonesia](docs/readme/README.id.md) · [Italiano](docs/readme/README.it.md) · [日本語](docs/readme/README.ja.md) · [Қазақша](docs/readme/README.kk.md) · [한국어](docs/readme/README.ko.md) · [Lietuvių](docs/readme/README.lt.md) · [Latviešu](docs/readme/README.lv.md) · [Bahasa Melayu](docs/readme/README.ms.md) · [Nederlands](docs/readme/README.nl.md) · [Polski](docs/readme/README.pl.md) · [Português (Brasil)](docs/readme/README.pt.md) · [Português (Portugal)](docs/readme/README.pt-pt.md) · [Română](docs/readme/README.ro.md) · [Русский](docs/readme/README.ru.md) · [Svenska](docs/readme/README.sv.md) · [தமிழ்](docs/readme/README.ta.md) · [ไทย](docs/readme/README.th.md) · [Türkçe](docs/readme/README.tr.md) · [Українська](docs/readme/README.uk.md) · [اردو](docs/readme/README.ur.md) · [Tiếng Việt](docs/readme/README.vi.md) · [简体中文](docs/readme/README.zh.md) · [繁體中文](docs/readme/README.zh-tw.md)
 
 [![version](https://img.shields.io/github/v/release/Tsune-Reient/mpv-extended-subtitle-helper?label=version&color=blue)](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest)
 ![mpv](https://img.shields.io/badge/mpv-0.41%2B-8a2be2)
@@ -35,7 +35,7 @@ Hover over a word to see its translation, or turn on dual subtitles to read the 
 | 🤖 **AI translation** | Use ChatGPT, Claude, Gemini, DeepSeek and others, or a model on your own computer (Ollama, LM Studio). |
 | 🎞️ **Subtitle slide** | Subtitles rise when the playback bar appears and sink when it hides. Works with uosc, mpv's own OSC, ModernZ and more. |
 | 🗂️ **Subtitle browser** | A separate window listing every line of a track: it follows playback, searches, seeks on double-click, and shows a second language side by side. |
-| 🎨 **Settings menu** | Everything is configured inside the player: several menu themes, 30+ color themes, and 34 interface languages. |
+| 🎨 **Settings menu** | Everything is configured inside the player: several menu themes, 30+ color themes, and 41 interface languages. |
 
 Hover and Auto-translation work inside the player and need no account: the default service (MyMemory) is free and needs no key.
 
@@ -139,13 +139,13 @@ Visit the [ESH Wiki](https://github.com/Tsune-Reient/mpv-extended-subtitle-helpe
 
 ## 🤖 AI disclosure
 
-This project was **written entirely by AI** and **tested by humans**. It began in 2024 with a free ChatGPT model, was rewritten in 2026 with ChatGPT (Sol 5.6), and has been developed since with Claude (Sonnet 5.5, Opus 5.5 and Fable 5.2). Expect the occasional rough edge, and please open an issue if you find one.
+ESH was written using **Claude**, with **ChatGPT** used for corrections and refinement. It was **tested by humans**.
 
 ## 🙏 Credits
 
 - [**interSubs**](https://github.com/oltodosel/interSubs) by oltodosel: the inspiration for Detailed mode (the scrollable multi-dictionary popup, pronunciation, offline dictionaries and saved words).
 - [**Anki**](https://apps.ankiweb.net/) and [**AnkiConnect**](https://github.com/FooSoft/anki-connect): flashcards, and the add-on ESH sends saved words through.
-- [**PotPlayer**](https://potplayer.daum.net/): the inspiration for the Subtitle slide and the Subtitle browser.
+- [**PotPlayer**](https://potplayer.tv/): the inspiration for the Subtitle slide and the Subtitle browser.
 - [**uosc**](https://github.com/tomasklaen/uosc) by tomasklaen: the look and the sliding of the menus are modeled on it.
 - [**rootBrz**](https://github.com/rootBrz) and [**mdawec**](https://github.com/mdawec): ideas, feedback and testing.
 

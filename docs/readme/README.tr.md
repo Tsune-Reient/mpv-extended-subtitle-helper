@@ -6,7 +6,7 @@
 
 Çevirisini görmek için imleci bir sözcüğün üzerinde tutun veya özgün metni ve çevirisini birlikte okumak için çift altyazıyı açın. Altyazı tarayıcısında bir satırı arayın, yeniden oynatın ve ses ile ekran görüntüsü içeren bir Anki kartı oluşturun. ESH; çevrimiçi çeviri hizmetlerini, yapay zekâ destekli çeviriyi ve yerel dil modellerini destekler.
 
-[English](../../README.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [ไทย](README.th.md) · **Türkçe** · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
+[English](../../README.md) · [العربية](README.ar.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [বাংলা](README.bn.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [فارسی](README.fa.md) · [Suomi](README.fi.md) · [Filipino](README.fil.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · **Türkçe** · [Українська](README.uk.md) · [اردو](README.ur.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
 
 <sub>Yapay zekâ tarafından çevrildi; esas olan İngilizce README’dir.</sub>
 
@@ -37,7 +37,7 @@
 | 🤖 **Yapay zekâ çevirisi** | ChatGPT, Claude, Gemini, DeepSeek ve diğerlerini veya kendi bilgisayarınızdaki bir modeli (Ollama, LM Studio) kullanın. |
 | 🎞️ **Altyazı kayması** | Oynatma çubuğu görününce altyazılar yükselir, gizlenince iner. uosc, mpv’nin kendi OSC’si, ModernZ ve diğerleriyle çalışır. |
 | 🗂️ **Altyazı tarayıcısı** | Bir altyazı izinin tüm satırlarını listeleyen ayrı pencere: oynatmayı izler, arar, çift tıklamayla ilgili satıra gider ve yanında ikinci bir dil gösterir. |
-| 🎨 **Ayarlar menüsü** | Her şey oynatıcının içinde ayarlanır: çeşitli menü temaları, 30’dan fazla renk teması ve 34 arayüz dili. |
+| 🎨 **Ayarlar menüsü** | Her şey oynatıcının içinde ayarlanır: çeşitli menü temaları, 30’dan fazla renk teması ve 41 arayüz dili. |
 
 Üzerine gelince çeviri ve otomatik çeviri, oynatıcının içinde hesap gerektirmeden çalışır: varsayılan hizmet (MyMemory) ücretsizdir ve anahtar istemez.
 
@@ -141,13 +141,13 @@ Altyazı metni ve gösterilen sözcükler seçtiğiniz çeviri hizmetine gönder
 
 ## 🤖 Yapay zekâ bildirimi
 
-Bu proje **tamamen yapay zekâ tarafından yazıldı** ve **insanlarca sınandı**. 2024’te ücretsiz bir ChatGPT modeliyle başladı, 2026’da ChatGPT (Sol 5.6) ile yeniden yazıldı ve o zamandan beri Claude (Sonnet 5.5, Opus 5.5 ve Fable 5.2) ile geliştiriliyor. Zaman zaman sorunlarla karşılaşabilirsiniz; bir sorun bulursanız lütfen bir issue açın.
+ESH, **Claude** kullanılarak yazıldı; düzeltmeler ve iyileştirmeler için **ChatGPT** kullanıldı. Proje **insanlar tarafından test edildi**.
 
 ## 🙏 Teşekkürler
 
 - [**interSubs**](https://github.com/oltodosel/interSubs) (oltodosel): ayrıntılı kipin esin kaynağı (çok sözlüklü kaydırılabilir kutu, telaffuz, çevrimdışı sözlükler ve kaydedilen sözcükler).
 - [**Anki**](https://apps.ankiweb.net/), [**AnkiConnect**](https://github.com/FooSoft/anki-connect): ezber kartları ve ESH’nin kaydedilen sözcükleri gönderdiği eklenti.
-- [**PotPlayer**](https://potplayer.daum.net/): altyazı kaydırma ve altyazı tarayıcısının esin kaynağı.
+- [**PotPlayer**](https://potplayer.tv/): altyazı kaydırma ve altyazı tarayıcısının esin kaynağı.
 - [**uosc**](https://github.com/tomasklaen/uosc) (tomasklaen): menülerin görünümü ve kayması buna göre yapıldı.
 - [**rootBrz**](https://github.com/rootBrz), [**mdawec**](https://github.com/mdawec): fikirler, geri bildirim ve testler.
 

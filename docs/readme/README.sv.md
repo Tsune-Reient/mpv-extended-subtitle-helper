@@ -6,7 +6,7 @@
 
 Peka på ett ord för att se översättningen, eller aktivera tvåspråkiga undertexter för att läsa originalet och översättningen samtidigt. Sök efter en rad i undertextbläddraren, spela upp den igen och skapa ett Anki-kort med ljud och skärmbild. ESH stöder översättningstjänster på nätet, AI-översättning och lokala språkmodeller.
 
-[English](../../README.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · **Svenska** · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
+[English](../../README.md) · [العربية](README.ar.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [বাংলা](README.bn.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [فارسی](README.fa.md) · [Suomi](README.fi.md) · [Filipino](README.fil.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · **Svenska** · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
 
 
 <sub>Översatt av AI; den engelska README-filen gäller.</sub>
@@ -38,7 +38,7 @@ Peka på ett ord för att se översättningen, eller aktivera tvåspråkiga unde
 | 🤖 **AI-översättning** | ChatGPT, Claude, Gemini, DeepSeek med flera, eller en modell på din egen dator (Ollama, LM Studio). |
 | 🎞️ **Undertextglidning** | Undertexterna höjs när uppspelningsraden visas och sänks när den döljs. Fungerar med uosc, mpv:s egen OSC, ModernZ med flera. |
 | 🗂️ **Undertextbläddrare** | Ett separat fönster med alla rader i ett undertextspår: följer uppspelningen, låter dig söka och hoppa till en rad med dubbelklick och visar ett andra språk bredvid. |
-| 🎨 **Inställningsmeny** | Allt ställs in i spelaren: flera menyteman, över 30 färgteman och 34 gränssnittsspråk. |
+| 🎨 **Inställningsmeny** | Allt ställs in i spelaren: flera menyteman, över 30 färgteman och 41 gränssnittsspråk. |
 
 Översättning vid pekning och automatisk översättning fungerar i spelaren utan konto: standardtjänsten (MyMemory) är gratis och kräver ingen nyckel.
 
@@ -142,13 +142,13 @@ Besök [ESH-wikin](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/
 
 ## 🤖 Om AI
 
-Projektet är **helt skrivet av AI** och **testat av människor**. Det började 2024 med en gratis ChatGPT-modell, skrevs om 2026 med ChatGPT (Sol 5.6) och har sedan utvecklats med Claude (Sonnet 5.5, Opus 5.5 och Fable 5.2). Räkna med en och annan skavank och öppna gärna en issue om du hittar någon.
+ESH är skrivet med **Claude**, medan **ChatGPT** har använts för rättelser och förbättringar. Projektet har **testats av människor**.
 
 ## 🙏 Tack till
 
 - [**interSubs**](https://github.com/oltodosel/interSubs) (oltodosel): inspirationen till detaljläget (den rullbara rutan med flera ordböcker, uttal, offlineordböcker och sparade ord).
 - [**Anki**](https://apps.ankiweb.net/), [**AnkiConnect**](https://github.com/FooSoft/anki-connect): gloskort och tillägget som ESH skickar sparade ord genom.
-- [**PotPlayer**](https://potplayer.daum.net/): inspirationen till undertextglidningen och undertextbläddraren.
+- [**PotPlayer**](https://potplayer.tv/): inspirationen till undertextglidningen och undertextbläddraren.
 - [**uosc**](https://github.com/tomasklaen/uosc) (tomasklaen): menyernas utseende och glidning har den som förebild.
 - [**rootBrz**](https://github.com/rootBrz), [**mdawec**](https://github.com/mdawec): idéer, återkoppling och testning.
 

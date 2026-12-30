@@ -114,7 +114,8 @@ function Get-LangCode([string]$name) {
     if ($l -match '^pt-pt') { return 'pt-pt' }
     $l = ($l -split '-')[0]
     if ($l -eq 'in') { return 'id' }
-    if ('be bg cs da de el es et fi fr hi hu id it ja kk ko lt lv nl pl pt ro ru sv th tr uk vi zh'.Split(' ') -contains $l) { return $l }
+    if ($l -eq 'tl') { return 'fil' }
+    if ('ar be bg bn cs da de el es et fa fi fil fr hi hu id it ja kk ko lt lv ms nl pl pt ro ru sv ta th tr uk ur vi zh'.Split(' ') -contains $l) { return $l }
     return 'en'
 }
 

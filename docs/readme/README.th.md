@@ -6,7 +6,7 @@
 
 วางตัวชี้เมาส์บนคำเพื่อดูคำแปล หรือเปิดซับไตเติลสองภาษาเพื่ออ่านต้นฉบับและคำแปลพร้อมกัน ค้นหาบทสนทนาในตัวเรียกดูซับไตเติล เล่นบรรทัดนั้นซ้ำ และสร้างการ์ด Anki สำหรับทบทวนคำศัพท์พร้อมเสียงและภาพหน้าจอ ESH รองรับบริการแปลภาษาออนไลน์ การแปลด้วย AI และโมเดลภาษาในเครื่อง
 
-[English](../../README.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · **ไทย** · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
+[English](../../README.md) · [العربية](README.ar.md) · [Беларуская](README.be.md) · [Български](README.bg.md) · [বাংলা](README.bn.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md) · [Eesti](README.et.md) · [فارسی](README.fa.md) · [Suomi](README.fi.md) · [Filipino](README.fil.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [Қазақша](README.kk.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt.md) · [Português (Portugal)](README.pt-pt.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv.md) · [தமிழ்](README.ta.md) · **ไทย** · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
 
 [![version](https://img.shields.io/github/v/release/Tsune-Reient/mpv-extended-subtitle-helper?label=version&color=blue)](https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest)
 ![mpv](https://img.shields.io/badge/mpv-0.41%2B-8a2be2)
@@ -35,7 +35,7 @@
 | 🤖 **การแปลด้วย AI** | ใช้ ChatGPT, Claude, Gemini, DeepSeek และโมเดลอื่น ๆ หรือโมเดลบนคอมพิวเตอร์ของคุณเอง (Ollama, LM Studio) |
 | 🎞️ **การเลื่อนซับไตเติล** | ซับไตเติลเลื่อนขึ้นเมื่อแถบเล่นปรากฏ และเลื่อนลงเมื่อแถบซ่อน ใช้ได้กับ uosc, OSC ของ mpv, ModernZ และอื่น ๆ |
 | 🗂️ **ตัวเรียกดูซับไตเติล** | หน้าต่างแยกที่แสดงซับไตเติลทุกบรรทัดในแทร็ก ติดตามตำแหน่งการเล่น ค้นหา ข้ามไปยังบรรทัดด้วยดับเบิลคลิก และแสดงซับไตเติลอีกภาษาควบคู่กัน |
-| 🎨 **เมนูการตั้งค่า** | ตั้งค่าทุกอย่างในเครื่องเล่น: ธีมเมนูหลายแบบ ธีมสีกว่า 30 แบบ และภาษาส่วนติดต่อ 34 ภาษา |
+| 🎨 **เมนูการตั้งค่า** | ตั้งค่าทุกอย่างในเครื่องเล่น: ธีมเมนูหลายแบบ ธีมสีกว่า 30 แบบ และภาษาส่วนติดต่อ 41 ภาษา |
 
 การแปลเมื่อชี้และการแปลอัตโนมัติทำงานในเครื่องเล่นโดยไม่ต้องมีบัญชี บริการเริ่มต้น (MyMemory) ใช้ได้ฟรีและไม่ต้องใช้คีย์ API
 
@@ -139,13 +139,13 @@ ESH เรียก `curl` เพื่อติดต่อบริการ�
 
 ## 🤖 การเปิดเผยเรื่อง AI
 
-โครงการนี้ **เขียนโดย AI ทั้งหมด** และ **ทดสอบโดยมนุษย์** เริ่มในปี 2024 ด้วยโมเดล ChatGPT ฟรี เขียนใหม่ในปี 2026 ด้วย ChatGPT (Sol 5.6) และพัฒนาต่อด้วย Claude (Sonnet 5.5, Opus 5.5 และ Fable 5.2) อาจมีข้อบกพร่องบ้าง หากพบโปรดเปิด issue
+ESH เขียนขึ้นโดยใช้ **Claude** และใช้ **ChatGPT** เพื่อแก้ไขและปรับปรุง โครงการนี้ **ผ่านการทดสอบโดยมนุษย์**
 
 ## 🙏 ขอขอบคุณ
 
 - [**interSubs**](https://github.com/oltodosel/interSubs) (oltodosel): แรงบันดาลใจของโหมดละเอียด (ป๊อปอัปแบบเลื่อนที่แสดงข้อมูลจากหลายพจนานุกรม การออกเสียง พจนานุกรมออฟไลน์ และคำที่บันทึก)
 - [**Anki**](https://apps.ankiweb.net/), [**AnkiConnect**](https://github.com/FooSoft/anki-connect): การ์ดทบทวนคำศัพท์ และส่วนเสริมที่ ESH ใช้ส่งคำที่บันทึก
-- [**PotPlayer**](https://potplayer.daum.net/): แรงบันดาลใจของการเลื่อนซับไตเติลและตัวเรียกดูซับไตเติล
+- [**PotPlayer**](https://potplayer.tv/): แรงบันดาลใจของการเลื่อนซับไตเติลและตัวเรียกดูซับไตเติล
 - [**uosc**](https://github.com/tomasklaen/uosc) (tomasklaen): ต้นแบบหน้าตาและการเลื่อนของเมนู
 - [**rootBrz**](https://github.com/rootBrz), [**mdawec**](https://github.com/mdawec): ความคิด ข้อเสนอแนะ และการทดสอบ
 
