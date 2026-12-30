@@ -74,7 +74,7 @@ def make_pages():
             gb[k]=v.replace('behavior','behaviour').replace('Customize','Customise')
     gb.update(name='English (UK)',tag='en-GB')
     data={'en':en,'en-gb':gb,**json.loads((ROOT/'locales/translations.json').read_text())}
-    assert len(data)==41
+    assert len(data)==49
     add_common(data)
     template=(ROOT/'tools/page-template.html').read_text()
     out={}

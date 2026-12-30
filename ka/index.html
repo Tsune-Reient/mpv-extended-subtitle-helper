@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="ka" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111522">
+  <title>Extended Subtitle Helper (ESH) mpv-ისთვის — ღია კოდი · ენების შესწავლა</title>
+  <meta name="description" content="ESH არის სუბტიტრების თარგმნის დანამატი mpv-ისთვის Windows-ზე, Linux-სა და macOS-ზე. მისი დახმარებით ენებს ფილმების, სერიალებისა და ანიმეს ყურებისას შეისწავლით.">
+  <link rel="canonical" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/ka/">
+  <link rel="alternate" hreflang="en" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/">
+  <link rel="alternate" hreflang="en-GB" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/en-gb/">
+  <link rel="alternate" hreflang="ar" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/ar/">
+  <link rel="alternate" hreflang="be" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/be/">
+  <link rel="alternate" hreflang="bg" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/bg/">
+  <link rel="alternate" hreflang="bn" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/bn/">
+  <link rel="alternate" hreflang="cs" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/cs/">
+  <link rel="alternate" hreflang="da" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/da/">
+  <link rel="alternate" hreflang="de" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/de/">
+  <link rel="alternate" hreflang="el" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/el/">
+  <link rel="alternate" hreflang="es" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/es/">
+  <link rel="alternate" hreflang="et" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/et/">
+  <link rel="alternate" hreflang="fa" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/fa/">
+  <link rel="alternate" hreflang="fi" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/fi/">
+  <link rel="alternate" hreflang="fil" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/fil/">
+  <link rel="alternate" hreflang="fr" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/fr/">
+  <link rel="alternate" hreflang="hi" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/hi/">
+  <link rel="alternate" hreflang="hr" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/hr/">
+  <link rel="alternate" hreflang="hu" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/hu/">
+  <link rel="alternate" hreflang="hy" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/hy/">
+  <link rel="alternate" hreflang="id" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/id/">
+  <link rel="alternate" hreflang="it" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/it/">
+  <link rel="alternate" hreflang="ja" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/ja/">
+  <link rel="alternate" hreflang="ka" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/ka/">
+  <link rel="alternate" hreflang="kk" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/kk/">
+  <link rel="alternate" hreflang="ko" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/ko/">
+  <link rel="alternate" hreflang="lt" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/lt/">
+  <link rel="alternate" hreflang="lv" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/lv/">
+  <link rel="alternate" hreflang="ms" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/ms/">
+  <link rel="alternate" hreflang="nb" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/nb/">
+  <link rel="alternate" hreflang="nl" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/nl/">
+  <link rel="alternate" hreflang="pl" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/pl/">
+  <link rel="alternate" hreflang="pt-BR" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/pt/">
+  <link rel="alternate" hreflang="pt-PT" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/pt-pt/">
+  <link rel="alternate" hreflang="ro" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/ro/">
+  <link rel="alternate" hreflang="ru" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/ru/">
+  <link rel="alternate" hreflang="sk" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/sk/">
+  <link rel="alternate" hreflang="sl" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/sl/">
+  <link rel="alternate" hreflang="sr" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/sr/">
+  <link rel="alternate" hreflang="sv" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/sv/">
+  <link rel="alternate" hreflang="ta" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/ta/">
+  <link rel="alternate" hreflang="th" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/th/">
+  <link rel="alternate" hreflang="tr" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/tr/">
+  <link rel="alternate" hreflang="uk" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/uk/">
+  <link rel="alternate" hreflang="ur" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/ur/">
+  <link rel="alternate" hreflang="uz" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/uz/">
+  <link rel="alternate" hreflang="vi" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/vi/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/zh/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/zh-tw/">
+  <link rel="alternate" hreflang="x-default" href="https://tsune-reient.github.io/mpv-extended-subtitle-helper/">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Extended Subtitle Helper (ESH) mpv-ისთვის">
+  <meta property="og:description" content="ESH არის სუბტიტრების თარგმნის დანამატი mpv-ისთვის Windows-ზე, Linux-სა და macOS-ზე. მისი დახმარებით ენებს ფილმების, სერიალებისა და ანიმეს ყურებისას შეისწავლით.">
+  <meta property="og:url" content="https://tsune-reient.github.io/mpv-extended-subtitle-helper/ka/">
+  <meta property="og:image" content="https://tsune-reient.github.io/mpv-extended-subtitle-helper/assets/hover.png">
+  <meta property="og:image:alt" content="თარგმნა კურსორის მიტანით · storm → tormenta">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Extended Subtitle Helper",
+  "alternateName": "ESH",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "Windows, Linux, macOS",
+  "description": "ESH არის სუბტიტრების თარგმნის დანამატი mpv-ისთვის Windows-ზე, Linux-სა და macOS-ზე. მისი დახმარებით ენებს ფილმების, სერიალებისა და ანიმეს ყურებისას შეისწავლით.",
+  "url": "https://tsune-reient.github.io/mpv-extended-subtitle-helper/ka/",
+  "downloadUrl": "https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest",
+  "softwareRequirements": "mpv 0.41 ან უფრო ახალი",
+  "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "inLanguage": "ka"
+}
+  </script>
+  <style>
+    :root{color-scheme:dark;--bg:#111522;--surface:#191f30;--border:#30384f;--text:#f2f4ff;--muted:#b8c2d8;--accent:#b9a7ff;--button:#c3b4ff;--ink:#19142e;--width:1160px}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}
+    a{color:var(--accent);text-underline-offset:.2em}
+    a:hover{color:#e1d8ff}
+    a:focus-visible{outline:2px solid #fff;outline-offset:4px;border-radius:4px}
+    .wrap{max-width:var(--width);margin:auto;padding-inline:clamp(20px,4vw,48px)}
+    .skip{position:absolute;inset-inline-start:1rem;top:-5rem;padding:10px;background:var(--button);color:var(--ink);z-index:5}
+    .skip:focus{top:1rem}
+    header{border-bottom:1px solid var(--border)}
+    .navbar{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:74px}
+    .brand{display:flex;align-items:center;gap:12px;color:var(--text);text-decoration:none;font-size:1.1rem;font-weight:760;letter-spacing:-.02em}
+    .brand img{width:37px;height:37px}
+    nav{display:flex;gap:clamp(14px,3vw,28px);flex-wrap:wrap}
+    nav a{color:var(--muted);font-size:.92rem;text-decoration:none}
+    nav a:hover{color:var(--text)}
+    .hero{background:radial-gradient(ellipse at 75% 15%,#292447 0%,transparent 65%)}
+    .hero-inner{display:grid;grid-template-columns:1fr 1.15fr;align-items:center;gap:clamp(24px,5vw,62px);padding-block:clamp(54px,8vw,100px)}
+    .eyebrow{margin:0 0 12px;color:var(--accent);font-size:.78rem;font-weight:750;text-transform:uppercase;letter-spacing:.13em}
+    h1,h2,h3,p{margin-top:0}
+    h1{font-size:clamp(2.5rem,4.7vw,4.1rem);letter-spacing:-.055em;line-height:1.04;margin-bottom:20px}
+    h1 span{display:block;color:var(--accent)}
+    .lead{font-size:clamp(1rem,1.8vw,1.18rem);color:var(--muted);margin-bottom:26px;max-width:39ch}
+    .actions{display:flex;flex-wrap:wrap;gap:12px}
+    .button{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:12px 20px;border-radius:9px;font-weight:700;text-decoration:none;border:1px solid var(--border);line-height:1.25}
+    .primary{background:var(--button);color:var(--ink);border-color:var(--button)}
+    .primary:hover{color:var(--ink);background:#d7cbff}
+    .secondary{color:var(--text);background:var(--surface)}
+    .secondary:hover{border-color:var(--accent)}
+    .platforms{color:var(--muted);font-size:.88rem;margin:20px 0 0}
+    figure{margin:0;min-width:0}
+    .screen{display:block;width:100%;height:auto;border-radius:11px;border:1px solid var(--border);background:#141827}
+    .hero .screen{box-shadow:0 20px 48px #080a1277}
+    figcaption{font-size:.85rem;color:var(--muted);margin-top:10px}
+    section.block{padding-block:clamp(44px,6vw,76px);border-top:1px solid var(--border)}
+    h2{font-size:clamp(1.7rem,3vw,2.4rem);line-height:1.15;letter-spacing:-.035em;margin-bottom:12px}
+    h3{margin-bottom:8px;font-size:1.04rem;line-height:1.3}
+    .intro{color:var(--muted);max-width:68ch;margin-bottom:28px}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+    .card{padding:22px;border:1px solid var(--border);border-radius:12px;background:var(--surface)}
+    .card .kicker{color:var(--accent);margin-bottom:13px;font-size:.75rem;letter-spacing:.1em;font-weight:750;text-transform:uppercase}
+    .card p{color:var(--muted);font-size:.95rem;margin-bottom:0}
+    .gallery{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:30px}
+    .gallery figcaption strong{color:var(--text);display:block;font-size:.98rem}
+    .install{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+    .install .card{display:flex;flex-direction:column;align-items:flex-start}
+    .install .button{margin-top:18px}
+    .install .card{min-width:0}
+    .install-command{width:100%;min-width:0;max-width:100%;white-space:pre-wrap;overflow-wrap:anywhere;margin:12px 0 0;padding:12px;background:#262d45;border-radius:6px;line-height:1.55}
+    .install-command code{background:transparent;padding:0;white-space:inherit}
+    .copy-command{cursor:pointer;font:inherit;font-weight:650}
+    .manual-install{margin-top:18px!important}
+    code,kbd{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.9em;color:#e3ddff;background:#262d45;border-radius:4px;padding:.13em .35em;overflow-wrap:anywhere}
+    ol.steps{padding-inline-start:1.3em;margin:28px 0 0}
+    .steps li{padding-inline-start:5px;margin:6px 0;color:var(--muted)}
+    .steps strong{color:var(--text)}
+    .docs{display:grid;grid-template-columns:1.15fr 1fr;align-items:start;gap:32px}
+    .doclinks{list-style:none;padding:0;margin:0}
+    .doclinks li{border-bottom:1px solid var(--border)}
+    .doclinks a{display:flex;justify-content:space-between;gap:12px;padding:13px 0;text-decoration:none;font-weight:600}
+    .doclinks a:hover{text-decoration:underline}
+    footer{border-top:1px solid var(--border);color:var(--muted);font-size:.88rem;padding-block:25px}
+    footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+    footer p{margin:0}
+    @media(max-width:850px){.hero-inner,.docs{grid-template-columns:1fr}.hero-inner{gap:30px}.lead{max-width:66ch}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:560px){.navbar{align-items:flex-start;flex-direction:column;justify-content:center;gap:10px;padding-block:13px}.grid,.gallery,.install{grid-template-columns:1fr}.card{padding:18px}.actions .button{flex:1 1 auto}.platforms{font-size:.82rem}}
+    .language-picker{position:relative;flex:0 0 auto;z-index:4;font-size:.92rem}
+    .language-picker summary{cursor:pointer;color:var(--text);border:1px solid var(--border);background:var(--surface);padding:8px 12px;border-radius:8px}
+    .language-picker summary:focus-visible,button:focus-visible{outline:2px solid #fff;outline-offset:4px}
+    .language-menu{position:absolute;inset-inline-end:0;top:calc(100% + 6px);list-style:none;padding:6px;margin:0;background:var(--surface);border:1px solid var(--border);border-radius:8px;width:min(250px,calc(100vw - 40px));max-height:min(65vh,460px);overflow:auto;box-shadow:0 14px 36px #080a1277}
+    .language-menu a{display:block;color:var(--text);padding:6px 12px;border-radius:4px;text-decoration:none}
+    .language-menu a:hover,.language-menu a:focus-visible,.language-menu a[aria-current="page"]{background:#30384f}
+    .language-menu a[aria-current="page"]{font-weight:750;color:var(--accent)}
+    .navbar{flex-wrap:wrap;padding-block:12px}
+    @media(max-width:560px){.language-menu{inset-inline-end:auto;inset-inline-start:0}}
+      [dir="rtl"] pre,[dir="rtl"] code,[dir="rtl"] kbd,[dir="rtl"] .install-command{direction:ltr;unicode-bidi:isolate;text-align:left}
+  </style>
+</head>
+<body>
+<a class="skip" href="#main">შიგთავსზე გადასვლა</a>
+<header>
+  <div class="wrap navbar">
+    <a class="brand" href="./" aria-label="ESH-ის მთავარი გვერდი"><img src="../favicon.svg" alt="" width="37" height="37">ESH <span style="font-weight:400;color:var(--muted)">mpv</span></a>
+    <nav aria-label="მთავარი ნავიგაცია">
+      <a href="#features">შესაძლებლობები</a>
+      <a href="#install">დაყენება</a>
+      <a href="#docs">დოკუმენტაცია</a>
+      <a href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper">GitHub ↗</a>
+    </nav>
+    <details class="language-picker"><summary><span aria-hidden="true">🌐</span> ენა · <span lang="ka">ქართული</span></summary>
+      <ul class="language-menu">
+        <li><a href="../" lang="en" dir="auto" hreflang="en">English</a></li>
+        <li><a href="../en-gb/" lang="en-GB" dir="auto" hreflang="en-GB">English (UK)</a></li>
+        <li><a href="../ar/" lang="ar" dir="auto" hreflang="ar">العربية</a></li>
+        <li><a href="../be/" lang="be" dir="auto" hreflang="be">Беларуская</a></li>
+        <li><a href="../bg/" lang="bg" dir="auto" hreflang="bg">Български</a></li>
+        <li><a href="../bn/" lang="bn" dir="auto" hreflang="bn">বাংলা</a></li>
+        <li><a href="../cs/" lang="cs" dir="auto" hreflang="cs">Čeština</a></li>
+        <li><a href="../da/" lang="da" dir="auto" hreflang="da">Dansk</a></li>
+        <li><a href="../de/" lang="de" dir="auto" hreflang="de">Deutsch</a></li>
+        <li><a href="../el/" lang="el" dir="auto" hreflang="el">Ελληνικά</a></li>
+        <li><a href="../es/" lang="es" dir="auto" hreflang="es">Español</a></li>
+        <li><a href="../et/" lang="et" dir="auto" hreflang="et">Eesti</a></li>
+        <li><a href="../fa/" lang="fa" dir="auto" hreflang="fa">فارسی</a></li>
+        <li><a href="../fi/" lang="fi" dir="auto" hreflang="fi">Suomi</a></li>
+        <li><a href="../fil/" lang="fil" dir="auto" hreflang="fil">Filipino</a></li>
+        <li><a href="../fr/" lang="fr" dir="auto" hreflang="fr">Français</a></li>
+        <li><a href="../hi/" lang="hi" dir="auto" hreflang="hi">हिन्दी</a></li>
+        <li><a href="../hr/" lang="hr" dir="auto" hreflang="hr">Hrvatski</a></li>
+        <li><a href="../hu/" lang="hu" dir="auto" hreflang="hu">Magyar</a></li>
+        <li><a href="../hy/" lang="hy" dir="auto" hreflang="hy">Հայերեն</a></li>
+        <li><a href="../id/" lang="id" dir="auto" hreflang="id">Bahasa Indonesia</a></li>
+        <li><a href="../it/" lang="it" dir="auto" hreflang="it">Italiano</a></li>
+        <li><a href="../ja/" lang="ja" dir="auto" hreflang="ja">日本語</a></li>
+        <li><a href="../ka/" lang="ka" dir="auto" hreflang="ka" aria-current="page">ქართული</a></li>
+        <li><a href="../kk/" lang="kk" dir="auto" hreflang="kk">Қазақша</a></li>
+        <li><a href="../ko/" lang="ko" dir="auto" hreflang="ko">한국어</a></li>
+        <li><a href="../lt/" lang="lt" dir="auto" hreflang="lt">Lietuvių</a></li>
+        <li><a href="../lv/" lang="lv" dir="auto" hreflang="lv">Latviešu</a></li>
+        <li><a href="../ms/" lang="ms" dir="auto" hreflang="ms">Bahasa Melayu</a></li>
+        <li><a href="../nb/" lang="nb" dir="auto" hreflang="nb">Norsk bokmål</a></li>
+        <li><a href="../nl/" lang="nl" dir="auto" hreflang="nl">Nederlands</a></li>
+        <li><a href="../pl/" lang="pl" dir="auto" hreflang="pl">Polski</a></li>
+        <li><a href="../pt/" lang="pt-BR" dir="auto" hreflang="pt-BR">Português (Brasil)</a></li>
+        <li><a href="../pt-pt/" lang="pt-PT" dir="auto" hreflang="pt-PT">Português (Portugal)</a></li>
+        <li><a href="../ro/" lang="ro" dir="auto" hreflang="ro">Română</a></li>
+        <li><a href="../ru/" lang="ru" dir="auto" hreflang="ru">Русский</a></li>
+        <li><a href="../sk/" lang="sk" dir="auto" hreflang="sk">Slovenčina</a></li>
+        <li><a href="../sl/" lang="sl" dir="auto" hreflang="sl">Slovenščina</a></li>
+        <li><a href="../sr/" lang="sr" dir="auto" hreflang="sr">Српски</a></li>
+        <li><a href="../sv/" lang="sv" dir="auto" hreflang="sv">Svenska</a></li>
+        <li><a href="../ta/" lang="ta" dir="auto" hreflang="ta">தமிழ்</a></li>
+        <li><a href="../th/" lang="th" dir="auto" hreflang="th">ไทย</a></li>
+        <li><a href="../tr/" lang="tr" dir="auto" hreflang="tr">Türkçe</a></li>
+        <li><a href="../uk/" lang="uk" dir="auto" hreflang="uk">Українська</a></li>
+        <li><a href="../ur/" lang="ur" dir="auto" hreflang="ur">اردو</a></li>
+        <li><a href="../uz/" lang="uz" dir="auto" hreflang="uz">Oʻzbekcha</a></li>
+        <li><a href="../vi/" lang="vi" dir="auto" hreflang="vi">Tiếng Việt</a></li>
+        <li><a href="../zh/" lang="zh-Hans" dir="auto" hreflang="zh-Hans">简体中文</a></li>
+        <li><a href="../zh-tw/" lang="zh-Hant" dir="auto" hreflang="zh-Hant">繁體中文</a></li>
+      </ul>
+    </details>
+  </div>
+</header>
+<main id="main">
+  <div class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <p class="eyebrow">ღია კოდი · ენების შესწავლა</p>
+        <h1>Extended Subtitle Helper <span style="display:inline">mpv</span>-ისთვის</h1>
+        <p class="lead">მიიტანეთ კურსორი სიტყვაზე თარგმანის სანახავად, ან ჩართეთ ორენოვანი სუბტიტრები ორიგინალისა და თარგმანის ერთად წასაკითხად. მოძებნეთ სტრიქონი სუბტიტრების ბრაუზერში, გაიმეორეთ იგი და შექმენით Anki-ის ბარათი აუდიოთი და ეკრანის ანაბეჭდით. ESH მხარს უჭერს ონლაინ თარგმნის სერვისებს, AI-ით თარგმნასა და ლოკალურ ენობრივ მოდელებს.</p>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest">უახლესი გამოშვების ჩამოტვირთვა</a>
+          <a class="button secondary" href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-ka">Wiki-ს წაკითხვა ↗</a>
+        </div>
+        <p class="platforms">Windows · Linux · macOS &nbsp; | &nbsp; mpv 0.41+</p>
+      </div>
+      <figure>
+        <img class="screen" src="../assets/hover.png" width="1276" height="716" alt="თარგმნა კურსორის მიტანით · storm → tormenta">
+        <figcaption>თარგმნა კურსორის მიტანით</figcaption>
+      </figure>
+    </div>
+  </div>
+  <section id="features" class="block">
+    <div class="wrap">
+      <p class="eyebrow">ყველა სუბტიტრი სასარგებლო გახადეთ</p>
+      <h2>თარგმნეთ, გაიგეთ და დაიმახსოვრეთ.</h2>
+      <p class="intro">ESH არის სუბტიტრების თარგმნის დანამატი mpv-ისთვის Windows-ზე, Linux-სა და macOS-ზე. მისი დახმარებით ენებს ფილმების, სერიალებისა და ანიმეს ყურებისას შეისწავლით.</p>
+      <div class="grid">
+        <article class="card"><p class="kicker">01 · მოძიება</p><h3>თარგმნა კურსორის მიტანით · დეტალური რეჟიმი</h3><p>მიიტანეთ კურსორი სიტყვაზე და ამომხტარი ფანჯარა აჩვენებს მის თარგმანს. კითხვისას ვიდეო შეიძლება შეჩერდეს. არასავალდებულო, უფრო მდიდარი ამომხტარი ფანჯარა: ფონეტიკა, ლექსიკონის ჩანაწერები, განმარტებები და მაგალითები. მოისმინეთ სიტყვის გამოთქმა.</p></article>
+        <article class="card"><p class="kicker">02 · წაკითხვა</p><h3>ორენოვანი სუბტიტრები</h3><p>თითოეული სუბტიტრი დაკვრისას ითარგმნება და ორიგინალის გვერდით ჩანს. გეჭიროთ Ctrl და გადაატარეთ კურსორი რამდენიმე სიტყვას ფრაზის მყისიერად სათარგმნად; აუშვით ღილაკი ბრაუზერში გასახსნელად.</p></article>
+        <article class="card"><p class="kicker">03 · შენახვა</p><h3>სიტყვების შენახვა · Anki</h3><p>ერთი დაწკაპებით სიტყვას, მის თარგმანებსა და სუბტიტრის სტრიქონს TSV სიაში დაამატებთ, სურვილის შემთხვევაში კი ბარათს აუდიოთი და ეკრანის ანაბეჭდით Anki-ში. (AnkiConnect)</p></article>
+        <article class="card"><p class="kicker">04 · აღმოჩენა</p><h3>სუბტიტრების ბრაუზერი</h3><p>ცალკე ფანჯარა ბილიკის ყველა სტრიქონით: მიჰყვება დაკვრას, ეძებს, ორმაგი დაწკაპებით გადადის სტრიქონზე და აჩვენებს მეორე ენას გვერდით.</p></article>
+        <article class="card"><p class="kicker">05 · არჩევა</p><h3>AI-ით თარგმნა</h3><p>გამოიყენეთ ChatGPT, Claude, Gemini, DeepSeek და სხვა, ან მოდელი საკუთარ კომპიუტერზე (Ollama, LM Studio).</p></article>
+        <article class="card"><p class="kicker">06 · მორგება</p><h3>პარამეტრების მენიუ</h3><p>ყველაფერი დამკვრელში რეგულირდება: მენიუს რამდენიმე თემა, 30-ზე მეტი ფერების თემა და ინტერფეისის 49 ენა.</p></article>
+      </div>
+      <div class="gallery">
+        <figure><img class="screen" src="../assets/auto-translation.png" loading="lazy" width="1276" height="716" alt="ორენოვანი სუბტიტრები · წაიკითხეთ ორიგინალი და თარგმანი ერთად."><figcaption><strong>ორენოვანი სუბტიტრები</strong>წაიკითხეთ ორიგინალი და თარგმანი ერთად.</figcaption></figure>
+        <figure><img class="screen" src="../assets/subtitle-browser.png" loading="lazy" width="1276" height="716" alt="სუბტიტრების ბრაუზერი · მოძებნეთ და გაიმეორეთ სტრიქონი სწავლისას."><figcaption><strong>სუბტიტრების ბრაუზერი</strong>მოძებნეთ და გაიმეორეთ სტრიქონი სწავლისას.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+  <section id="install" class="block">
+    <div class="wrap">
+      <p class="eyebrow">სწრაფი დაწყება</p><h2>დაიწყეთ ყურება სამ ნაბიჯში.</h2>
+      <p class="intro">დააყენეთ <a href="https://mpv.io/installation/">mpv 0.41 ან უფრო ახალი</a>, შემდეგ გამოიყენეთ ინსტალერი <a href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest">გამოშვებები</a> გვერდიდან:</p>
+      <div class="install">
+        <article class="card"><h3>Windows</h3><p>გაუშვით ეს ბრძანება PowerShell-ში უახლესი ინტერაქტიული ინსტალერის ჩამოსატვირთად და გასაშვებად:</p><pre class="install-command"><code id="powershell-install">irm https://tsune-reient.github.io/esh.ps1 | iex</code></pre><button class="button secondary copy-command" data-copied="დაკოპირდა!" data-selected="მონიშნულია — ხელით დააკოპირეთ" aria-live="polite" type="button" data-command="powershell-install" aria-label="ბრძანების კოპირება (Windows)">ბრძანების კოპირება</button><p class="manual-install">ან გახსენით <code>install-windows.zip</code> არქივი და გაუშვით მასში მოთავსებული .bat ფაილი.</p><a class="button secondary" href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest/download/install-windows.zip">Windows-ის ინსტალერის ჩამოტვირთვა</a></article>
+        <article class="card"><h3>Linux &amp; macOS</h3><p>გაუშვით ეს ბრძანება ტერმინალში უახლესი ინტერაქტიული ინსტალერის ჩამოსატვირთად და გასაშვებად:</p><pre class="install-command"><code id="curl-install">curl -fsSL https://tsune-reient.github.io/esh.sh | bash</code></pre><button class="button secondary copy-command" data-copied="დაკოპირდა!" data-selected="მონიშნულია — ხელით დააკოპირეთ" aria-live="polite" type="button" data-command="curl-install" aria-label="ბრძანების კოპირება (Linux / macOS)">ბრძანების კოპირება</button><p class="manual-install">ან ჩამოტვირთეთ ინსტალერი და გაუშვით <code>bash install-linux-macos.sh</code>.</p><a class="button secondary" href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases/latest/download/install-linux-macos.sh">Shell ინსტალერის ჩამოტვირთვა</a></article>
+      </div>
+      <ol class="steps">
+        <li>დააყენეთ ESH ზემოთ მოცემული ინსტალერით.</li>
+        <li>გაუშვით mpv. პატარა <strong>მისასალმებელი ფანჯარა</strong> მოგთხოვთ <strong>წყაროს ენას</strong> (სუბტიტრების ენას, ან <code>auto</code>) და <strong>სამიზნე ენას</strong>, შემდეგ დააჭირეთ <strong>მზადაა</strong>.</li>
+        <li>დაუკარით ვიდეო სუბტიტრებით და მიიტანეთ კურსორი სიტყვაზე. პარამეტრების მენიუს გასახსნელად ნებისმიერ დროს დააჭირეთ <code>Alt+m</code>-ს.</li>
+      </ol>
+      <p style="margin:22px 0 0"><a href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-ka">დაყენებისა და განახლების სრული სახელმძღვანელო →</a></p>
+    </div>
+  </section>
+  <section id="docs" class="block">
+    <div class="wrap docs">
+      <div>
+        <p class="eyebrow">დოკუმენტაცია</p><h2>იპოვეთ სახელმძღვანელო თქვენს ენაზე.</h2>
+        <p class="intro">ESH Wiki შეიცავს სრულ მრავალენოვან დოკუმენტაციას: პარამეტრები, თარგმნის სერვისები და პრობლემების მოგვარება.</p>
+        <a class="button primary" href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Home-ka">მრავალენოვანი Wiki-ს გახსნა ↗</a>
+      </div>
+      <ul class="doclinks">
+        <li><a href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Installation-ka">დაყენება და პირველი გაშვება <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Settings-reference-ka">პარამეტრების ცნობარი <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Translation-services-ka">თარგმნის სერვისები (API) <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Privacy-and-security-ka">კონფიდენციალურობა და უსაფრთხოება <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/wiki/Troubleshooting-ka">პრობლემების მოგვარება <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">
+  <p>Extended Subtitle Helper (ESH) · <a href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/blob/main/LICENSE">GPL-3.0</a></p>
+  <p><a href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper">წყაროს კოდი</a> · <a href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/issues">პრობლემის შეტყობინება</a> · <a href="https://github.com/Tsune-Reient/mpv-extended-subtitle-helper/releases">გამოშვებები</a></p>
+</div></footer>
+<script>
+    document.querySelectorAll('.copy-command').forEach(button => button.addEventListener('click', async function () {
+      const command = document.getElementById(this.dataset.command);
+      try {
+        await navigator.clipboard.writeText(command.textContent);
+        this.textContent = this.dataset.copied;
+        this.setAttribute('aria-label', this.dataset.copied);
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(command);
+        window.getSelection().removeAllRanges();
+        window.getSelection().addRange(range);
+        this.textContent = this.dataset.selected;
+        this.setAttribute('aria-label', this.dataset.selected);
+      }
+    }));
+</script>
+</body>
+</html>

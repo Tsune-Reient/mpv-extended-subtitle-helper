@@ -83,7 +83,7 @@ def check():
             assert 'Skip to content' not in text and 'Copy command' not in text and 'Find the guide in your language' not in text,code
     root=ET.parse(ROOT/'sitemap.xml').getroot()
     assert {x.text for x in root.iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')} == {url(x) for x in CODES}
-    print('Static checks passed: 41 pages, all canonical/alternate/selector links, Wiki paths, assets and byte-exact installers.')
+    print('Static checks passed: 49 pages, all canonical/alternate/selector links, Wiki paths, assets and byte-exact installers.')
 
 class QuietHandler(SimpleHTTPRequestHandler):
     def log_message(self,*_): pass
@@ -150,7 +150,7 @@ def browser_check():
             page.screenshot(path=f'/tmp/esh-{code}-{width}.png', full_page=True)
         context.close(); browser.close()
     server.shutdown()
-    print('Browser checks passed: all 41 locales at mobile and desktop sizes, loaded assets, keyboard language switch, English return, both copy buttons, manual clipboard fallback.')
+    print('Browser checks passed: all 49 locales at mobile and desktop sizes, loaded assets, keyboard language switch, English return, both copy buttons, manual clipboard fallback.')
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser()
